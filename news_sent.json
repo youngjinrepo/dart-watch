@@ -1,7 +1,5 @@
 {
   "seen_articles": [
-    "crdonov2026123000putcrdo261127p00123000interactivestockchart",
-    "opticalinterconnectionusheringinagroundbreakingmajorparadigm",
     "taiwannetworkingfirmsgearupforfasteraidatacenterconnections",
     "jensenhuangreturnsasnvidiaceochinaasharecomputingpowerchaino",
     "credotechnologycrdojustmadeastunningcomeback",
@@ -299,11 +297,11 @@
     "credofromcoppercablestoaimemoryboomnasdaqcrdo",
     "kionrecognizedin2026gartnermagicquadrantforcloudandaifinanci",
     "willeugatekeeperstatusreshapemicrosoftnasdaqmsftazure",
-    "credothefirmhasbecomeanopportunityratingupgradenasdaqcrdo"
+    "credothefirmhasbecomeanopportunityratingupgradenasdaqcrdo",
+    "crdovsmchpstockcomparisonsidebyside",
+    "googleovertookanthropicinaimodelspendingonopenrouterforthefi"
   ],
   "sent_articles": [
-    "allthreemajorusstockindexesfallphiladelphiasemiconductorinde",
-    "microsoftsaispendingfuelscloudgrowthbutlimitsoverallrevenueg",
     "asteralabsandcredoeachtradeabout60belowtheirhighsonlyonestil",
     "a69billionfunddumpsthese3stocks",
     "micronkeepsslidingwhyrbcstillsees114upside",
@@ -601,11 +599,11 @@
     "ciscosystemsseesaifuelingopticsgrowthashyperscalerdemandramp",
     "credosearningsovershadowedbycustomerconcentrationandmarginsa",
     "credofromcoppercablestoaimemoryboomnasdaqcrdo",
-    "credothefirmhasbecomeanopportunityratingupgradenasdaqcrdo"
+    "credothefirmhasbecomeanopportunityratingupgradenasdaqcrdo",
+    "crdovsmchpstockcomparisonsidebyside",
+    "googleovertookanthropicinaimodelspendingonopenrouterforthefi"
   ],
   "recent_sent_topics": [
-    "IP Infusion OcNOS 7.1 Extends EVPN Services from Data Center to WAN and Brings Lossless Congestion Control to 800G AI Fabrics (IP 인퓨전, 800G AI 패브릭을 위한 무손실 혼잡 제어 기술 출시)",
-    "Amazon Web Services Aims AI Tools at Office as Microsoft (NASDAQ:MSFT) Edges Lower Pre-Market Today (아마존 AWS, 오피스용 AI 도구 강화로 마이크로소프트 추격)",
     "Microsoft could reach $700 in 2027, though the author calls it a stretch and flags AI spending and market risks. (마이크로소프트 2027년 700달러 전망, 단 AI 지출 리스크 경고)",
     "Nadella Calls Outlook Outage a “Perfect Storm.” Microsoft’s 48% Azure Growth Must Carry January (나델라 CEO, 아웃룩 장애를 '퍼펙트 스톰'으로 규정... 1월 실적에서 애저 48% 성장 증명해야)",
     "Should You Buy, Sell or Hold AXTI Stock After a 220% Surge in a Year? (1년간 220% 급등한 AXTI, 지금 매수해야 할까? 광통신 반도체 소재 수요 급증)",
@@ -643,7 +641,9 @@
     "Cisco Systems Sees AI Fueling Optics Growth as Hyperscaler Demand Ramps Up (시스코, 하이퍼스케일러 수요 확대로 AI가 광통신 성장을 견인할 것으로 전망)",
     "Credo's earnings overshadowed by customer concentration and margins, analysts say (애널리스트들: 크레도의 실적은 고객 집중도와 마진 우려에 가려져)",
     "Credo: From Copper Cables To AI Memory Boom (NASDAQ:CRDO) (크레도: 구리 케이블에서 AI 메모리 붐으로의 전환 (NASDAQ:CRDO))",
-    "Credo: The Firm Has Become An Opportunity (Rating Upgrade) (NASDAQ:CRDO) (시킹알파: 크레도, 매력적인 매수 기회로 부상 (투자등급 상향))"
+    "Credo: The Firm Has Become An Opportunity (Rating Upgrade) (NASDAQ:CRDO) (시킹알파: 크레도, 매력적인 매수 기회로 부상 (투자등급 상향))",
+    "CRDO vs MCHP stock comparison - side by side (크레도(CRDO) 대 마이크로칩(MCHP) 주식 비교 분석)",
+    "Google Overtook Anthropic in AI Model Spending on OpenRouter “for the First Time in 2026.” That’s Great News for Alphabet (구글, 2026년 최초로 OpenRouter AI 모델 지출에서 앤스로픽 추월)"
   ],
   "seen_sec_filings": [
     "0001628280-26-068203",
@@ -703,6 +703,7 @@
     "2026-12-01_pre",
     "2026-12-01_regular",
     "2026-12-01_after",
-    "2026-12-02_pre"
+    "2026-12-02_pre",
+    "2026-12-02_regular"
   ]
 }
