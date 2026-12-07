@@ -1,7 +1,5 @@
 {
   "seen_articles": [
-    "azureaigatewayreachesgeneralavailabilityasastandaloneservice",
-    "crdodec2026117000callcrdo261204c00117000interactivestockchar",
     "crdodec2026175000putcrdo261231p00175000interactivestockchart",
     "marvellandcredowhichaistockhasmoreupsideaheadofearningstopst",
     "microsoftreleasesstandaloneaigatewaywithspendingcontrolsthat",
@@ -299,11 +297,11 @@
     "aiinfrastructurespendingsurgehitsasnagnewcloudslashescapital",
     "microsoftsazureturbobeatonrevenueandearningsraisedgrowthguid",
     "forgetamazonvsnvidiacredohasmoretogainfromamazonstrainiumonl",
-    "microsoftstockjusthaditsworstweeksince2020asnadellapostsaies"
+    "microsoftstockjusthaditsworstweeksince2020asnadellapostsaies",
+    "weeklyrecap2027spendingplansandmicrosoftcapacitydelays",
+    "topragdevelopmentcompaniestoworkwithin2027"
   ],
   "sent_articles": [
-    "microsoftischanginghowitpaysemployeesinitscloudunitmemofroma",
-    "premarketaistockssurgenvidiarisesover8",
     "credotechnologygroupstockand2undervaluedstockstowatch",
     "weeklyrecapazurerevenuegrowthandmaia300aichipunveiling",
     "microsoftstockoutlookazuregrowthandnewcopilotfeaturesfacea50",
@@ -601,11 +599,11 @@
     "forgetamazonvsnvidiacredohasmoretogainfromamazonstrainiumonl",
     "microsoftsazureturbobeatonrevenueandearningsraisedgrowthguid",
     "aiinfrastructurespendingsurgehitsasnagnewcloudslashescapital",
-    "microsoftstockjusthaditsworstweeksince2020asnadellapostsaies"
+    "microsoftstockjusthaditsworstweeksince2020asnadellapostsaies",
+    "weeklyrecap2027spendingplansandmicrosoftcapacitydelays",
+    "topragdevelopmentcompaniestoworkwithin2027"
   ],
   "recent_sent_topics": [
-    "ALAB Jumps 21% in a Month: Should You Buy, Sell or Hold the Stock? (아스테라 랩스(ALAB) 한 달간 21% 급등: 매수, 매도, 보유 중 어떤 선택을 해야 할까?)",
-    "Microsoft stock falls 2%: here's why (마이크로소프트 주가 2% 하락: AI 수익성 및 지출 효율성에 대한 시장의 의구심)",
     "Microsoft Shares Slide as OpenAI Revenue Growth Stalls Near $50 Billion (OpenAI 매출 성장 500억 달러 부근 정체 우려에 마이크로소프트 주가 하락)",
     "Prediction: The AI Boom Is Just Getting Started for This Magnificent 7 Stock (예측: 매그니피센트 7 종목 중 하나인 아마존에게 AI 붐은 이제 시작일 뿐)",
     "Azure Acceleration Validates Microsoft’s (MSFT) AI Capex Strategy (Azure 성장 가속화, 마이크로소프트의 AI 설비투자 전략 정당성 입증)",
@@ -643,7 +641,9 @@
     "Forget Amazon vs. Nvidia: Credo Has More to Gain From Amazon’s Trainium-Only Model (아마존 vs 엔비디아 구도는 잊어라: 아마존의 Trainium 전용 모델 전환의 최대 수혜주는 크레도(Credo))",
     "Microsoft's Azure Turbo: Beat on Revenue and Earnings, Raised Growth Guidance, Stock Jumped 15% (마이크로소프트 Azure 터보 엔진: 매출·수익 상회 및 가이던스 상향에 주가 15% 급등)",
     "AI infrastructure spending surge hits a snag; New Cloud slashes capital expenditure forecast by 40% (AI 인프라 지출 급증세에 제동; 뉴 클라우드(New Cloud), 자본 지출 전망치 40% 삭감)",
-    "Microsoft Stock Just Had Its Worst Week Since 2020 as Nadella Posts AI Essay (마이크로소프트, 나델라 CEO의 AI 에세이 발표에도 2020년 이후 최악의 주간 하락 기록)"
+    "Microsoft Stock Just Had Its Worst Week Since 2020 as Nadella Posts AI Essay (마이크로소프트, 나델라 CEO의 AI 에세이 발표에도 2020년 이후 최악의 주간 하락 기록)",
+    "Weekly Recap: 2027 spending plans and Microsoft capacity delays (주간 요약: 2027년 지출 계획과 마이크로소프트의 용량 확보 지연)",
+    "Top RAG Development Companies to Work With in 2027 (2027년 주목해야 할 주요 RAG(검색 증강 생성) 개발 기업 현황)"
   ],
   "seen_sec_filings": [
     "0001628280-26-068203",
@@ -712,6 +712,7 @@
     "2026-12-03_after",
     "2026-12-04_pre",
     "2026-12-04_regular",
-    "2026-12-04_after"
+    "2026-12-04_after",
+    "2026-12-07_pre"
   ]
 }
