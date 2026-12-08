@@ -8,8 +8,25 @@
     "20261126000470",
     "20261130001191",
     "20261204000043",
-    "20261207000029"
+    "20261207000029",
+    "20261208000137"
   ],
-  "scheduled_reminders": {},
+  "scheduled_reminders": {
+    "01860700": {
+      "corp_name": "인터엑스",
+      "rcept_no": "20261208000137",
+      "subscription_start_date": "2026-12-09",
+      "subscription_date": "2026.12.09 ~ 2026.12.10",
+      "lead_manager": "한국투자증권",
+      "confirmed_price": 8000,
+      "competition_rate": 83.81,
+      "lockup_ratio_pct": 0.08,
+      "score": 48,
+      "verdict_label": "청약 비추천 (D등급)",
+      "scalp_verdict": "⚡ 역발상 균등 단타 유력 (09:00~09:15 시초가 윗꼬리 매도)",
+      "final_comment": "AI 테마에도 불구하고 매우 낮은 수요예측 경쟁률과 미래 추정치 의존도가 높은 전형적인 기술특례 상장 리스크를 보유함.",
+      "reminded": false
+    }
+  },
   "last_weekly_calendar_date": "2026-12-06"
 }
