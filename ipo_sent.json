@@ -9,7 +9,8 @@
     "20261130001191",
     "20261204000043",
     "20261207000029",
-    "20261208000137"
+    "20261208000137",
+    "20261208000291"
   ],
   "scheduled_reminders": {
     "01860700": {
@@ -25,6 +26,21 @@
       "verdict_label": "청약 비추천 (D등급)",
       "scalp_verdict": "⚡ 역발상 균등 단타 유력 (09:00~09:15 시초가 윗꼬리 매도)",
       "final_comment": "AI 테마에도 불구하고 매우 낮은 수요예측 경쟁률과 미래 추정치 의존도가 높은 전형적인 기술특례 상장 리스크를 보유함.",
+      "reminded": false
+    },
+    "01706509": {
+      "corp_name": "다비오",
+      "rcept_no": "20261208000291",
+      "subscription_start_date": "2026-12-09",
+      "subscription_date": "2026.12.09 ~ 2026.12.10",
+      "lead_manager": "대신증권",
+      "confirmed_price": 10000,
+      "competition_rate": 74.28,
+      "lockup_ratio_pct": 0.01,
+      "score": 41,
+      "verdict_label": "청약 비추천 (D등급)",
+      "scalp_verdict": "⚡ 역발상 균등 단타 유력 (09:00~09:15 시초가 윗꼬리 매도)",
+      "final_comment": "기술특례 상장이나 지속적인 적자와 낮은 수요예측 경쟁률로 인해 보수적인 접근이 필요함",
       "reminded": false
     }
   },
