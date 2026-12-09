@@ -1,6 +1,5 @@
 {
   "seen_articles": [
-    "marvellvscredotechnologyiseitheraistockabuyasearningsapproac",
     "symbol__stockquotepriceandforecast",
     "lumilenscustomizationcomestooptics",
     "credostockischeaperthaninjunenotcheap",
@@ -299,10 +298,10 @@
     "credotechnologycrdo101revenuegrowthbutonecustomerishalfthebu",
     "marvellisgoingaftercredosbiggestbusiness",
     "eunamesawsandazurecloudgatekeepersegressfeebanarrivesnearlyf",
-    "aristanetworksstocktdcowenraisestargetto225usdollars"
+    "aristanetworksstocktdcowenraisestargetto225usdollars",
+    "marvelllaunches800gand16tcablestoextendcopperconnectivityfor"
   ],
   "sent_articles": [
-    "teradyneentegrispenguinsolutionskulickeandsoffaandasteralabs",
     "appliedoptoelectronicssignsmultiyearlongtermagreementwithdat",
     "fromsmilingtosellingwhycredotechnologycrdoisgettinghammered",
     "owncredostockwatchitsinventoryondec1",
@@ -601,10 +600,10 @@
     "aithreatwarningsoundedbymicrosoftpresidentitsnolongerathreat",
     "marvellactiveelectricalcablessupport800gand16taidatacenterco",
     "credotechnologycrdo101revenuegrowthbutonecustomerishalfthebu",
-    "eunamesawsandazurecloudgatekeepersegressfeebanarrivesnearlyf"
+    "eunamesawsandazurecloudgatekeepersegressfeebanarrivesnearlyf",
+    "marvelllaunches800gand16tcablestoextendcopperconnectivityfor"
   ],
   "recent_sent_topics": [
-    "Credo Technology Group Holding (CRDO) Stock: A Hidden Value Trap? Unpacking the Risks and Rewards (크레도 테크놀로지(CRDO): 숨겨진 가치 함정인가? 리스크와 보상 분석)",
     "Everyone is talking about \"AI capital expenditure cuts,\" and Bloomberg was the first to strike: \"AI cloud\" spending slashed by 40%, trimming $500 billion. (블룸버그, AI 클라우드 지출 전망치 40% 삭감... 약 5,000억 달러 증발 경고)",
     "How OpenAI Growth Concerns Will Impact Microsoft (MSFT) Investors (OpenAI 성장 둔화 우려가 마이크로소프트(MSFT) 투자자에게 미치는 영향)",
     "Accton stock: November revenue surges 106.6 percent on AI demand (Accton 11월 매출, AI 수요 힘입어 106.6% 폭증)",
@@ -643,7 +642,8 @@
     "AI Threat Warning Sounded By Microsoft President – It’s No Longer A Threat, The Attacks Are Global (마이크로소프트 사장, 글로벌 AI 보안 위협 경고: '더 이상 가상의 위협이 아니다')",
     "Marvell Active Electrical Cables Support 800G and 1.6T AI Data Center Connectivity (마벨, 800G 및 1.6T AI 데이터센터 연결을 위한 액티브 전기 케이블(AEC) 지원 발표)",
     "Credo Technology (CRDO): 101% Revenue Growth, but One Customer Is Half the Business (크레도 테크놀로지(CRDO): 101% 매출 성장 달성했으나, 단일 고객 비중 50% 육박)",
-    "EU Names AWS and Azure Cloud Gatekeepers; Egress Fee Ban Arrives Nearly Five Months Before Duties (EU, AWS 및 애저를 '게이트키퍼'로 지정하며 데이터 이전 수수료 금지 조치 시행)"
+    "EU Names AWS and Azure Cloud Gatekeepers; Egress Fee Ban Arrives Nearly Five Months Before Duties (EU, AWS 및 애저를 '게이트키퍼'로 지정하며 데이터 이전 수수료 금지 조치 시행)",
+    "Marvell launches 800G and 1.6T cables to extend copper connectivity for AI infrastructure (마벨, AI 인프라용 800G 및 1.6T AEC 출시로 구리 연결 솔루션 확장)"
   ],
   "seen_sec_filings": [
     "0001628280-26-068203",
@@ -718,6 +718,7 @@
     "2026-12-07_after",
     "2026-12-08_pre",
     "2026-12-08_regular",
-    "2026-12-08_after"
+    "2026-12-08_after",
+    "2026-12-09_pre"
   ]
 }
