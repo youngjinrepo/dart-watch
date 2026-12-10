@@ -1,8 +1,5 @@
 {
   "seen_articles": [
-    "amazongoogleseeaiclouddemandbroadenbeyondailabsdeutschebanks",
-    "theagenticofficeofthecfohasarrivedandmicrosoftisbuildingitin",
-    "microsoftstockisapproachingapotential2027breakout",
     "sp500inclusionchatteranda154revenuejumpliftasteralabsnasdaqa",
     "credotechnologynasdaqcrdorallies5premarketasinvestorspositio",
     "amazonwebservicesaimsaitoolsatofficeasmicrosoftnasdaqmsftedg",
@@ -299,13 +296,13 @@
     "predictionthiscouldbeoneofthebeststockstoownthrough2030",
     "palladyneaitoparticipateinnorthlandgrowthconference",
     "crdodec2026111000putcrdo261211p00111000interactivestockchart",
-    "credogenerationalbuyopportunityaiconnectivitywinnerseriously"
+    "credogenerationalbuyopportunityaiconnectivitywinnerseriously",
+    "crdojan2028310000putcrdo280121p00310000seasonalreturnschart",
+    "credocrdogenerationalbuyopportunityaiconnectivitywinnerserio",
+    "couldmicrosoftnasdaqmsftextendaroughly4slideafterbrusselslab"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "amazongoogleseeaiclouddemandbroadenbeyondailabsdeutschebanks",
-      "theagenticofficeofthecfohasarrivedandmicrosoftisbuildingitin",
-      "microsoftstockisapproachingapotential2027breakout",
       "sp500inclusionchatteranda154revenuejumpliftasteralabsnasdaqa",
       "credotechnologynasdaqcrdorallies5premarketasinvestorspositio",
       "amazonwebservicesaimsaitoolsatofficeasmicrosoftnasdaqmsftedg",
@@ -602,11 +599,13 @@
       "predictionthiscouldbeoneofthebeststockstoownthrough2030",
       "palladyneaitoparticipateinnorthlandgrowthconference",
       "crdodec2026111000putcrdo261211p00111000interactivestockchart",
-      "credogenerationalbuyopportunityaiconnectivitywinnerseriously"
+      "credogenerationalbuyopportunityaiconnectivitywinnerseriously",
+      "crdojan2028310000putcrdo280121p00310000seasonalreturnschart",
+      "credocrdogenerationalbuyopportunityaiconnectivitywinnerserio",
+      "couldmicrosoftnasdaqmsftextendaroughly4slideafterbrusselslab"
     ]
   },
   "sent_articles": [
-    "microsoftdowngradedtosellasaiinfrastructurecostssqueezecashf",
     "appliedoptoelectronicsaaoiwhatisbehindthefreshattention",
     "credotechnologyaheadofq2earningshowtoapproachthestocknow",
     "anthropicstockisdown33asaispendingrisksmount",
@@ -905,10 +904,10 @@
     "microsoftsspendingwarninghaswallstreetworriedagaininvestorsh",
     "canaccords300targetsaysasteralabsselloffwenttoofar",
     "predictionthiscouldbeoneofthebeststockstoownthrough2030",
-    "credogenerationalbuyopportunityaiconnectivitywinnerseriously"
+    "credogenerationalbuyopportunityaiconnectivitywinnerseriously",
+    "crdojan2028310000putcrdo280121p00310000seasonalreturnschart"
   ],
   "recent_sent_topics": [
-    "AI data center cables can be up and running in about 15 seconds. Marvell is sampling them now. (마벨, 15초 만에 가동 가능한 AI 데이터센터용 AEC 샘플링 시작)",
     "Marvell Takes Aim at Credo's Cable Business (마벨(Marvell), 크레도의 핵심 사업인 AEC 시장 정조준)",
     "What's Going On With Credo Technology Stock Tuesday? (화요일 크레도 테크놀로지 주가 변동성 확대 배경 분석)",
     "Microsoft Defends AI Spending as Revenue Climbs 18% and Shareholders Reject Proposals (마이크로소프트, 주주 반대에도 불구하고 AI 지출 확대 및 매출 18% 성장 달성)",
@@ -947,11 +946,11 @@
     "Microsoft’s Spending Warning Has Wall Street Worried Again. Investors Have Seen This Pivot Before. (마이크로소프트의 지출 경고에 월가 우려 재점화, 투자 효율성 검증 단계 진입)",
     "Canaccord’s $300 Target Says Astera Labs’ Selloff Went Too Far (캐너코드, 아스테라 랩스(ALAB) 목표가 300달러 제시: 과도한 매도세 이후 반등 전망)",
     "Prediction: This Could Be One of the Best Stocks to Own Through 2030 (2030년까지 보유하기 가장 좋은 주식 중 하나로 꼽히는 하이퍼스케일러 성장성)",
-    "Credo: Generational Buy Opportunity - AI Connectivity Winner Seriously Mispriced (크레도(CRDO): 세대적 매수 기회 - 심각하게 저평가된 AI 연결 솔루션의 승자)"
+    "Credo: Generational Buy Opportunity - AI Connectivity Winner Seriously Mispriced (크레도(CRDO): 세대적 매수 기회 - 심각하게 저평가된 AI 연결 솔루션의 승자)",
+    "CRDO Jan 2028 310.000 put (CRDO280121P00310000) Seasonal returns chart (CRDO 2028년 1월 만기 풋옵션 및 계절적 수익률 차트 업데이트)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "AI data center cables can be up and running in about 15 seconds. Marvell is sampling them now. (마벨, 15초 만에 가동 가능한 AI 데이터센터용 AEC 샘플링 시작)",
       "Marvell Takes Aim at Credo's Cable Business (마벨(Marvell), 크레도의 핵심 사업인 AEC 시장 정조준)",
       "What's Going On With Credo Technology Stock Tuesday? (화요일 크레도 테크놀로지 주가 변동성 확대 배경 분석)",
       "Microsoft Defends AI Spending as Revenue Climbs 18% and Shareholders Reject Proposals (마이크로소프트, 주주 반대에도 불구하고 AI 지출 확대 및 매출 18% 성장 달성)",
@@ -990,7 +989,8 @@
       "Microsoft’s Spending Warning Has Wall Street Worried Again. Investors Have Seen This Pivot Before. (마이크로소프트의 지출 경고에 월가 우려 재점화, 투자 효율성 검증 단계 진입)",
       "Canaccord’s $300 Target Says Astera Labs’ Selloff Went Too Far (캐너코드, 아스테라 랩스(ALAB) 목표가 300달러 제시: 과도한 매도세 이후 반등 전망)",
       "Prediction: This Could Be One of the Best Stocks to Own Through 2030 (2030년까지 보유하기 가장 좋은 주식 중 하나로 꼽히는 하이퍼스케일러 성장성)",
-      "Credo: Generational Buy Opportunity - AI Connectivity Winner Seriously Mispriced (크레도(CRDO): 세대적 매수 기회 - 심각하게 저평가된 AI 연결 솔루션의 승자)"
+      "Credo: Generational Buy Opportunity - AI Connectivity Winner Seriously Mispriced (크레도(CRDO): 세대적 매수 기회 - 심각하게 저평가된 AI 연결 솔루션의 승자)",
+      "CRDO Jan 2028 310.000 put (CRDO280121P00310000) Seasonal returns chart (CRDO 2028년 1월 만기 풋옵션 및 계절적 수익률 차트 업데이트)"
     ]
   },
   "seen_sec_filings": [
@@ -1074,6 +1074,7 @@
     "2026-12-09_pre",
     "2026-12-09_regular",
     "2026-12-09_after",
-    "2026-12-10_pre"
+    "2026-12-10_pre",
+    "2026-12-10_regular"
   ]
 }
