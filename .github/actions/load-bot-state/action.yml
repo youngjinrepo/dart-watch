@@ -1,0 +1,36 @@
+name: "Load bot state"
+description: "Load runtime state JSON files from the dedicated bot-state branch"
+
+inputs:
+  files:
+    description: "Space-separated list of state files to restore from bot-state"
+    required: true
+  fallback-head-parent:
+    description: "Fallback to HEAD~1 if bot-state branch does not exist yet"
+    required: false
+    default: "false"
+
+runs:
+  using: "composite"
+  steps:
+    - name: Restore state files from bot-state branch
+      shell: bash
+      env:
+        STATE_FILES: ${{ inputs.files }}
+        FALLBACK_HEAD_PARENT: ${{ inputs.fallback-head-parent }}
+      run: |
+        set -euo pipefail
+        if git ls-remote --exit-code --heads origin bot-state >/dev/null 2>&1; then
+          git fetch origin bot-state:refs/remotes/origin/bot-state
+          for f in $STATE_FILES; do
+            git checkout refs/remotes/origin/bot-state -- "$f" 2>/dev/null || true
+            git reset HEAD "$f" 2>/dev/null || true
+          done
+        elif [ "$FALLBACK_HEAD_PARENT" = "true" ]; then
+          for f in $STATE_FILES; do
+            if [ ! -f "$f" ]; then
+              git show "HEAD~1:$f" > "$f" 2>/dev/null || true
+              [ -s "$f" ] || rm -f "$f"
+            fi
+          done
+        fi

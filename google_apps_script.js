@@ -7,29 +7,37 @@
  * 지연 시간 0초로 즉시 실행시키는 스크립트입니다.
  *
  * [사용 방법 (딱 3분 소요)]
- * 1. GitHub 토큰 발급:
- *    - GitHub 우측 상단 프로필 클릭 -> Settings -> 좌측 맨 아래 Developer settings
- *    - Personal access tokens -> Tokens (classic) -> Generate new token (classic)
- *    - Note: "dart-watch-trigger", Expiration: "No expiration"
- *    - 권한 체크: [v] repo, [v] workflow 체크 후 맨 아래 Generate token 클릭
- *    - 생성된 토큰(ghp_... 형태) 복사
+ * 1. GitHub 토큰 발급 (Fine-grained PAT 권장):
+ *    - GitHub 우측 상단 프로필 클릭 -> Settings -> Developer settings
+ *    - Personal access tokens -> Fine-grained tokens -> Generate new token
+ *    - Repository access: Only select repositories -> dart-watch 선택
+ *    - Permissions -> Repository permissions -> Actions: Read and write 선택 후 생성
+ *    - (또는 Classic PAT 사용 시 repo + workflow 권한)
  *
- * 2. Google Apps Script 등록:
+ * 2. Google Apps Script 등록 (토큰은 코드가 아닌 스크립트 속성에 안전하게 저장):
  *    - https://script.google.com 접속 -> [새 프로젝트] 클릭
- *    - 기존 코드를 지우고 이 파일의 내용을 그대로 붙여넣기
- *    - 아래 GITHUB_TOKEN 변수에 복사한 토큰(ghp_...) 입력 후 저장(Ctrl+S)
+ *    - 이 파일의 내용을 그대로 붙여넣고 저장(Ctrl+S)
+ *    - 좌측 톱니바퀴 [프로젝트 설정] -> 맨 아래 [스크립트 속성] -> [스크립트 속성 추가]
+ *      · 속성: GITHUB_TOKEN
+ *      · 값: 발급받은 토큰 (github_pat_... 또는 ghp_...)
  *
  * 3. 자동 트리거 켜기:
  *    - 상단 실행할 함수 선택 드롭다운에서 [setupTrigger] 선택 후 [실행] 버튼 클릭
- *    - 권한 검토 팝업이 뜨면 [권한 검토] -> 본인 구글 계정 선택 -> [고급] -> [프로젝트(안전하지 않음)로 이동] -> [허용]
- *    - "트리거 설정 완료" 로그가 뜨면 끝! (이후 10분마다 시간을 체크하여 정시에 자동 실행됩니다)
+ *    - 권한 검토 팝업 승인 후 "트리거 설정 완료" 로그가 뜨면 끝!
  * ============================================================================
  */
 
 const GITHUB_OWNER = "youngjinrepo";
 const GITHUB_REPO = "dart-watch";
 const GITHUB_BRANCH = "main";
-const GITHUB_TOKEN = "여기에_발급받은_GITHUB_TOKEN을_붙여넣으세요"; // 예: "ghp_xxxxxxxxxxxxxxxxxxxx"
+
+/**
+ * 스크립트 속성(Script Properties)에서 GITHUB_TOKEN을 안전하게 조회합니다.
+ */
+function getGitHubToken() {
+  const token = PropertiesService.getScriptProperties().getProperty("GITHUB_TOKEN");
+  return token ? token.trim() : "";
+}
 
 /**
  * 10분마다 실행되며 현재 한국 시간(KST)을 확인해 각 워크플로우를 중복 없이 정시에 깨웁니다.
@@ -68,7 +76,7 @@ function schedulerTick() {
     const isIpo0830 = kstHour === 8 && kstMin >= 30;
     const isIpo1600 = kstHour === 16 && kstMin < 30;
     const isIpo2000 = kstHour === 20 && kstMin < 30;
-그
+
     if (isIpo0830) {
       triggerOncePerSlot("ipo.yml", `ipo_${kstDateStr}_08:30`);
     } else if (isIpo1600) {
@@ -77,13 +85,12 @@ function schedulerTick() {
       triggerOncePerSlot("ipo.yml", `ipo_${kstDateStr}_20:00`);
     }
   } else if (kstDayOfWeek === 7 && kstHour === 9 && kstMin < 30) {
-    triggerOncePerSlot("ipo.yml", `ipo_weekly_${kstDateStr}_09:00`);
+    triggerOncePerSlot("ipo.yml", `ipo_weekly_${kstDateStr}_09:00`, { weekly_calendar: true });
   }
 
   // -------------------------------------------------------------------------
   // 3) 미국 주식 밸류체인 & SEC 레이더 (us_news.yml): 1시간 간격 (월~토 매시 정각)
-  //    - 기업 뉴스/SEC 공시와 별개로 미국 장전(23:00 KST, 서머타임 22:00)·
-  //      장후(06:00 KST, 서머타임 05:00)·애프터 장후(10:00 KST, 서머타임 09:00) 시세 분리 발송
+  //    - 기업 뉴스/SEC 공시와 별개로 미국 장전·장후·애프터 시세 분리 발송 (휴장일 자동 생략)
   //    - 새로 올라온 SEC 공시나 미국 기사가 없으면 AI 호출 없이 1초 만에 조용히 종료됨
   // -------------------------------------------------------------------------
   const isMonToSat = kstDayOfWeek >= 1 && kstDayOfWeek <= 6;
@@ -95,7 +102,7 @@ function schedulerTick() {
 /**
  * 동일한 시간 슬롯(slotKey)에서는 딱 1번만 GitHub workflow_dispatch를 호출합니다.
  */
-function triggerOncePerSlot(workflowFile, slotKey) {
+function triggerOncePerSlot(workflowFile, slotKey, inputs) {
   const props = PropertiesService.getScriptProperties();
   const propName = `LAST_SLOT_${workflowFile}`;
   const lastSlot = props.getProperty(propName);
@@ -104,7 +111,7 @@ function triggerOncePerSlot(workflowFile, slotKey) {
     return; // 이미 이 시간대에 실행 완료됨
   }
 
-  const ok = dispatchGitHubWorkflow(workflowFile);
+  const ok = dispatchGitHubWorkflow(workflowFile, inputs);
   if (ok) {
     props.setProperty(propName, slotKey);
     Logger.log(`✅ [${workflowFile}] 정시 실행 트리거 완료 (${slotKey})`);
@@ -114,22 +121,28 @@ function triggerOncePerSlot(workflowFile, slotKey) {
 /**
  * GitHub REST API를 호출해 workflow_dispatch 이벤트를 즉시 발생시킵니다 (지연 0초).
  */
-function dispatchGitHubWorkflow(workflowFile) {
-  if (!GITHUB_TOKEN || GITHUB_TOKEN.indexOf("여기에_") !== -1) {
-    Logger.log("❌ GITHUB_TOKEN이 설정되지 않았습니다.");
+function dispatchGitHubWorkflow(workflowFile, inputs) {
+  const token = getGitHubToken();
+  if (!token || token.indexOf("여기에_") !== -1) {
+    Logger.log("❌ 스크립트 속성(Script Properties)에 GITHUB_TOKEN이 설정되지 않았습니다.");
     return false;
   }
 
   const url = `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/actions/workflows/${workflowFile}/dispatches`;
+  const body = { ref: GITHUB_BRANCH };
+  if (inputs && Object.keys(inputs).length > 0) {
+    body.inputs = inputs;
+  }
+
   const options = {
     method: "post",
     contentType: "application/json",
     headers: {
-      Authorization: `Bearer ${GITHUB_TOKEN}`,
+      Authorization: `Bearer ${token}`,
       Accept: "application/vnd.github+json",
       "X-GitHub-Api-Version": "2022-11-28",
     },
-    payload: JSON.stringify({ ref: GITHUB_BRANCH }),
+    payload: JSON.stringify(body),
     muteHttpExceptions: true,
   };
 

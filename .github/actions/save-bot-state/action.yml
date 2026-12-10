@@ -1,0 +1,83 @@
+name: "Save bot state"
+description: "Commit and push updated runtime state files to the bot-state branch with conflict retries"
+
+inputs:
+  files:
+    description: "Space-separated list of state files to persist to bot-state"
+    required: true
+  commit-prefix:
+    description: "Commit message prefix"
+    required: true
+
+runs:
+  using: "composite"
+  steps:
+    - name: Persist state files to bot-state branch
+      shell: bash
+      env:
+        STATE_FILES: ${{ inputs.files }}
+        COMMIT_PREFIX: ${{ inputs.commit-prefix }}
+      run: |
+        set -euo pipefail
+        git config --global user.email "action@github.com"
+        git config --global user.name "GitHub Action"
+
+        rm -rf /tmp/state-files /tmp/bot-state
+        mkdir -p /tmp/state-files
+        HAS_FILES=0
+        for f in $STATE_FILES; do
+          if [ -f "$f" ]; then
+            cp "$f" /tmp/state-files/
+            HAS_FILES=1
+          fi
+        done
+
+        if [ "$HAS_FILES" -eq 0 ]; then
+          echo "저장할 상태 파일 없음"
+          exit 0
+        fi
+
+        cleanup() {
+          git worktree remove --force /tmp/bot-state >/dev/null 2>&1 || true
+          rm -rf /tmp/state-files
+        }
+        trap cleanup EXIT
+
+        git worktree add --detach /tmp/bot-state
+        cd /tmp/bot-state
+
+        for attempt in 1 2 3 4 5; do
+          if git ls-remote --exit-code --heads origin bot-state >/dev/null 2>&1; then
+            git fetch origin bot-state:refs/remotes/origin/bot-state
+            git checkout -B bot-state refs/remotes/origin/bot-state
+          else
+            git checkout --orphan bot-state
+            git rm -rf . >/dev/null 2>&1 || true
+          fi
+
+          for f in $STATE_FILES; do
+            if [ -f "/tmp/state-files/$f" ]; then
+              cp "/tmp/state-files/$f" "./$f"
+              git add -f "$f"
+            fi
+          done
+
+          if git diff --cached --quiet; then
+            echo "변경사항 없음"
+            break
+          fi
+
+          git commit -m "${COMMIT_PREFIX} ($(date +'%Y-%m-%d %H:%M:%S'))"
+          if git push origin HEAD:refs/heads/bot-state; then
+            echo "✅ bot-state 푸시 완료"
+            break
+          fi
+
+          if [ "$attempt" -eq 5 ]; then
+            echo "❌ bot-state 푸시 재시도 초과"
+            exit 1
+          fi
+          delay=$((2 + RANDOM % 4))
+          echo "⚠️ 동시 푸시 충돌 감지, 최신 bot-state 반영 후 ${delay}초 뒤 재시도 ($attempt/5)..."
+          sleep "$delay"
+        done

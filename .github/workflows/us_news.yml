@@ -48,15 +48,12 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Load bot state from bot-state branch
-        run: |
-          if git ls-remote --exit-code --heads origin bot-state >/dev/null 2>&1; then
-            git fetch origin bot-state:refs/remotes/origin/bot-state
-            git checkout refs/remotes/origin/bot-state -- news_sent.json us_stock_profiles.json 2>/dev/null || true
-            git reset HEAD news_sent.json us_stock_profiles.json 2>/dev/null || true
-          fi
+        uses: ./.github/actions/load-bot-state
+        with:
+          files: "news_sent.json us_stock_profiles.json"
 
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
           python-version: '3.11'
           cache: 'pip'
@@ -71,75 +68,29 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           CHAT_ID: ${{ secrets.CHAT_ID }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          INPUT_TICKER: ${{ inputs.ticker }}
+          INPUT_REFRESH_PROFILE: ${{ inputs.refresh_profile }}
+          INPUT_INCLUDE_RECENT_SEC: ${{ inputs.include_recent_sec }}
+          INPUT_MARKET_SESSION: ${{ inputs.market_session }}
         run: |
-          ARGS=""
-          if [ -n "${{ inputs.ticker }}" ]; then
-            ARGS="$ARGS --ticker ${{ inputs.ticker }}"
+          ARGS=()
+          if [ -n "$INPUT_TICKER" ]; then
+            ARGS+=(--ticker "$INPUT_TICKER")
           fi
-          if [ "${{ inputs.refresh_profile }}" = "true" ]; then
-            ARGS="$ARGS --refresh-profile"
+          if [ "$INPUT_REFRESH_PROFILE" = "true" ]; then
+            ARGS+=(--refresh-profile)
           fi
-          if [ "${{ inputs.include_recent_sec }}" = "true" ]; then
-            ARGS="$ARGS --include-recent-sec"
+          if [ "$INPUT_INCLUDE_RECENT_SEC" = "true" ]; then
+            ARGS+=(--include-recent-sec)
           fi
-          if [ -n "${{ inputs.market_session }}" ]; then
-            ARGS="$ARGS --market-session ${{ inputs.market_session }}"
+          if [ -n "$INPUT_MARKET_SESSION" ]; then
+            ARGS+=(--market-session "$INPUT_MARKET_SESSION")
           fi
-          python news_main.py $ARGS
+          python news_main.py "${ARGS[@]}"
 
       - name: Save bot state to bot-state branch (Keep main clean)
-        run: |
-          git config --global user.email "action@github.com"
-          git config --global user.name "GitHub Action"
-
-          mkdir -p /tmp/state-files
-          STATE_FILES="news_sent.json us_stock_profiles.json"
-          HAS_FILES=0
-          for f in $STATE_FILES; do
-            if [ -f "$f" ]; then
-              cp "$f" /tmp/state-files/
-              HAS_FILES=1
-            fi
-          done
-          if [ "$HAS_FILES" -eq 0 ]; then
-            echo "저장할 상태 파일 없음"
-            exit 0
-          fi
-
-          git worktree add --detach /tmp/bot-state
-          cd /tmp/bot-state
-
-          for attempt in 1 2 3 4; do
-            if git ls-remote --exit-code --heads origin bot-state >/dev/null 2>&1; then
-              git fetch origin bot-state:refs/remotes/origin/bot-state
-              git checkout -B bot-state refs/remotes/origin/bot-state
-            else
-              git checkout --orphan bot-state
-              git rm -rf . >/dev/null 2>&1 || true
-            fi
-
-            cp /tmp/state-files/* . 2>/dev/null || true
-            for f in $STATE_FILES; do
-              if [ -f "$f" ]; then
-                git add -f "$f"
-              fi
-            done
-
-            if git diff --cached --quiet; then
-              echo "변경사항 없음"
-              break
-            fi
-
-            git commit -m "🇺🇸 미국 주식 & SEC 공시 이력 업데이트 ($(date +'%Y-%m-%d %H:%M:%S'))"
-            if git push origin HEAD:refs/heads/bot-state; then
-              echo "✅ bot-state 푸시 완료"
-              break
-            fi
-
-            if [ "$attempt" -eq 4 ]; then
-              echo "❌ bot-state 푸시 재시도 초과"
-              exit 1
-            fi
-            echo "⚠️ 동시 푸시 충돌 감지, 최신 bot-state 반영 후 재시도 ($attempt/4)..."
-            sleep 3
-          done
+        uses: ./.github/actions/save-bot-state
+        with:
+          files: "news_sent.json us_stock_profiles.json"
+          commit-prefix: "🇺🇸 미국 주식 & SEC 공시 이력 업데이트"

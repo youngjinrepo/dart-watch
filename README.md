@@ -81,31 +81,34 @@ python news_main.py --dry-run --market-session regular
 python news_main.py --dry-run --market-session after
 
 # 기업명으로 DART 고유번호(corp_code) 검색 / 당일 DART 응답 디버깅
-python find_corp_code.py
-python debug_dart.py
+python scripts/find_corp_code.py 메리츠금융지주
+python scripts/debug_dart.py
+
+# 단위 테스트 실행
+python -m unittest discover -s tests -v
 ```
 
 ---
 
 ## 📌 운영 및 유지보수 참고사항 (Reference Notes)
 
-### 1. `bot-state` 브랜치 분리 아키텍처
-- 발송 이력(`sent.json`, `ipo_sent.json`, `news_sent.json`)과 AI가 자동 생성한 프로필 캐시(`us_stock_profiles.json`)는 `main` 브랜치를 깔끔하게 유지하기 위해 GitHub 원격 **`bot-state` 브랜치**에 별도 저장됩니다.
-- 각 워크플로우(`.github/workflows/dart.yml`, `ipo.yml`, `us_news.yml`)는 **자신이 담당하는 상태 파일만** `bot-state`에서 읽고 덮어쓰며, 정각·16시 등 동시 실행 시 `git push` 충돌을 막기 위해 최대 4회 재시도(re-fetch 후 커밋)합니다.
-- 로컬에서 테스트 후 `.gitignore`에 포함된 `*_sent.json`은 원격 `bot-state`에 자동 반영되지 않으므로, 운영 상태 초기화/수정이 필요할 때는 `bot-state` 브랜치를 직접 checkout해 수정해야 합니다.
+### 1. `bot-state` 브랜치 분리 아키텍처 & 공통 모듈
+- 발송 이력(`sent.json`, `ipo_sent.json`, `news_sent.json`)과 AI가 자동 생성한 프로필 캐시(`us_stock_profiles.json`)는 `main` 브랜치를 깔끔하게 유지하기 위해 `.gitignore`에 포함되며 GitHub 원격 **`bot-state` 브랜치**에 별도 저장됩니다.
+- 각 워크플로우(`.github/workflows/dart.yml`, `ipo.yml`, `us_news.yml`)는 공통 Composite Action(`.github/actions/load-bot-state`, `.github/actions/save-bot-state`)을 통해 **자신이 담당하는 상태 파일만** 읽고 덮어쓰며, 동시 실행 시 랜덤 지터 백오프로 최대 5회 재시도합니다.
+- 텔레그램 발송·HTML 안전 절삭, Gemini 모델 폴백, DART 문서 조회, HTTP 세션 재시도 및 토큰 마스킹은 `common/` 패키지(`telegram.py`, `gemini.py`, `dart.py`, `http.py`, `config.py`)로 통합되어 있습니다.
 
 ### 2. Google Apps Script 정시 트리거 & GitHub PAT 관리
 - `google_apps_script.js`는 `PropertiesService`에 `LAST_SLOT_<workflow>` 키를 기록하여 10분 간격 실행 중 같은 시간 슬롯 내 중복 트리거를 방지합니다.
-- GitHub Personal Access Token(Classic, `repo` + `workflow` 권한)은 Google Apps Script 편집기 내 `GITHUB_TOKEN` 상수에 직접 입력해 사용하며, 절대 Git 저장소에 커밋하지 마세요. 토큰 만료/교체 시 Apps Script에서 교체 후 `testTriggerNow()`로 즉시 테스트할 수 있습니다.
+- GitHub Personal Access Token(**Fine-grained PAT**, 대상 저장소 `dart-watch`의 `Actions: Read and write` 권한 권장)은 코드에 직접 적지 않고 Google Apps Script 웹 편집기 → **프로젝트 설정 → 스크립트 속성(`GITHUB_TOKEN`)**에 등록해 사용하세요. 토큰 교체 후 `testTriggerNow()`로 즉시 연동 테스트할 수 있습니다.
 
 ### 3. Gemini API 모델 폴백 및 `thinkingConfig` 주의사항
-- 세 스크립트(`main.py`, `ipo_main.py`, `news_main.py`) 모두 무료 쿼터(`429`)나 일시 오류(`503`) 대응을 위해 `gemini-3-flash-preview` → `gemini-2.5-flash` → `gemini-3.1-flash-lite` 순으로 폴백합니다. (단, `ipo_main.py`의 정밀 JSON 추출은 `gemini-2.5-flash` URL 변수를 선언한 뒤 아래 루프에서 `models` 리스트로 덮어써 순회)
-- `gemini-3.1-flash-lite` 등 `flash-lite` 계열 모델은 `thinkingConfig` 파라미터를 지원하지 않아 요청 시 400 에러가 날 수 있으므로 `"flash-lite" not in model_name` 조건으로 분기되어 있습니다. 모델 목록 변경 시 이 조건을 함께 확인하세요.
+- 세 스크립트(`main.py`, `ipo_main.py`, `news_main.py`) 모두 `common/gemini.py`의 단일 폴백 체인(`gemini-3-flash-preview` → `gemini-2.5-flash` → `gemini-3.1-flash-lite`)을 공유합니다.
+- `gemini-3.1-flash-lite` 등 `flash-lite` 계열 모델은 `thinkingConfig` 파라미터를 지원하지 않아 요청 시 400 에러가 날 수 있으므로 `"flash-lite" not in model_name` 조건으로 분기되어 있습니다.
 
 ### 4. 미국 주식 티커 추가/갱신 및 SEC EDGAR 정책
-- `config.json`의 `news.us_tickers`에 티커를 추가하면 첫 실행 시 `us_stock_profiles.json`에 밸류체인 검색 프로필과 10자리 `sec_cik`가 자동 저장됩니다.
+- `config.json`의 `news.us_tickers`에 티커를 여러 개 추가해도 티커별 이력(`seen_articles_by_ticker`, `recent_sent_topics_by_ticker`)이 분리되어 공통 거시/경쟁사 뉴스 충돌이 발생하지 않습니다.
 - 사업 구조 변화 등으로 검색 키워드를 재생성하고 싶을 때는 `python news_main.py --ticker <TICKER> --refresh-profile`을 실행하세요.
-- `news_main.py`의 `SEC_HEADERS["User-Agent"]`는 SEC EDGAR API 정책상 `AppName/Version (ContactEmail)` 형식을 반드시 유지해야 합니다.
+- `news_main.py`의 SEC EDGAR `User-Agent`는 `.env` 또는 GitHub Secrets의 `SEC_USER_AGENT`로 실제 연락 이메일을 지정할 수 있으며, 미국 증시 정규 휴장일에는 시세 브리핑을 자동 생략합니다.
 
 ### 5. 공모주(IPO) 100점 스코어링 원문 결합 및 보류 기준
 - `[발행조건확정]` 정정신고서는 정정 내용만 담고 있어 재무제표나 유통가능 물량 표가 누락되는 경우가 많습니다. 이를 보완하기 위해 `ipo_main.py`는 원문 길이가 **25만 자 미만**일 때 최근 180일 내 동일 기업의 `투자설명서` 또는 `증권신고서(지분증권)`(15만 자 이상)를 자동으로 찾아 결합합니다.

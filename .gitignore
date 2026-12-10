@@ -13,6 +13,7 @@ __pycache__/
 *$py.class
 *.so
 .Python
+.pytest_cache/
 
 # IDE
 .vscode/
@@ -23,7 +24,8 @@ __pycache__/
 # AI
 .claude/
 
-# Bot runtime state files (stored in dedicated 'bot-state' branch on GitHub to prevent git conflicts on main)
+# Bot runtime state & cache files (stored in dedicated 'bot-state' branch on GitHub to prevent git conflicts on main)
 sent.json
 ipo_sent.json
 news_sent.json
+us_stock_profiles.json
