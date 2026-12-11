@@ -1,7 +1,5 @@
 {
   "seen_articles": [
-    "earningsflashcrdocredotechnologygroupholdingltdreportsq2reve",
-    "credotechnologygroupholdingcrdotopsq2epsby7coffersguidance",
     "credotechnologypostsbeatandraisereportbutstockdropslate",
     "crdorevenuemorethandoubledyoyq3guidancepointstofurthergrowth",
     "credotechnologyq22027revenuedoublesonaiconnectivitysurge",
@@ -299,12 +297,12 @@
     "loadtransferswitchesmarketto2035datacenterandbessdemanddrive",
     "theidealscriptforusstocksbofaamoderateslowdownin",
     "recessionchancesfor2027arenow30doublenormalperdianeswonkanai",
-    "marvellextendscopperreachforaiinterconnectswith800g16tactive"
+    "marvellextendscopperreachforaiinterconnectswith800g16tactive",
+    "microsoftsprofitsgrew32lastquarterbutitsstockisupjust16overt",
+    "asteralabsincalabstockpricenewsquoteandhistory"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "earningsflashcrdocredotechnologygroupholdingltdreportsq2reve",
-      "credotechnologygroupholdingcrdotopsq2epsby7coffersguidance",
       "credotechnologypostsbeatandraisereportbutstockdropslate",
       "crdorevenuemorethandoubledyoyq3guidancepointstofurthergrowth",
       "credotechnologyq22027revenuedoublesonaiconnectivitysurge",
@@ -602,11 +600,12 @@
       "loadtransferswitchesmarketto2035datacenterandbessdemanddrive",
       "theidealscriptforusstocksbofaamoderateslowdownin",
       "recessionchancesfor2027arenow30doublenormalperdianeswonkanai",
-      "marvellextendscopperreachforaiinterconnectswith800g16tactive"
+      "marvellextendscopperreachforaiinterconnectswith800g16tactive",
+      "microsoftsprofitsgrew32lastquarterbutitsstockisupjust16overt",
+      "asteralabsincalabstockpricenewsquoteandhistory"
     ]
   },
   "sent_articles": [
-    "techstockselloffdown13ismicrosoftabuynow",
     "metallicconduitsmarketforecastto2035datacenterbuildoutsandgr",
     "microsoftinvitecopilottothanksgivingdinnernasdaqmsft",
     "from800gto16twhythermoelectriccoolingteccouldbecomeacritical",
@@ -905,10 +904,10 @@
     "magicorangenamedmicrosoftssapartneroftheyear",
     "loadtransferswitchesmarketto2035datacenterandbessdemanddrive",
     "theidealscriptforusstocksbofaamoderateslowdownin",
-    "recessionchancesfor2027arenow30doublenormalperdianeswonkanai"
+    "recessionchancesfor2027arenow30doublenormalperdianeswonkanai",
+    "microsoftsprofitsgrew32lastquarterbutitsstockisupjust16overt"
   ],
   "recent_sent_topics": [
-    "AI Threat Warning Sounded By Microsoft President – It’s No Longer A Threat, The Attacks Are Global (마이크로소프트 사장, 글로벌 AI 보안 위협 경고: '더 이상 가상의 위협이 아니다')",
     "Marvell Active Electrical Cables Support 800G and 1.6T AI Data Center Connectivity (마벨, 800G 및 1.6T AI 데이터센터 연결을 위한 액티브 전기 케이블(AEC) 지원 발표)",
     "Credo Technology (CRDO): 101% Revenue Growth, but One Customer Is Half the Business (크레도 테크놀로지(CRDO): 101% 매출 성장 달성했으나, 단일 고객 비중 50% 육박)",
     "EU Names AWS and Azure Cloud Gatekeepers; Egress Fee Ban Arrives Nearly Five Months Before Duties (EU, AWS 및 애저를 '게이트키퍼'로 지정하며 데이터 이전 수수료 금지 조치 시행)",
@@ -947,11 +946,11 @@
     "MagicOrange named Microsoft's SA Partner of the Year (매직오렌지, 마이크로소프트 '올해의 남아공 파트너' 선정)",
     "Load Transfer Switches Market To 2035: Data Center and BESS Demand Drives 7–9% CAGR - News and Statistics (데이터센터 및 BESS 수요로 부하 전환 스위치 시장 2035년까지 연평균 7~9% 성장 전망)",
     "The Ideal Script for US Stocks? BofA: A Moderate Slowdown in… (BofA: 미국 증시의 이상적 시나리오는 '완만한 경기 둔화')",
-    "Recession Chances for 2027 Are “Now 30%,” Double Normal, per Diane Swonk. An AI Unwind Would Hit Nvidia First (2027년 경기 침체 확률 30%로 상승, AI 투자 거품 붕괴 시 엔비디아부터 타격)"
+    "Recession Chances for 2027 Are “Now 30%,” Double Normal, per Diane Swonk. An AI Unwind Would Hit Nvidia First (2027년 경기 침체 확률 30%로 상승, AI 투자 거품 붕괴 시 엔비디아부터 타격)",
+    "Microsoft’s Profits Grew 32% Last Quarter, but Its Stock Is Up Just 1.6% Over the Past Year (마이크로소프트, 지난 분기 순이익 32% 급증에도 불구하고 연간 주가 상승률은 1.6%에 그쳐)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "AI Threat Warning Sounded By Microsoft President – It’s No Longer A Threat, The Attacks Are Global (마이크로소프트 사장, 글로벌 AI 보안 위협 경고: '더 이상 가상의 위협이 아니다')",
       "Marvell Active Electrical Cables Support 800G and 1.6T AI Data Center Connectivity (마벨, 800G 및 1.6T AI 데이터센터 연결을 위한 액티브 전기 케이블(AEC) 지원 발표)",
       "Credo Technology (CRDO): 101% Revenue Growth, but One Customer Is Half the Business (크레도 테크놀로지(CRDO): 101% 매출 성장 달성했으나, 단일 고객 비중 50% 육박)",
       "EU Names AWS and Azure Cloud Gatekeepers; Egress Fee Ban Arrives Nearly Five Months Before Duties (EU, AWS 및 애저를 '게이트키퍼'로 지정하며 데이터 이전 수수료 금지 조치 시행)",
@@ -990,7 +989,8 @@
       "MagicOrange named Microsoft's SA Partner of the Year (매직오렌지, 마이크로소프트 '올해의 남아공 파트너' 선정)",
       "Load Transfer Switches Market To 2035: Data Center and BESS Demand Drives 7–9% CAGR - News and Statistics (데이터센터 및 BESS 수요로 부하 전환 스위치 시장 2035년까지 연평균 7~9% 성장 전망)",
       "The Ideal Script for US Stocks? BofA: A Moderate Slowdown in… (BofA: 미국 증시의 이상적 시나리오는 '완만한 경기 둔화')",
-      "Recession Chances for 2027 Are “Now 30%,” Double Normal, per Diane Swonk. An AI Unwind Would Hit Nvidia First (2027년 경기 침체 확률 30%로 상승, AI 투자 거품 붕괴 시 엔비디아부터 타격)"
+      "Recession Chances for 2027 Are “Now 30%,” Double Normal, per Diane Swonk. An AI Unwind Would Hit Nvidia First (2027년 경기 침체 확률 30%로 상승, AI 투자 거품 붕괴 시 엔비디아부터 타격)",
+      "Microsoft’s Profits Grew 32% Last Quarter, but Its Stock Is Up Just 1.6% Over the Past Year (마이크로소프트, 지난 분기 순이익 32% 급증에도 불구하고 연간 주가 상승률은 1.6%에 그쳐)"
     ]
   },
   "seen_sec_filings": [
@@ -1076,6 +1076,7 @@
     "2026-12-09_after",
     "2026-12-10_pre",
     "2026-12-10_regular",
-    "2026-12-10_after"
+    "2026-12-10_after",
+    "2026-12-11_pre"
   ]
 }
