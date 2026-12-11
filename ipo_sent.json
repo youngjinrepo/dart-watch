@@ -12,8 +12,25 @@
     "20261208000137",
     "20261208000291",
     "20261210000199",
-    "20261210000521"
+    "20261210000521",
+    "20261211000401"
   ],
-  "scheduled_reminders": {},
+  "scheduled_reminders": {
+    "01950720": {
+      "corp_name": "제논",
+      "rcept_no": "20261211000401",
+      "subscription_start_date": "2026-12-14",
+      "subscription_date": "2026.12.14 ~ 2026.12.15",
+      "lead_manager": "삼성증권",
+      "confirmed_price": 8000,
+      "competition_rate": 65.52,
+      "lockup_ratio_pct": 0.0025,
+      "score": 58,
+      "verdict_label": "청약 관망 (C등급)",
+      "scalp_verdict": "⚡ 역발상 균등 단타 유력 (09:00~09:15 시초가 윗꼬리 매도)",
+      "final_comment": "실적 성장세는 뚜렷하나 수요예측 참패로 공모가가 하단 미만에서 결정되었으며, 극도로 낮은 확약 비율과 현금흐름 악화가 단기 리스크임",
+      "reminded": false
+    }
+  },
   "last_weekly_calendar_date": "2026-12-06"
 }
