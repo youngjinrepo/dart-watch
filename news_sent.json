@@ -1,6 +1,5 @@
 {
   "seen_articles": [
-    "crdomaintainedoverweightbyjpmorganpricetargetcutto250",
     "credotechnologyearningscallsignalsbroadbasedgrowth",
     "threeaichipcompaniesfacecustomerconcentrationrisks",
     "crdolowermultiplesmissthestoryaiconnectivitydemandstilldrive",
@@ -299,11 +298,11 @@
     "microsoftazureservicesrestoredafteroutagelastingmorethan11ho",
     "msftstockpricemicrosoftazureoutagedisruptsglobalcloudservice",
     "marvelltechnologystockbofaupgradesratingtobuysets200target",
-    "marvellcoherentlatticesemiconductorupgradedbybankofamerica"
+    "marvellcoherentlatticesemiconductorupgradedbybankofamerica",
+    "microsoftpresidentdropsstarkwarningongrowingaithreat"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "crdomaintainedoverweightbyjpmorganpricetargetcutto250",
       "credotechnologyearningscallsignalsbroadbasedgrowth",
       "threeaichipcompaniesfacecustomerconcentrationrisks",
       "crdolowermultiplesmissthestoryaiconnectivitydemandstilldrive",
@@ -602,11 +601,11 @@
       "microsoftazureservicesrestoredafteroutagelastingmorethan11ho",
       "msftstockpricemicrosoftazureoutagedisruptsglobalcloudservice",
       "marvelltechnologystockbofaupgradesratingtobuysets200target",
-      "marvellcoherentlatticesemiconductorupgradedbybankofamerica"
+      "marvellcoherentlatticesemiconductorupgradedbybankofamerica",
+      "microsoftpresidentdropsstarkwarningongrowingaithreat"
     ]
   },
   "sent_articles": [
-    "credotechnologyearningsareimminentthesemostaccurateanalystsr",
     "awstakesonmicrosoftofficewithainativequickdocssheetsandslide",
     "amazoniscomingfortheofficefranchisebuysellorholdmicrosoftnow",
     "aoishyperscalerltacommits22bfor800gopticsandlasers",
@@ -905,10 +904,10 @@
     "aifirmsseepoorconsumerretentionbigspendingcontinues",
     "microsoftazureservicesrestoredafteroutagelastingmorethan11ho",
     "marvelltechnologystockbofaupgradesratingtobuysets200target",
-    "marvellcoherentlatticesemiconductorupgradedbybankofamerica"
+    "marvellcoherentlatticesemiconductorupgradedbybankofamerica",
+    "microsoftpresidentdropsstarkwarningongrowingaithreat"
   ],
   "recent_sent_topics": [
-    "Rambus Stock Has a New Growth Catalyst Wall Street May Be Underestimating (램버스(Rambus), 월가가 과소평가하고 있는 새로운 성장 동력 확보)",
     "A new data-center cable is 10x lighter and uses ~30% less power than comparable electrical cables. (기존 대비 10배 가볍고 전력 소모 30% 절감한 차세대 데이터센터 케이블 등장)",
     "Anthropic Takes 55% of Enterprise AI Model API Spending, per Menlo Ventures. Alphabet Has Ground to Make Up (앤스로픽, 기업용 AI 모델 API 지출의 55% 점유… 구글·MS 추격 과제)",
     "Cable Sales Surge Might Change The Case For Investing In Credo Stock (CRDO) (케이블 매출 급증, 크레도(CRDO) 투자 사례의 근본적 변화 예고)",
@@ -947,11 +946,11 @@
     "AI firms see poor consumer retention, big spending continues (AI 기업들의 낮은 소비자 유지율 직면, 그럼에도 막대한 지출은 지속)",
     "Microsoft Azure services restored after outage lasting more than 11 hours (마이크로소프트 애저(Azure), 11시간 이상의 장애 끝에 서비스 복구)",
     "Marvell Technology stock: BofA upgrades rating to Buy, sets $200 target (뱅크오브아메리카, 마블 테크놀로지 투자의견 '매수'로 상향 및 목표가 200달러 제시)",
-    "Marvell, Coherent, Lattice Semiconductor upgraded by Bank of America (뱅크오브아메리카(BofA), 마블·코히런트·래티스 반도체 투자의견 상향)"
+    "Marvell, Coherent, Lattice Semiconductor upgraded by Bank of America (뱅크오브아메리카(BofA), 마블·코히런트·래티스 반도체 투자의견 상향)",
+    "Microsoft President Drops Stark Warning on Growing AI Threat (마이크로소프트 사장, AI 위협 증가에 대한 강력한 경고 메시지 전달)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "Rambus Stock Has a New Growth Catalyst Wall Street May Be Underestimating (램버스(Rambus), 월가가 과소평가하고 있는 새로운 성장 동력 확보)",
       "A new data-center cable is 10x lighter and uses ~30% less power than comparable electrical cables. (기존 대비 10배 가볍고 전력 소모 30% 절감한 차세대 데이터센터 케이블 등장)",
       "Anthropic Takes 55% of Enterprise AI Model API Spending, per Menlo Ventures. Alphabet Has Ground to Make Up (앤스로픽, 기업용 AI 모델 API 지출의 55% 점유… 구글·MS 추격 과제)",
       "Cable Sales Surge Might Change The Case For Investing In Credo Stock (CRDO) (케이블 매출 급증, 크레도(CRDO) 투자 사례의 근본적 변화 예고)",
@@ -990,7 +989,8 @@
       "AI firms see poor consumer retention, big spending continues (AI 기업들의 낮은 소비자 유지율 직면, 그럼에도 막대한 지출은 지속)",
       "Microsoft Azure services restored after outage lasting more than 11 hours (마이크로소프트 애저(Azure), 11시간 이상의 장애 끝에 서비스 복구)",
       "Marvell Technology stock: BofA upgrades rating to Buy, sets $200 target (뱅크오브아메리카, 마블 테크놀로지 투자의견 '매수'로 상향 및 목표가 200달러 제시)",
-      "Marvell, Coherent, Lattice Semiconductor upgraded by Bank of America (뱅크오브아메리카(BofA), 마블·코히런트·래티스 반도체 투자의견 상향)"
+      "Marvell, Coherent, Lattice Semiconductor upgraded by Bank of America (뱅크오브아메리카(BofA), 마블·코히런트·래티스 반도체 투자의견 상향)",
+      "Microsoft President Drops Stark Warning on Growing AI Threat (마이크로소프트 사장, AI 위협 증가에 대한 강력한 경고 메시지 전달)"
     ]
   },
   "seen_sec_filings": [
