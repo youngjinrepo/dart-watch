@@ -1,6 +1,5 @@
 {
   "seen_articles": [
-    "credotechcrdoq22027earningscalltranscript",
     "credofromcoppercablestoaimemoryboomnasdaqcrdo",
     "kionrecognizedin2026gartnermagicquadrantforcloudandaifinanci",
     "willeugatekeeperstatusreshapemicrosoftnasdaqmsftazure",
@@ -299,11 +298,11 @@
     "microsoftmsftbringshealthcareaiintoclinicalworkflowsandmenta",
     "azurestorageoutageforcesindigointomanualcheckinandflightcanc",
     "microsoftazurehitbyglobaloutagestorageplatformglitchtriggers",
-    "aiinfrastructurestocksforhigherforlongerratesanddatacenterde"
+    "aiinfrastructurestocksforhigherforlongerratesanddatacenterde",
+    "microsoftazureoutagedisruptscloudservicesacrosssixcontinents"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "credotechcrdoq22027earningscalltranscript",
       "credofromcoppercablestoaimemoryboomnasdaqcrdo",
       "kionrecognizedin2026gartnermagicquadrantforcloudandaifinanci",
       "willeugatekeeperstatusreshapemicrosoftnasdaqmsftazure",
@@ -602,11 +601,11 @@
       "microsoftmsftbringshealthcareaiintoclinicalworkflowsandmenta",
       "azurestorageoutageforcesindigointomanualcheckinandflightcanc",
       "microsoftazurehitbyglobaloutagestorageplatformglitchtriggers",
-      "aiinfrastructurestocksforhigherforlongerratesanddatacenterde"
+      "aiinfrastructurestocksforhigherforlongerratesanddatacenterde",
+      "microsoftazureoutagedisruptscloudservicesacrosssixcontinents"
     ]
   },
   "sent_articles": [
-    "credotechnologyholdingq22027earningspreviewrecentcrdoinsider",
     "uschipstocksgainingfromsemiconductoronshoringandchinalightsu",
     "foundryandsnowflakebudgetcontrolsleavepartsofaiagentspending",
     "genemunstersaysaistockownerswillbemorethanrewardedayearfromn",
@@ -905,10 +904,10 @@
     "microsoftmsftbringshealthcareaiintoclinicalworkflowsandmenta",
     "azurestorageoutageforcesindigointomanualcheckinandflightcanc",
     "microsoftazurehitbyglobaloutagestorageplatformglitchtriggers",
-    "aiinfrastructurestocksforhigherforlongerratesanddatacenterde"
+    "aiinfrastructurestocksforhigherforlongerratesanddatacenterde",
+    "microsoftazureoutagedisruptscloudservicesacrosssixcontinents"
   ],
   "recent_sent_topics": [
-    "Ethernet Switch Market Surges 51.4% in 3Q26 (IDC 보고서: 3분기 글로벌 이더넷 스위치 시장 51.4% 급증)",
     "LSCC vs MRVL stock comparison - side by side (래티스 세미컨덕터(LSCC) vs 마벨(MRVL) 주식 비교 분석)",
     "MagicOrange named Microsoft's SA Partner of the Year (매직오렌지, 마이크로소프트 '올해의 남아공 파트너' 선정)",
     "Load Transfer Switches Market To 2035: Data Center and BESS Demand Drives 7–9% CAGR - News and Statistics (데이터센터 및 BESS 수요로 부하 전환 스위치 시장 2035년까지 연평균 7~9% 성장 전망)",
@@ -947,11 +946,11 @@
     "Microsoft (MSFT) Brings Healthcare AI Into Clinical Workflows And Mental Health (마이크로소프트, 헬스케어 AI를 임상 워크플로우 및 정신 건강 분야로 확대)",
     "Azure storage outage forces IndiGo into manual check-in and flight cancellations (애저(Azure) 스토리지 장애로 인디고 항공 수동 체크인 및 항공편 취소 사태 발생)",
     "Microsoft Azure Hit by Global Outage; Storage Platform Glitch Triggers Warnings for Japan, South Korea Regions (마이크로소프트 애저(Azure) 글로벌 장애 발생; 한국·일본 지역 스토리지 플랫폼 결함 경고)",
-    "AI Infrastructure Stocks For Higher For Longer Rates and Data Center Demand (고금리 장기화 국면에서도 유망한 AI 인프라 및 데이터센터 관련주 선정)"
+    "AI Infrastructure Stocks For Higher For Longer Rates and Data Center Demand (고금리 장기화 국면에서도 유망한 AI 인프라 및 데이터센터 관련주 선정)",
+    "Microsoft Azure outage disrupts cloud services across six continents (마이크로소프트 애저(Azure) 장애, 6개 대륙 클라우드 서비스 중단 초래)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "Ethernet Switch Market Surges 51.4% in 3Q26 (IDC 보고서: 3분기 글로벌 이더넷 스위치 시장 51.4% 급증)",
       "LSCC vs MRVL stock comparison - side by side (래티스 세미컨덕터(LSCC) vs 마벨(MRVL) 주식 비교 분석)",
       "MagicOrange named Microsoft's SA Partner of the Year (매직오렌지, 마이크로소프트 '올해의 남아공 파트너' 선정)",
       "Load Transfer Switches Market To 2035: Data Center and BESS Demand Drives 7–9% CAGR - News and Statistics (데이터센터 및 BESS 수요로 부하 전환 스위치 시장 2035년까지 연평균 7~9% 성장 전망)",
@@ -990,7 +989,8 @@
       "Microsoft (MSFT) Brings Healthcare AI Into Clinical Workflows And Mental Health (마이크로소프트, 헬스케어 AI를 임상 워크플로우 및 정신 건강 분야로 확대)",
       "Azure storage outage forces IndiGo into manual check-in and flight cancellations (애저(Azure) 스토리지 장애로 인디고 항공 수동 체크인 및 항공편 취소 사태 발생)",
       "Microsoft Azure Hit by Global Outage; Storage Platform Glitch Triggers Warnings for Japan, South Korea Regions (마이크로소프트 애저(Azure) 글로벌 장애 발생; 한국·일본 지역 스토리지 플랫폼 결함 경고)",
-      "AI Infrastructure Stocks For Higher For Longer Rates and Data Center Demand (고금리 장기화 국면에서도 유망한 AI 인프라 및 데이터센터 관련주 선정)"
+      "AI Infrastructure Stocks For Higher For Longer Rates and Data Center Demand (고금리 장기화 국면에서도 유망한 AI 인프라 및 데이터센터 관련주 선정)",
+      "Microsoft Azure outage disrupts cloud services across six continents (마이크로소프트 애저(Azure) 장애, 6개 대륙 클라우드 서비스 중단 초래)"
     ]
   },
   "seen_sec_filings": [
