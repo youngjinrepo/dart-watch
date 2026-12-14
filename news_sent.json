@@ -1,7 +1,5 @@
 {
   "seen_articles": [
-    "hyperscalersspend3853ofrevenueoncapexasinvestorsweighthepayo",
-    "jitteranalyzersmarketto20356grolloutanddatacentervalidationf",
     "asteralabsfell83aftermarvellsceosaid",
     "crdomaintainedoverweightbyjpmorganpricetargetcutto250",
     "credotechnologyearningscallsignalsbroadbasedgrowth",
@@ -299,12 +297,12 @@
     "metaoutageinstagramfacebookmuseandwhatsappdownnowrecovering",
     "aifirmsseepoorconsumerretentionbigspendingcontinues",
     "indigostockpricedownnearly1inearlytradeasmicrosoftazureoutag",
-    "microsoftazureservicesrestoredafteroutagelastingmorethan11ho"
+    "microsoftazureservicesrestoredafteroutagelastingmorethan11ho",
+    "msftstockpricemicrosoftazureoutagedisruptsglobalcloudservice",
+    "marvelltechnologystockbofaupgradesratingtobuysets200target"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "hyperscalersspend3853ofrevenueoncapexasinvestorsweighthepayo",
-      "jitteranalyzersmarketto20356grolloutanddatacentervalidationf",
       "asteralabsfell83aftermarvellsceosaid",
       "crdomaintainedoverweightbyjpmorganpricetargetcutto250",
       "credotechnologyearningscallsignalsbroadbasedgrowth",
@@ -602,11 +600,12 @@
       "metaoutageinstagramfacebookmuseandwhatsappdownnowrecovering",
       "aifirmsseepoorconsumerretentionbigspendingcontinues",
       "indigostockpricedownnearly1inearlytradeasmicrosoftazureoutag",
-      "microsoftazureservicesrestoredafteroutagelastingmorethan11ho"
+      "microsoftazureservicesrestoredafteroutagelastingmorethan11ho",
+      "msftstockpricemicrosoftazureoutagedisruptsglobalcloudservice",
+      "marvelltechnologystockbofaupgradesratingtobuysets200target"
     ]
   },
   "sent_articles": [
-    "asteralabsalabstockpriceipogrowthoutlookguide",
     "economicweekaheadjobsreportfedsignalsandearningsinfocus",
     "credotechnologyearningsareimminentthesemostaccurateanalystsr",
     "awstakesonmicrosoftofficewithainativequickdocssheetsandslide",
@@ -905,10 +904,10 @@
     "donttakeloanslayoffsarecomingin2027techiepleadsemployeestoav",
     "metaoutageinstagramfacebookmuseandwhatsappdownnowrecovering",
     "aifirmsseepoorconsumerretentionbigspendingcontinues",
-    "microsoftazureservicesrestoredafteroutagelastingmorethan11ho"
+    "microsoftazureservicesrestoredafteroutagelastingmorethan11ho",
+    "marvelltechnologystockbofaupgradesratingtobuysets200target"
   ],
   "recent_sent_topics": [
-    "AWS and Microsoft Azure face EU DMA obligations after being labeled digital gatekeepers (AWS 및 마이크로소프트 애저, EU 디지털시장법(DMA) '게이트키퍼' 지정에 따른 규제 직면)",
     "AAOI Stock Dips 80% in the Past 6 Months: Should You Buy, Sell or Hold? (AAOI 주가 지난 6개월간 80% 폭락: 매수, 매도 또는 보유?)",
     "Rambus Stock Has a New Growth Catalyst Wall Street May Be Underestimating (램버스(Rambus), 월가가 과소평가하고 있는 새로운 성장 동력 확보)",
     "A new data-center cable is 10x lighter and uses ~30% less power than comparable electrical cables. (기존 대비 10배 가볍고 전력 소모 30% 절감한 차세대 데이터센터 케이블 등장)",
@@ -947,11 +946,11 @@
     "Don't take loans, layoffs are coming in 2027: Techie pleads employees to avoid needless spending and brace (2027년 테크 업계 대규모 해고 예고: 불필요한 지출 자제 경고)",
     "Meta outage: Instagram, Facebook, Muse and WhatsApp down, now recovering (메타(Meta) 서비스 장애: 인스타그램, 페이스북, 왓츠앱 중단 후 복구 중)",
     "AI firms see poor consumer retention, big spending continues (AI 기업들의 낮은 소비자 유지율 직면, 그럼에도 막대한 지출은 지속)",
-    "Microsoft Azure services restored after outage lasting more than 11 hours (마이크로소프트 애저(Azure), 11시간 이상의 장애 끝에 서비스 복구)"
+    "Microsoft Azure services restored after outage lasting more than 11 hours (마이크로소프트 애저(Azure), 11시간 이상의 장애 끝에 서비스 복구)",
+    "Marvell Technology stock: BofA upgrades rating to Buy, sets $200 target (뱅크오브아메리카, 마블 테크놀로지 투자의견 '매수'로 상향 및 목표가 200달러 제시)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "AWS and Microsoft Azure face EU DMA obligations after being labeled digital gatekeepers (AWS 및 마이크로소프트 애저, EU 디지털시장법(DMA) '게이트키퍼' 지정에 따른 규제 직면)",
       "AAOI Stock Dips 80% in the Past 6 Months: Should You Buy, Sell or Hold? (AAOI 주가 지난 6개월간 80% 폭락: 매수, 매도 또는 보유?)",
       "Rambus Stock Has a New Growth Catalyst Wall Street May Be Underestimating (램버스(Rambus), 월가가 과소평가하고 있는 새로운 성장 동력 확보)",
       "A new data-center cable is 10x lighter and uses ~30% less power than comparable electrical cables. (기존 대비 10배 가볍고 전력 소모 30% 절감한 차세대 데이터센터 케이블 등장)",
@@ -990,7 +989,8 @@
       "Don't take loans, layoffs are coming in 2027: Techie pleads employees to avoid needless spending and brace (2027년 테크 업계 대규모 해고 예고: 불필요한 지출 자제 경고)",
       "Meta outage: Instagram, Facebook, Muse and WhatsApp down, now recovering (메타(Meta) 서비스 장애: 인스타그램, 페이스북, 왓츠앱 중단 후 복구 중)",
       "AI firms see poor consumer retention, big spending continues (AI 기업들의 낮은 소비자 유지율 직면, 그럼에도 막대한 지출은 지속)",
-      "Microsoft Azure services restored after outage lasting more than 11 hours (마이크로소프트 애저(Azure), 11시간 이상의 장애 끝에 서비스 복구)"
+      "Microsoft Azure services restored after outage lasting more than 11 hours (마이크로소프트 애저(Azure), 11시간 이상의 장애 끝에 서비스 복구)",
+      "Marvell Technology stock: BofA upgrades rating to Buy, sets $200 target (뱅크오브아메리카, 마블 테크놀로지 투자의견 '매수'로 상향 및 목표가 200달러 제시)"
     ]
   },
   "seen_sec_filings": [
