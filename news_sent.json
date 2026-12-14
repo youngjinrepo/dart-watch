@@ -1,7 +1,5 @@
 {
   "seen_articles": [
-    "aicapexneeds3trillionofnewannualspendingfromtheeconomywarnsb",
-    "credosrevenuedoubledbutonecustomerisapproximately50ofitheres",
     "credoreportsstrongq2earningsbuysellorholdthestock",
     "credotechnologygroupq3resultssalesforecast645m655m",
     "2reasonsamazoncouldbeamuchbiggercompanyby2030",
@@ -299,12 +297,12 @@
     "muskaihasbeeninrecursiveselfimprovementforawhilethatkeepsnvi",
     "credotechnologygroupnasdaqcrdosinkstoayearlylowasrivalsclose",
     "microsoftstocksmovelowerafteran11hourazurestorageoutage",
-    "viaviridesonaidatacenterdemandcangrowthmomentumcontinue"
+    "viaviridesonaidatacenterdemandcangrowthmomentumcontinue",
+    "crdodec202669000putcrdo261218p00069000interactivestockchart",
+    "thepathfromaispendtoaivaluerunsthroughyourinfrastructure"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "aicapexneeds3trillionofnewannualspendingfromtheeconomywarnsb",
-      "credosrevenuedoubledbutonecustomerisapproximately50ofitheres",
       "credoreportsstrongq2earningsbuysellorholdthestock",
       "credotechnologygroupq3resultssalesforecast645m655m",
       "2reasonsamazoncouldbeamuchbiggercompanyby2030",
@@ -602,11 +600,12 @@
       "muskaihasbeeninrecursiveselfimprovementforawhilethatkeepsnvi",
       "credotechnologygroupnasdaqcrdosinkstoayearlylowasrivalsclose",
       "microsoftstocksmovelowerafteran11hourazurestorageoutage",
-      "viaviridesonaidatacenterdemandcangrowthmomentumcontinue"
+      "viaviridesonaidatacenterdemandcangrowthmomentumcontinue",
+      "crdodec202669000putcrdo261218p00069000interactivestockchart",
+      "thepathfromaispendtoaivaluerunsthroughyourinfrastructure"
     ]
   },
   "sent_articles": [
-    "chipindexjumps47headingintoabusystretchofearnings",
     "whatwillcredotechnologynasdaqcrdorevealaboutaigrowth",
     "3usaichipstocksworthwatchingasdatacenterdemandbuilds",
     "credotechstockrises413aheadofq22027earnings",
@@ -905,10 +904,10 @@
     "muskaihasbeeninrecursiveselfimprovementforawhilethatkeepsnvi",
     "credotechnologygroupnasdaqcrdosinkstoayearlylowasrivalsclose",
     "microsoftstocksmovelowerafteran11hourazurestorageoutage",
-    "viaviridesonaidatacenterdemandcangrowthmomentumcontinue"
+    "viaviridesonaidatacenterdemandcangrowthmomentumcontinue",
+    "thepathfromaispendtoaivaluerunsthroughyourinfrastructure"
   ],
   "recent_sent_topics": [
-    "ADI vs AVGO (아날로그 디바이스(ADI) vs 브로드컴(AVGO) 비교 분석)",
     "Dense Wavelength-Division Multiplexing Transceivers Market To 2035: 400G/800G Coherent Optics Demand Accelerates Growth - News and Statistics (DWDM 트랜시버 시장 2035년 전망: 400G/800G 코히어런트 광학 수요로 성장 가속)",
     "Applied Optoelectronics Races to Expand Output as Data Center Demand Outstrips Supply (어플라이드 옵토일렉트로닉스(AAOI), 데이터센터 수요 폭증에 따른 생산 능력 긴급 확대)",
     "Could Microsoft (NASDAQ:MSFT) Keep Sliding After a 3.6% Drop to Near 441 Tied to AI Infrastructure Concerns? (마이크로소프트, AI 인프라 우려로 3.6% 하락 후 추가 조정 가능성 제기)",
@@ -947,11 +946,11 @@
     "Musk: AI Has Been in “Recursive Self-Improvement for a While.” That Keeps Nvidia’s Biggest Customers Spending (일론 머스크: 'AI의 재귀적 자기 개선'이 엔비디아 대형 고객들의 지출을 지속시킬 것)",
     "Credo Technology Group (NASDAQ:CRDO) Sinks To A Yearly Low As Rivals Close In (크레도 테크놀로지(CRDO), 경쟁사 추격에 연중 최저치 경신)",
     "Microsoft Stocks Move Lower After an 11-Hour Azure Storage Outage (마이크로소프트, 11시간 애저(Azure) 장애 후 주가 하락)",
-    "VIAVI Rides on AI Data Center Demand: Can Growth Momentum Continue? (비아비(VIAVI), AI 데이터센터 수요로 성장 가속화)"
+    "VIAVI Rides on AI Data Center Demand: Can Growth Momentum Continue? (비아비(VIAVI), AI 데이터센터 수요로 성장 가속화)",
+    "The path from AI spend to AI value runs through your infrastructure (마이크로소프트 애저: AI 지출을 가치로 전환하는 핵심은 '인프라 최적화')"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "ADI vs AVGO (아날로그 디바이스(ADI) vs 브로드컴(AVGO) 비교 분석)",
       "Dense Wavelength-Division Multiplexing Transceivers Market To 2035: 400G/800G Coherent Optics Demand Accelerates Growth - News and Statistics (DWDM 트랜시버 시장 2035년 전망: 400G/800G 코히어런트 광학 수요로 성장 가속)",
       "Applied Optoelectronics Races to Expand Output as Data Center Demand Outstrips Supply (어플라이드 옵토일렉트로닉스(AAOI), 데이터센터 수요 폭증에 따른 생산 능력 긴급 확대)",
       "Could Microsoft (NASDAQ:MSFT) Keep Sliding After a 3.6% Drop to Near 441 Tied to AI Infrastructure Concerns? (마이크로소프트, AI 인프라 우려로 3.6% 하락 후 추가 조정 가능성 제기)",
@@ -990,7 +989,8 @@
       "Musk: AI Has Been in “Recursive Self-Improvement for a While.” That Keeps Nvidia’s Biggest Customers Spending (일론 머스크: 'AI의 재귀적 자기 개선'이 엔비디아 대형 고객들의 지출을 지속시킬 것)",
       "Credo Technology Group (NASDAQ:CRDO) Sinks To A Yearly Low As Rivals Close In (크레도 테크놀로지(CRDO), 경쟁사 추격에 연중 최저치 경신)",
       "Microsoft Stocks Move Lower After an 11-Hour Azure Storage Outage (마이크로소프트, 11시간 애저(Azure) 장애 후 주가 하락)",
-      "VIAVI Rides on AI Data Center Demand: Can Growth Momentum Continue? (비아비(VIAVI), AI 데이터센터 수요로 성장 가속화)"
+      "VIAVI Rides on AI Data Center Demand: Can Growth Momentum Continue? (비아비(VIAVI), AI 데이터센터 수요로 성장 가속화)",
+      "The path from AI spend to AI value runs through your infrastructure (마이크로소프트 애저: AI 지출을 가치로 전환하는 핵심은 '인프라 최적화')"
     ]
   },
   "seen_sec_filings": [
