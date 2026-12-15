@@ -1,7 +1,5 @@
 {
   "seen_articles": [
-    "snowflakeraisesits1billionazurecommitmenttomultiplebillions",
-    "ismicrosoftmsftpricedforperfectiononaicashflow",
     "easttenderoptoelectronicsfy2026q3earningscalltaiwanseasttend",
     "canomniconnectbecomecredosthirdbilliondollarfranchise",
     "easttenderoptoelectronicsearningscalldecember42026",
@@ -299,12 +297,12 @@
     "msftstockslidesto428asaispendingandopenaiconcernsgrow",
     "nvidiaoffersamazonuptoayeartopayforaichipsft",
     "whatinvestorsgotwrongaboutcredotechnologygroupbeforethedrop",
-    "crdodec202693000callcrdo261218c00093000interactivestockchart"
+    "crdodec202693000callcrdo261218c00093000interactivestockchart",
+    "crdodec202693000putcrdo261224p00093000interactivestockchart",
+    "analyststargetaienergyandconsumerstocksintuesdaycalls"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "snowflakeraisesits1billionazurecommitmenttomultiplebillions",
-      "ismicrosoftmsftpricedforperfectiononaicashflow",
       "easttenderoptoelectronicsfy2026q3earningscalltaiwanseasttend",
       "canomniconnectbecomecredosthirdbilliondollarfranchise",
       "easttenderoptoelectronicsearningscalldecember42026",
@@ -602,11 +600,12 @@
       "msftstockslidesto428asaispendingandopenaiconcernsgrow",
       "nvidiaoffersamazonuptoayeartopayforaichipsft",
       "whatinvestorsgotwrongaboutcredotechnologygroupbeforethedrop",
-      "crdodec202693000callcrdo261218c00093000interactivestockchart"
+      "crdodec202693000callcrdo261218c00093000interactivestockchart",
+      "crdodec202693000putcrdo261224p00093000interactivestockchart",
+      "analyststargetaienergyandconsumerstocksintuesdaycalls"
     ]
   },
   "sent_articles": [
-    "anthropicsbestcustomersarecuttingfirstthemostaipilledcompani",
     "moodyswarnssixmajoruscloudprovidersaicapextotop1trillionnext",
     "tencenthunyuanresearchertanxujoinsagibottolead100personteamd",
     "crdojan2027170000callcrdo270108c00170000seasonalreturnschart",
@@ -905,10 +904,10 @@
     "msftstockslidesto428asaispendingandopenaiconcernsgrow",
     "nvidiaoffersamazonuptoayeartopayforaichipsft",
     "whatinvestorsgotwrongaboutcredotechnologygroupbeforethedrop",
-    "crdodec202693000callcrdo261218c00093000interactivestockchart"
+    "crdodec202693000callcrdo261218c00093000interactivestockchart",
+    "analyststargetaienergyandconsumerstocksintuesdaycalls"
   ],
   "recent_sent_topics": [
-    "Sunday Roundup #14: Oracle And Micron Earnings On Deck As Macro Headwinds Wreak Havoc (NASDAQ:CRDO) (선데이 라운드업: 오라클·마이크론 실적 발표 앞두고 매크로 역풍이 시장 강타 (CRDO 언급))",
     "Microsoft (MSFT) Brings Healthcare AI Into Clinical Workflows And Mental Health (마이크로소프트, 헬스케어 AI를 임상 워크플로우 및 정신 건강 분야로 확대)",
     "Azure storage outage forces IndiGo into manual check-in and flight cancellations (애저(Azure) 스토리지 장애로 인디고 항공 수동 체크인 및 항공편 취소 사태 발생)",
     "Microsoft Azure Hit by Global Outage; Storage Platform Glitch Triggers Warnings for Japan, South Korea Regions (마이크로소프트 애저(Azure) 글로벌 장애 발생; 한국·일본 지역 스토리지 플랫폼 결함 경고)",
@@ -947,11 +946,11 @@
     "MSFT Stock Slides to $428 as AI Spending and OpenAI Concerns Grow (MSFT 주가 428달러로 하락, AI 지출 및 OpenAI 관련 우려 심화)",
     "Nvidia offers Amazon up to a year to pay for AI chips: FT (엔비디아, 아마존에 AI 칩 대금 결제 최대 1년 유예 혜택 제공)",
     "What Investors Got Wrong About Credo Technology Group Before The Drop (주가 폭락 전, 투자자들이 크레도 테크놀로지에 대해 간과했던 사실들)",
-    "CRDO Dec 2026 93.000 call (CRDO261218C00093000) interactive stock chart – Yahoo Finance (CRDO 2026년 12월 만기 행사가 93달러 콜옵션 거래 데이터 업데이트)"
+    "CRDO Dec 2026 93.000 call (CRDO261218C00093000) interactive stock chart – Yahoo Finance (CRDO 2026년 12월 만기 행사가 93달러 콜옵션 거래 데이터 업데이트)",
+    "Analysts Target AI, Energy and Consumer Stocks in Tuesday Calls (화요일 애널리스트 리포트: AI, 에너지 및 소비재 섹터 주목)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "Sunday Roundup #14: Oracle And Micron Earnings On Deck As Macro Headwinds Wreak Havoc (NASDAQ:CRDO) (선데이 라운드업: 오라클·마이크론 실적 발표 앞두고 매크로 역풍이 시장 강타 (CRDO 언급))",
       "Microsoft (MSFT) Brings Healthcare AI Into Clinical Workflows And Mental Health (마이크로소프트, 헬스케어 AI를 임상 워크플로우 및 정신 건강 분야로 확대)",
       "Azure storage outage forces IndiGo into manual check-in and flight cancellations (애저(Azure) 스토리지 장애로 인디고 항공 수동 체크인 및 항공편 취소 사태 발생)",
       "Microsoft Azure Hit by Global Outage; Storage Platform Glitch Triggers Warnings for Japan, South Korea Regions (마이크로소프트 애저(Azure) 글로벌 장애 발생; 한국·일본 지역 스토리지 플랫폼 결함 경고)",
@@ -990,7 +989,8 @@
       "MSFT Stock Slides to $428 as AI Spending and OpenAI Concerns Grow (MSFT 주가 428달러로 하락, AI 지출 및 OpenAI 관련 우려 심화)",
       "Nvidia offers Amazon up to a year to pay for AI chips: FT (엔비디아, 아마존에 AI 칩 대금 결제 최대 1년 유예 혜택 제공)",
       "What Investors Got Wrong About Credo Technology Group Before The Drop (주가 폭락 전, 투자자들이 크레도 테크놀로지에 대해 간과했던 사실들)",
-      "CRDO Dec 2026 93.000 call (CRDO261218C00093000) interactive stock chart – Yahoo Finance (CRDO 2026년 12월 만기 행사가 93달러 콜옵션 거래 데이터 업데이트)"
+      "CRDO Dec 2026 93.000 call (CRDO261218C00093000) interactive stock chart – Yahoo Finance (CRDO 2026년 12월 만기 행사가 93달러 콜옵션 거래 데이터 업데이트)",
+      "Analysts Target AI, Energy and Consumer Stocks in Tuesday Calls (화요일 애널리스트 리포트: AI, 에너지 및 소비재 섹터 주목)"
     ]
   },
   "seen_sec_filings": [
@@ -1082,6 +1082,7 @@
     "2026-12-11_after",
     "2026-12-14_pre",
     "2026-12-14_regular",
-    "2026-12-14_after"
+    "2026-12-14_after",
+    "2026-12-15_pre"
   ]
 }
