@@ -1,8 +1,5 @@
 {
   "seen_articles": [
-    "oneundertheradaraistockcouldsurpriseinvestorsoverthenext5yea",
-    "canmrvlcapitalizeonrisingdemandforhighspeedaiconnectivity",
-    "microsoftvsoracleaibuildoutcostssplittwocloudgiantsas2027loo",
     "thislittleknownsemiconductorcompanycouldbesittingonagoldmine",
     "credogot51ofitsquarterlyrevenuefromspacexandthatsworryingwal",
     "ifihad9000toinvesttodaythesearethe3stocksidconsider",
@@ -299,13 +296,13 @@
     "uscorporateprofitgrowthpartlyrestsonaiaccountingaxiosreports",
     "advancingcloudfinancialmanagementthroughautomationandaidrive",
     "microsoftazureoutagessendmsftstocktowardkeysupport",
-    "microsoftfixesazureservicesafteroutagemetarestoresinstagramw"
+    "microsoftfixesazureservicesafteroutagemetarestoresinstagramw",
+    "microsoftazureoutagessendmsftstocktowardakeysupport",
+    "shinhanassetmanagementtargetsaidatacenteropticalcommunicatio",
+    "shinhanassetmanagementlistssolusaiopticalcommunicationstop2p"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "oneundertheradaraistockcouldsurpriseinvestorsoverthenext5yea",
-      "canmrvlcapitalizeonrisingdemandforhighspeedaiconnectivity",
-      "microsoftvsoracleaibuildoutcostssplittwocloudgiantsas2027loo",
       "thislittleknownsemiconductorcompanycouldbesittingonagoldmine",
       "credogot51ofitsquarterlyrevenuefromspacexandthatsworryingwal",
       "ifihad9000toinvesttodaythesearethe3stocksidconsider",
@@ -602,11 +599,13 @@
       "uscorporateprofitgrowthpartlyrestsonaiaccountingaxiosreports",
       "advancingcloudfinancialmanagementthroughautomationandaidrive",
       "microsoftazureoutagessendmsftstocktowardkeysupport",
-      "microsoftfixesazureservicesafteroutagemetarestoresinstagramw"
+      "microsoftfixesazureservicesafteroutagemetarestoresinstagramw",
+      "microsoftazureoutagessendmsftstocktowardakeysupport",
+      "shinhanassetmanagementtargetsaidatacenteropticalcommunicatio",
+      "shinhanassetmanagementlistssolusaiopticalcommunicationstop2p"
     ]
   },
   "sent_articles": [
-    "fabrinetvsmaxlinearwhichainetworkingstockisthebetterbuy",
     "credotechnologyheadsintoq2earningswithstrongestimatesbutvalu",
     "azuresurges48asmicrosoftnasdaqmsftlocksinthirdplaceinhedgefu",
     "crdodec202690000callcrdo261231c00090000interactivestockchart",
@@ -905,10 +904,10 @@
     "thepathfromaispendtoaivaluerunsthroughyourinfrastructure",
     "microsoftseesstronge7adoptionandimprovingazurereturnsjefferi",
     "microsoftazureoutagessendmsftstocktowardkeysupport",
-    "microsoftfixesazureservicesafteroutagemetarestoresinstagramw"
+    "microsoftfixesazureservicesafteroutagemetarestoresinstagramw",
+    "shinhanassetmanagementtargetsaidatacenteropticalcommunicatio"
   ],
   "recent_sent_topics": [
-    "AI Data Center Growth Might Change The Case For Investing In MaxLinear (MXL) (AI 데이터센터 성장, 맥스리니어(MXL) 투자 가치 변화 예고)",
     "Credo Technology Has Dropped By 30% Over the Last Month. Here's Why It's Still a Buy. (크레도 테크놀로지, 최근 한 달간 30% 급락… 여전히 매수 기회인 이유)",
     "Dan Niles: OpenAI “Missing Their Revenue Targets by 20%” Is the Real AI Story. Bad News for Microsoft (댄 나일스: OpenAI 매출 목표 20% 미달, 마이크로소프트에 악재)",
     "Credo Is Down 39% in 2026 and Just Hit a New 52-Week Low. Is the Selling Overdone? (크레도(CRDO), 2026년 들어 39% 급락하며 52주 신저가 경신: 과매도 국면인가?)",
@@ -947,11 +946,11 @@
     "The path from AI spend to AI value runs through your infrastructure (마이크로소프트 애저: AI 지출을 가치로 전환하는 핵심은 '인프라 최적화')",
     "Microsoft sees strong E7 adoption and improving Azure returns, Jefferies says (제프리스 \"마이크로소프트, 강력한 E7 채택 및 애저 투자 수익성 개선 확인\")",
     "Microsoft Azure Outages Send MSFT Stock Toward Key Support (마이크로소프트 애저(Azure)의 거듭된 장애 발생, MSFT 주가를 주요 지지선으로 밀어내다)",
-    "Microsoft Fixes Azure Services After Outage – Meta Restores Instagram, WhatsApp After Glitch (마이크로소프트 애저 및 메타 서비스 장애 복구 완료)"
+    "Microsoft Fixes Azure Services After Outage – Meta Restores Instagram, WhatsApp After Glitch (마이크로소프트 애저 및 메타 서비스 장애 복구 완료)",
+    "Shinhan Asset Management Targets AI Data Center 'Optical Communications Bottleneck' with ETF Holding 25% Each in Marvell and Lumentum (신한자산운용, 마블·루멘텀 비중 25% ETF 출시로 AI 데이터센터 '광통신 병목' 공략)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "AI Data Center Growth Might Change The Case For Investing In MaxLinear (MXL) (AI 데이터센터 성장, 맥스리니어(MXL) 투자 가치 변화 예고)",
       "Credo Technology Has Dropped By 30% Over the Last Month. Here's Why It's Still a Buy. (크레도 테크놀로지, 최근 한 달간 30% 급락… 여전히 매수 기회인 이유)",
       "Dan Niles: OpenAI “Missing Their Revenue Targets by 20%” Is the Real AI Story. Bad News for Microsoft (댄 나일스: OpenAI 매출 목표 20% 미달, 마이크로소프트에 악재)",
       "Credo Is Down 39% in 2026 and Just Hit a New 52-Week Low. Is the Selling Overdone? (크레도(CRDO), 2026년 들어 39% 급락하며 52주 신저가 경신: 과매도 국면인가?)",
@@ -990,7 +989,8 @@
       "The path from AI spend to AI value runs through your infrastructure (마이크로소프트 애저: AI 지출을 가치로 전환하는 핵심은 '인프라 최적화')",
       "Microsoft sees strong E7 adoption and improving Azure returns, Jefferies says (제프리스 \"마이크로소프트, 강력한 E7 채택 및 애저 투자 수익성 개선 확인\")",
       "Microsoft Azure Outages Send MSFT Stock Toward Key Support (마이크로소프트 애저(Azure)의 거듭된 장애 발생, MSFT 주가를 주요 지지선으로 밀어내다)",
-      "Microsoft Fixes Azure Services After Outage – Meta Restores Instagram, WhatsApp After Glitch (마이크로소프트 애저 및 메타 서비스 장애 복구 완료)"
+      "Microsoft Fixes Azure Services After Outage – Meta Restores Instagram, WhatsApp After Glitch (마이크로소프트 애저 및 메타 서비스 장애 복구 완료)",
+      "Shinhan Asset Management Targets AI Data Center 'Optical Communications Bottleneck' with ETF Holding 25% Each in Marvell and Lumentum (신한자산운용, 마블·루멘텀 비중 25% ETF 출시로 AI 데이터센터 '광통신 병목' 공략)"
     ]
   },
   "seen_sec_filings": [
@@ -1081,6 +1081,7 @@
     "2026-12-11_regular",
     "2026-12-11_after",
     "2026-12-14_pre",
-    "2026-12-14_regular"
+    "2026-12-14_regular",
+    "2026-12-14_after"
   ]
 }
