@@ -1,8 +1,5 @@
 {
   "seen_articles": [
-    "demandforaihelpedsnowflakeraiseitsannualforecastandexpandits",
-    "credothisisoverdonenasdaqcrdo",
-    "crdofalls172inamonthisthepullbackabuyingopportunity",
     "canmicrosoftmsftbeundervaluedifaispendingkeepsrising",
     "credotechnologygroupholdingcrdostockseesmodestfairvaluecutas",
     "nomurasoutlookonchinasaioverthenexttwoyears",
@@ -299,13 +296,13 @@
     "credotheopticsbetifearedisnowitshedgenasdaqcrdo",
     "credoisdown72sincejunegoldmansachsstillsees115upside",
     "crdodec2026195000callcrdo261218c00195000stockpricenewsquotea",
-    "canmicrosoftstockreach1000by2030"
+    "canmicrosoftstockreach1000by2030",
+    "symbol__stockquotepriceandforecast",
+    "crdodec2026118000callcrdo261218c00118000stockpricenewsquotea",
+    "batteryventuresputscloudbacklogat18trillionasaispendingclimb"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "demandforaihelpedsnowflakeraiseitsannualforecastandexpandits",
-      "credothisisoverdonenasdaqcrdo",
-      "crdofalls172inamonthisthepullbackabuyingopportunity",
       "canmicrosoftmsftbeundervaluedifaispendingkeepsrising",
       "credotechnologygroupholdingcrdostockseesmodestfairvaluecutas",
       "nomurasoutlookonchinasaioverthenexttwoyears",
@@ -602,11 +599,13 @@
       "credotheopticsbetifearedisnowitshedgenasdaqcrdo",
       "credoisdown72sincejunegoldmansachsstillsees115upside",
       "crdodec2026195000callcrdo261218c00195000stockpricenewsquotea",
-      "canmicrosoftstockreach1000by2030"
+      "canmicrosoftstockreach1000by2030",
+      "symbol__stockquotepriceandforecast",
+      "crdodec2026118000callcrdo261218c00118000stockpricenewsquotea",
+      "batteryventuresputscloudbacklogat18trillionasaispendingclimb"
     ]
   },
   "sent_articles": [
-    "lumilenscustomizationcomestooptics",
     "credostockischeaperthaninjunenotcheap",
     "opinionhowcoppercablesbecameamultibilliondollarbattlegroundf",
     "november2026aocsdacslineardrivepluggableandcopackagedoptics",
@@ -905,10 +904,10 @@
     "crdodec202699000putcrdo261218p00099000stockpricenewsquoteand",
     "credotheopticsbetifearedisnowitshedgenasdaqcrdo",
     "credoisdown72sincejunegoldmansachsstillsees115upside",
-    "canmicrosoftstockreach1000by2030"
+    "canmicrosoftstockreach1000by2030",
+    "batteryventuresputscloudbacklogat18trillionasaispendingclimb"
   ],
   "recent_sent_topics": [
-    "Investors Were Asked to “Suspend Our Collective Disbelief” on Hyperscaler Spending, per a Halftime Panelist. Now Microsoft Must Show Returns (마이크로소프트, 이제는 AI 투자에 대한 실질적 수익(ROI) 증명해야 할 시점)",
     "Opinion: “Meta Looks Really Good to Me,” per Dan Niles. Unlike Microsoft, It Has No Cloud Tied to OpenAI (댄 나일스 '메타는 유망하나, 마이크로소프트는 OpenAI 리스크 존재' 분석)",
     "CRDO Dec 2026 215.000 call (CRDO261211C00215000) interactive stock chart (CRDO 2026년 12월 만기 행사가 $215 콜옵션 거래 포착)",
     "Companies Delivered “10x or Even 50x Savings in the Cost per Token,” Says Microsoft’s AI CEO. Azure’s Margins Should Follow (MS AI CEO '토큰당 비용 10~50배 절감 달성', 애저(Azure) 마진 개선 기대)",
@@ -947,11 +946,11 @@
     "CRDO Dec 2026 99.000 put (CRDO261218P00099000) stock price, news, quote and history (CRDO 2026년 12월 만기 행사가 99달러 풋옵션 거래 데이터 업데이트)",
     "Credo: The Optics Bet I Feared Is Now Its Hedge (NASDAQ:CRDO) (크레도(Credo): 우려했던 광통신 부문이 이제는 강력한 헤지 수단으로 변모)",
     "Credo Is Down 72% Since June. Goldman Sachs Still Sees 115% Upside (6월 이후 72% 폭락한 크레도, 골드만삭스는 여전히 115% 상승 잠재력 전망)",
-    "Can Microsoft Stock Reach $1,000 by 2030? (마이크로소프트 주가, 2030년까지 1,000달러 도달 가능성 제기)"
+    "Can Microsoft Stock Reach $1,000 by 2030? (마이크로소프트 주가, 2030년까지 1,000달러 도달 가능성 제기)",
+    "Battery Ventures Puts Cloud Backlog at $1.8 Trillion as AI Spending Climbs (배터리 벤처스, AI 지출 급증에 따른 클라우드 백로그 1.8조 달러 기록 보고)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "Investors Were Asked to “Suspend Our Collective Disbelief” on Hyperscaler Spending, per a Halftime Panelist. Now Microsoft Must Show Returns (마이크로소프트, 이제는 AI 투자에 대한 실질적 수익(ROI) 증명해야 할 시점)",
       "Opinion: “Meta Looks Really Good to Me,” per Dan Niles. Unlike Microsoft, It Has No Cloud Tied to OpenAI (댄 나일스 '메타는 유망하나, 마이크로소프트는 OpenAI 리스크 존재' 분석)",
       "CRDO Dec 2026 215.000 call (CRDO261211C00215000) interactive stock chart (CRDO 2026년 12월 만기 행사가 $215 콜옵션 거래 포착)",
       "Companies Delivered “10x or Even 50x Savings in the Cost per Token,” Says Microsoft’s AI CEO. Azure’s Margins Should Follow (MS AI CEO '토큰당 비용 10~50배 절감 달성', 애저(Azure) 마진 개선 기대)",
@@ -990,7 +989,8 @@
       "CRDO Dec 2026 99.000 put (CRDO261218P00099000) stock price, news, quote and history (CRDO 2026년 12월 만기 행사가 99달러 풋옵션 거래 데이터 업데이트)",
       "Credo: The Optics Bet I Feared Is Now Its Hedge (NASDAQ:CRDO) (크레도(Credo): 우려했던 광통신 부문이 이제는 강력한 헤지 수단으로 변모)",
       "Credo Is Down 72% Since June. Goldman Sachs Still Sees 115% Upside (6월 이후 72% 폭락한 크레도, 골드만삭스는 여전히 115% 상승 잠재력 전망)",
-      "Can Microsoft Stock Reach $1,000 by 2030? (마이크로소프트 주가, 2030년까지 1,000달러 도달 가능성 제기)"
+      "Can Microsoft Stock Reach $1,000 by 2030? (마이크로소프트 주가, 2030년까지 1,000달러 도달 가능성 제기)",
+      "Battery Ventures Puts Cloud Backlog at $1.8 Trillion as AI Spending Climbs (배터리 벤처스, AI 지출 급증에 따른 클라우드 백로그 1.8조 달러 기록 보고)"
     ]
   },
   "seen_sec_filings": [
