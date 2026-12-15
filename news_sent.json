@@ -1,7 +1,5 @@
 {
   "seen_articles": [
-    "mchpvsslabstockcomparisonsidebyside",
-    "crdorevenuedoublesagainbutthestockisdown67fornasdaqcrdobymur",
     "lsccvsmchpstockcomparisonsidebyside",
     "credosinks10asreportofopenairevenueshortfallhitsaiconnectivi",
     "credolookscheapat136xearningsbutimstillnotbuying",
@@ -299,12 +297,12 @@
     "microsoftstockjpmorgansees46upsidemicrosoftnasdaqmsft",
     "microsoftalphabetoramazontheonecloudstockidownthrough2027",
     "aiinvestmentshiftstoopticalcommunicationasconnectionbecomesn",
-    "semtechstocksrise433afterpipersandlerstartscoverageatoverwei"
+    "semtechstocksrise433afterpipersandlerstartscoverageatoverwei",
+    "crdodec202697000callcrdo261224c00097000interactivestockchart",
+    "microsoftazurepowersmanybusinessesanditsoutagehitindigo"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "mchpvsslabstockcomparisonsidebyside",
-      "crdorevenuedoublesagainbutthestockisdown67fornasdaqcrdobymur",
       "lsccvsmchpstockcomparisonsidebyside",
       "credosinks10asreportofopenairevenueshortfallhitsaiconnectivi",
       "credolookscheapat136xearningsbutimstillnotbuying",
@@ -602,11 +600,12 @@
       "microsoftstockjpmorgansees46upsidemicrosoftnasdaqmsft",
       "microsoftalphabetoramazontheonecloudstockidownthrough2027",
       "aiinvestmentshiftstoopticalcommunicationasconnectionbecomesn",
-      "semtechstocksrise433afterpipersandlerstartscoverageatoverwei"
+      "semtechstocksrise433afterpipersandlerstartscoverageatoverwei",
+      "crdodec202697000callcrdo261224c00097000interactivestockchart",
+      "microsoftazurepowersmanybusinessesanditsoutagehitindigo"
     ]
   },
   "sent_articles": [
-    "aiismovingfromaninvestmenttoarevenuestory",
     "wiesontechnology6272andliturexguangzhoucorpltdsigncoestablis",
     "supermicrocomputerq4resultsstocksurges8onmicrosoftaicapex",
     "50byuanstockpiles5byuansharerepurchaseswhatarethe3musketeers",
@@ -905,10 +904,10 @@
     "credostockpricepredictionwallstreetseesmoreupsideaheadin2027",
     "microsoftstocktradesat21xforwardearningswhyjpmorganthinksmsf",
     "microsoftalphabetoramazontheonecloudstockidownthrough2027",
-    "aiinvestmentshiftstoopticalcommunicationasconnectionbecomesn"
+    "aiinvestmentshiftstoopticalcommunicationasconnectionbecomesn",
+    "microsoftazurepowersmanybusinessesanditsoutagehitindigo"
   ],
   "recent_sent_topics": [
-    "3 Tech Giants to Buy in December and Hold for 20 Years (12월에 매수하여 20년간 보유할 3대 테크 우량주)",
     "Wells Fargo And 2 Other Cash Flow Stocks To Own (웰스파고와 함께 보유해야 할 현금 흐름 우수 종목으로 선정된 CRDO)",
     "Don't take loans, layoffs are coming in 2027: Techie pleads employees to avoid needless spending and brace (2027년 테크 업계 대규모 해고 예고: 불필요한 지출 자제 경고)",
     "Meta outage: Instagram, Facebook, Muse and WhatsApp down, now recovering (메타(Meta) 서비스 장애: 인스타그램, 페이스북, 왓츠앱 중단 후 복구 중)",
@@ -947,11 +946,11 @@
     "Credo Stock Price Prediction: Wall Street Sees More Upside Ahead in 2027 (크레도(CRDO) 주가 전망: 월가, 2027년까지 추가 상승 잠재력에 주목)",
     "Microsoft Stock Trades at 21x Forward Earnings: Why JPMorgan Thinks MSFT Is Cheap (JP모건, 마이크로소프트(MSFT) 주가 저평가 판단 및 46% 상승 여력 전망)",
     "Microsoft, Alphabet or Amazon: The One Cloud Stock I’d Own Through 2027 (2027년까지 보유해야 할 단 하나의 클라우드 종목: MSFT, GOOGL, AMZN 비교)",
-    "AI Investment Shifts to Optical Communication as Connection Becomes New Bottleneck (AI 투자, 연결 병목 현상 해결 위해 광통신 분야로 이동)"
+    "AI Investment Shifts to Optical Communication as Connection Becomes New Bottleneck (AI 투자, 연결 병목 현상 해결 위해 광통신 분야로 이동)",
+    "Microsoft Azure powers many businesses, and its outage hit IndiGo (마이크로소프트 애저 장애, 인디고 항공 등 글로벌 비즈니스 타격)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "3 Tech Giants to Buy in December and Hold for 20 Years (12월에 매수하여 20년간 보유할 3대 테크 우량주)",
       "Wells Fargo And 2 Other Cash Flow Stocks To Own (웰스파고와 함께 보유해야 할 현금 흐름 우수 종목으로 선정된 CRDO)",
       "Don't take loans, layoffs are coming in 2027: Techie pleads employees to avoid needless spending and brace (2027년 테크 업계 대규모 해고 예고: 불필요한 지출 자제 경고)",
       "Meta outage: Instagram, Facebook, Muse and WhatsApp down, now recovering (메타(Meta) 서비스 장애: 인스타그램, 페이스북, 왓츠앱 중단 후 복구 중)",
@@ -990,7 +989,8 @@
       "Credo Stock Price Prediction: Wall Street Sees More Upside Ahead in 2027 (크레도(CRDO) 주가 전망: 월가, 2027년까지 추가 상승 잠재력에 주목)",
       "Microsoft Stock Trades at 21x Forward Earnings: Why JPMorgan Thinks MSFT Is Cheap (JP모건, 마이크로소프트(MSFT) 주가 저평가 판단 및 46% 상승 여력 전망)",
       "Microsoft, Alphabet or Amazon: The One Cloud Stock I’d Own Through 2027 (2027년까지 보유해야 할 단 하나의 클라우드 종목: MSFT, GOOGL, AMZN 비교)",
-      "AI Investment Shifts to Optical Communication as Connection Becomes New Bottleneck (AI 투자, 연결 병목 현상 해결 위해 광통신 분야로 이동)"
+      "AI Investment Shifts to Optical Communication as Connection Becomes New Bottleneck (AI 투자, 연결 병목 현상 해결 위해 광통신 분야로 이동)",
+      "Microsoft Azure powers many businesses, and its outage hit IndiGo (마이크로소프트 애저 장애, 인디고 항공 등 글로벌 비즈니스 타격)"
     ]
   },
   "seen_sec_filings": [
@@ -1026,7 +1026,8 @@
     "0001628280-26-075508",
     "0001628280-26-076473",
     "0001628280-26-076748",
-    "0001628280-26-078122"
+    "0001628280-26-078122",
+    "0001628280-26-079294"
   ],
   "seeded_sec_tickers": [
     "CRDO"
