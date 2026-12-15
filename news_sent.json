@@ -1,6 +1,5 @@
 {
   "seen_articles": [
-    "credotechnologygroupholdingcrdostockseesmodestfairvaluecutas",
     "nomurasoutlookonchinasaioverthenexttwoyears",
     "credotechnologygroupholdingand2otherundervaluedtechstocks",
     "snowflakeraisesits1billionazurecommitmenttomultiplebillions",
@@ -299,11 +298,11 @@
     "symbol__stockquotepriceandforecast",
     "crdodec2026118000callcrdo261218c00118000stockpricenewsquotea",
     "batteryventuresputscloudbacklogat18trillionasaispendingclimb",
-    "msftstockslidesto428asaispendingandopenaiconcernsgrow"
+    "msftstockslidesto428asaispendingandopenaiconcernsgrow",
+    "nvidiaoffersamazonuptoayeartopayforaichipsft"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "credotechnologygroupholdingcrdostockseesmodestfairvaluecutas",
       "nomurasoutlookonchinasaioverthenexttwoyears",
       "credotechnologygroupholdingand2otherundervaluedtechstocks",
       "snowflakeraisesits1billionazurecommitmenttomultiplebillions",
@@ -602,11 +601,11 @@
       "symbol__stockquotepriceandforecast",
       "crdodec2026118000callcrdo261218c00118000stockpricenewsquotea",
       "batteryventuresputscloudbacklogat18trillionasaispendingclimb",
-      "msftstockslidesto428asaispendingandopenaiconcernsgrow"
+      "msftstockslidesto428asaispendingandopenaiconcernsgrow",
+      "nvidiaoffersamazonuptoayeartopayforaichipsft"
     ]
   },
   "sent_articles": [
-    "opinionhowcoppercablesbecameamultibilliondollarbattlegroundf",
     "november2026aocsdacslineardrivepluggableandcopackagedoptics",
     "5mustseeaistockearningscharts",
     "anthropicsbestcustomersarecuttingfirstthemostaipilledcompani",
@@ -905,10 +904,10 @@
     "credoisdown72sincejunegoldmansachsstillsees115upside",
     "canmicrosoftstockreach1000by2030",
     "batteryventuresputscloudbacklogat18trillionasaispendingclimb",
-    "msftstockslidesto428asaispendingandopenaiconcernsgrow"
+    "msftstockslidesto428asaispendingandopenaiconcernsgrow",
+    "nvidiaoffersamazonuptoayeartopayforaichipsft"
   ],
   "recent_sent_topics": [
-    "CRDO Dec 2026 215.000 call (CRDO261211C00215000) interactive stock chart (CRDO 2026년 12월 만기 행사가 $215 콜옵션 거래 포착)",
     "Companies Delivered “10x or Even 50x Savings in the Cost per Token,” Says Microsoft’s AI CEO. Azure’s Margins Should Follow (MS AI CEO '토큰당 비용 10~50배 절감 달성', 애저(Azure) 마진 개선 기대)",
     "“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays (릭 리더: 'S&P 500 이익 성장의 92%가 단 20개 종목에서 발생', 엔비디아가 지수를 견인하고 마이크로소프트가 비용을 지불하는 구조)",
     "Sunday Roundup #14: Oracle And Micron Earnings On Deck As Macro Headwinds Wreak Havoc (NASDAQ:CRDO) (선데이 라운드업: 오라클·마이크론 실적 발표 앞두고 매크로 역풍이 시장 강타 (CRDO 언급))",
@@ -947,11 +946,11 @@
     "Credo Is Down 72% Since June. Goldman Sachs Still Sees 115% Upside (6월 이후 72% 폭락한 크레도, 골드만삭스는 여전히 115% 상승 잠재력 전망)",
     "Can Microsoft Stock Reach $1,000 by 2030? (마이크로소프트 주가, 2030년까지 1,000달러 도달 가능성 제기)",
     "Battery Ventures Puts Cloud Backlog at $1.8 Trillion as AI Spending Climbs (배터리 벤처스, AI 지출 급증에 따른 클라우드 백로그 1.8조 달러 기록 보고)",
-    "MSFT Stock Slides to $428 as AI Spending and OpenAI Concerns Grow (MSFT 주가 428달러로 하락, AI 지출 및 OpenAI 관련 우려 심화)"
+    "MSFT Stock Slides to $428 as AI Spending and OpenAI Concerns Grow (MSFT 주가 428달러로 하락, AI 지출 및 OpenAI 관련 우려 심화)",
+    "Nvidia offers Amazon up to a year to pay for AI chips: FT (엔비디아, 아마존에 AI 칩 대금 결제 최대 1년 유예 혜택 제공)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "CRDO Dec 2026 215.000 call (CRDO261211C00215000) interactive stock chart (CRDO 2026년 12월 만기 행사가 $215 콜옵션 거래 포착)",
       "Companies Delivered “10x or Even 50x Savings in the Cost per Token,” Says Microsoft’s AI CEO. Azure’s Margins Should Follow (MS AI CEO '토큰당 비용 10~50배 절감 달성', 애저(Azure) 마진 개선 기대)",
       "“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays (릭 리더: 'S&P 500 이익 성장의 92%가 단 20개 종목에서 발생', 엔비디아가 지수를 견인하고 마이크로소프트가 비용을 지불하는 구조)",
       "Sunday Roundup #14: Oracle And Micron Earnings On Deck As Macro Headwinds Wreak Havoc (NASDAQ:CRDO) (선데이 라운드업: 오라클·마이크론 실적 발표 앞두고 매크로 역풍이 시장 강타 (CRDO 언급))",
@@ -990,7 +989,8 @@
       "Credo Is Down 72% Since June. Goldman Sachs Still Sees 115% Upside (6월 이후 72% 폭락한 크레도, 골드만삭스는 여전히 115% 상승 잠재력 전망)",
       "Can Microsoft Stock Reach $1,000 by 2030? (마이크로소프트 주가, 2030년까지 1,000달러 도달 가능성 제기)",
       "Battery Ventures Puts Cloud Backlog at $1.8 Trillion as AI Spending Climbs (배터리 벤처스, AI 지출 급증에 따른 클라우드 백로그 1.8조 달러 기록 보고)",
-      "MSFT Stock Slides to $428 as AI Spending and OpenAI Concerns Grow (MSFT 주가 428달러로 하락, AI 지출 및 OpenAI 관련 우려 심화)"
+      "MSFT Stock Slides to $428 as AI Spending and OpenAI Concerns Grow (MSFT 주가 428달러로 하락, AI 지출 및 OpenAI 관련 우려 심화)",
+      "Nvidia offers Amazon up to a year to pay for AI chips: FT (엔비디아, 아마존에 AI 칩 대금 결제 최대 1년 유예 혜택 제공)"
     ]
   },
   "seen_sec_filings": [
