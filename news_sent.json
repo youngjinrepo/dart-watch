@@ -1,7 +1,5 @@
 {
   "seen_articles": [
-    "3reasonsmicrosoftcouldbeamillionairemakerstockand1reasonitmi",
-    "credodirtcheapbuyingopportunityafterthecollapsenasdaqcrdo",
     "crdodec2026116000putcrdo261211p00116000interactivestockchart",
     "credotradesat12xforwardearningsitslowestsinceatleast2022itsa",
     "credowhyimbuyingthecrashnasdaqcrdo",
@@ -299,12 +297,12 @@
     "jpmorgansaysmicrosoftinvestorsmissthebiggerstory",
     "crdosep2027170000putcrdo270917p00170000interactivestockchart",
     "credothemarkethasneverbeenthiswrongnasdaqcrdo",
-    "semtechsharesrise433aspipersandlerstartscoverageatoverweight"
+    "semtechsharesrise433aspipersandlerstartscoverageatoverweight",
+    "aaoistockgains17inamonthshouldyoubuysellorhold",
+    "genopsystechnologiesannouncescommercialdeliveryoftheworldsfi"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "3reasonsmicrosoftcouldbeamillionairemakerstockand1reasonitmi",
-      "credodirtcheapbuyingopportunityafterthecollapsenasdaqcrdo",
       "crdodec2026116000putcrdo261211p00116000interactivestockchart",
       "credotradesat12xforwardearningsitslowestsinceatleast2022itsa",
       "credowhyimbuyingthecrashnasdaqcrdo",
@@ -602,11 +600,12 @@
       "jpmorgansaysmicrosoftinvestorsmissthebiggerstory",
       "crdosep2027170000putcrdo270917p00170000interactivestockchart",
       "credothemarkethasneverbeenthiswrongnasdaqcrdo",
-      "semtechsharesrise433aspipersandlerstartscoverageatoverweight"
+      "semtechsharesrise433aspipersandlerstartscoverageatoverweight",
+      "aaoistockgains17inamonthshouldyoubuysellorhold",
+      "genopsystechnologiesannouncescommercialdeliveryoftheworldsfi"
     ]
   },
   "sent_articles": [
-    "topwallstreetforecastersrevampmarvelltechnologyexpectationsa",
     "amazonisbouncingonblackfridayafteraroughweekwheresthepriceta",
     "credoisstilldown15in2026willitsdec1reportmarkthebottom",
     "amazongoogleseeaiclouddemandbroadenbeyondailabsdeutschebanks",
@@ -905,10 +904,10 @@
     "aftersemiconductorsaisnextbetisopticalcommunication",
     "jpmorgansaysmicrosoftinvestorsmissthebiggerstory",
     "crdosep2027170000putcrdo270917p00170000interactivestockchart",
-    "credothemarkethasneverbeenthiswrongnasdaqcrdo"
+    "credothemarkethasneverbeenthiswrongnasdaqcrdo",
+    "genopsystechnologiesannouncescommercialdeliveryoftheworldsfi"
   ],
   "recent_sent_topics": [
-    "Microsoft Azure services restored after outage lasting more than 11 hours (마이크로소프트 애저(Azure), 11시간 이상의 장애 끝에 서비스 복구)",
     "Marvell Technology stock: BofA upgrades rating to Buy, sets $200 target (뱅크오브아메리카, 마블 테크놀로지 투자의견 '매수'로 상향 및 목표가 200달러 제시)",
     "Marvell, Coherent, Lattice Semiconductor upgraded by Bank of America (뱅크오브아메리카(BofA), 마블·코히런트·래티스 반도체 투자의견 상향)",
     "Microsoft President Drops Stark Warning on Growing AI Threat (마이크로소프트 사장, AI 위협 증가에 대한 강력한 경고 메시지 전달)",
@@ -947,11 +946,11 @@
     "After Semiconductors, AI's Next Bet Is Optical Communication (반도체 다음은 광통신, AI 투자의 다음 승부처로 부상)",
     "JPMorgan Says Microsoft Investors Miss the Bigger Story (JP모건, 마이크로소프트 투자자들이 간과하고 있는 거대한 성장 잠재력 강조)",
     "CRDO Sep 2027 170.000 put (CRDO270917P00170000) interactive stock chart (CRDO 2027년 9월 만기 행사가 170달러 풋옵션 거래 데이터 업데이트)",
-    "Credo: The Market Has Never Been This Wrong (NASDAQ:CRDO) (크레도(Credo): 시장의 판단이 이토록 틀렸던 적은 없다)"
+    "Credo: The Market Has Never Been This Wrong (NASDAQ:CRDO) (크레도(Credo): 시장의 판단이 이토록 틀렸던 적은 없다)",
+    "GeNopsys Technologies Announces Commercial Delivery of the World's First 800G Dynamic Optical Switching System for AI Networking (GeNopsys, 세계 최초 AI 네트워킹용 800G 동적 광 스위칭 시스템 상용 인도 시작)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "Microsoft Azure services restored after outage lasting more than 11 hours (마이크로소프트 애저(Azure), 11시간 이상의 장애 끝에 서비스 복구)",
       "Marvell Technology stock: BofA upgrades rating to Buy, sets $200 target (뱅크오브아메리카, 마블 테크놀로지 투자의견 '매수'로 상향 및 목표가 200달러 제시)",
       "Marvell, Coherent, Lattice Semiconductor upgraded by Bank of America (뱅크오브아메리카(BofA), 마블·코히런트·래티스 반도체 투자의견 상향)",
       "Microsoft President Drops Stark Warning on Growing AI Threat (마이크로소프트 사장, AI 위협 증가에 대한 강력한 경고 메시지 전달)",
@@ -990,7 +989,8 @@
       "After Semiconductors, AI's Next Bet Is Optical Communication (반도체 다음은 광통신, AI 투자의 다음 승부처로 부상)",
       "JPMorgan Says Microsoft Investors Miss the Bigger Story (JP모건, 마이크로소프트 투자자들이 간과하고 있는 거대한 성장 잠재력 강조)",
       "CRDO Sep 2027 170.000 put (CRDO270917P00170000) interactive stock chart (CRDO 2027년 9월 만기 행사가 170달러 풋옵션 거래 데이터 업데이트)",
-      "Credo: The Market Has Never Been This Wrong (NASDAQ:CRDO) (크레도(Credo): 시장의 판단이 이토록 틀렸던 적은 없다)"
+      "Credo: The Market Has Never Been This Wrong (NASDAQ:CRDO) (크레도(Credo): 시장의 판단이 이토록 틀렸던 적은 없다)",
+      "GeNopsys Technologies Announces Commercial Delivery of the World's First 800G Dynamic Optical Switching System for AI Networking (GeNopsys, 세계 최초 AI 네트워킹용 800G 동적 광 스위칭 시스템 상용 인도 시작)"
     ]
   },
   "seen_sec_filings": [
