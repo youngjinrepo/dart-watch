@@ -1,7 +1,5 @@
 {
   "seen_articles": [
-    "microsoftnasdaqmsftkeepsitsdividendsteadyasaispendingfearswe",
-    "opticalreceiversmarketforecastto2035datacenter800gshiftand5g",
     "credostockthemarvelllumentumdealcouldbeagiftnasdaqcrdo",
     "marvellstockcanitscustomasicpipelinedrivemrvlabove230",
     "asteralabsinc64bhmstockpricenewsquotehistory",
@@ -299,12 +297,12 @@
     "crdojan2028185000callcrdo280121c00185000seasonalreturnschart",
     "credosoars8asjabilseesairevenueof276billionupanimpressive92",
     "credotechnologygains8aspipersandlerseesgrowthpotentialinaiop",
-    "asteralabsstockpopswhatsgoingon"
+    "asteralabsstockpopswhatsgoingon",
+    "microsoftstockslipsaschiprallyleavesitbehindtechgiantnowontr",
+    "pentagonweighs50billionaicomputingbudgetboostascloudgiantsde"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "microsoftnasdaqmsftkeepsitsdividendsteadyasaispendingfearswe",
-      "opticalreceiversmarketforecastto2035datacenter800gshiftand5g",
       "credostockthemarvelllumentumdealcouldbeagiftnasdaqcrdo",
       "marvellstockcanitscustomasicpipelinedrivemrvlabove230",
       "asteralabsinc64bhmstockpricenewsquotehistory",
@@ -602,12 +600,12 @@
       "crdojan2028185000callcrdo280121c00185000seasonalreturnschart",
       "credosoars8asjabilseesairevenueof276billionupanimpressive92",
       "credotechnologygains8aspipersandlerseesgrowthpotentialinaiop",
-      "asteralabsstockpopswhatsgoingon"
+      "asteralabsstockpopswhatsgoingon",
+      "microsoftstockslipsaschiprallyleavesitbehindtechgiantnowontr",
+      "pentagonweighs50billionaicomputingbudgetboostascloudgiantsde"
     ]
   },
   "sent_articles": [
-    "amazonwebservicesaimsaitoolsatofficeasmicrosoftnasdaqmsftedg",
-    "microsoftcouldreach700in2027thoughtheauthorcallsitastretchan",
     "nadellacallsoutlookoutageaperfectstormmicrosofts48azuregrowt",
     "shouldyoubuysellorholdaxtistockaftera220surgeinayear",
     "awssaysbedrockspendisup10xthisyearasitaddsaibudgetcapsandage",
@@ -905,11 +903,11 @@
     "crdojan2028185000callcrdo280121c00185000seasonalreturnschart",
     "credosoars8asjabilseesairevenueof276billionupanimpressive92",
     "credotechnologygains8aspipersandlerseesgrowthpotentialinaiop",
-    "asteralabsstockpopswhatsgoingon"
+    "asteralabsstockpopswhatsgoingon",
+    "microsoftstockslipsaschiprallyleavesitbehindtechgiantnowontr",
+    "pentagonweighs50billionaicomputingbudgetboostascloudgiantsde"
   ],
   "recent_sent_topics": [
-    "Credo Technology Group (NASDAQ:CRDO) Sinks To A Yearly Low As Rivals Close In (크레도 테크놀로지(CRDO), 경쟁사 추격에 연중 최저치 경신)",
-    "Microsoft Stocks Move Lower After an 11-Hour Azure Storage Outage (마이크로소프트, 11시간 애저(Azure) 장애 후 주가 하락)",
     "VIAVI Rides on AI Data Center Demand: Can Growth Momentum Continue? (비아비(VIAVI), AI 데이터센터 수요로 성장 가속화)",
     "The path from AI spend to AI value runs through your infrastructure (마이크로소프트 애저: AI 지출을 가치로 전환하는 핵심은 '인프라 최적화')",
     "Microsoft sees strong E7 adoption and improving Azure returns, Jefferies says (제프리스 \"마이크로소프트, 강력한 E7 채택 및 애저 투자 수익성 개선 확인\")",
@@ -947,12 +945,12 @@
     "CRDO Jan 2028 185.000 call (CRDO280121C00185000) Seasonal returns chart (CRDO 2028년 1월 만기 행사가 185달러 콜옵션 거래 데이터 업데이트)",
     "Credo Soars 8% as Jabil Sees AI Revenue of $27.6 Billion, “Up an Impressive 92%” (자빌(Jabil), AI 매출 92% 급증 전망에 크레도(CRDO) 주가 8% 상승)",
     "Credo Technology gains 8% as Piper Sandler sees growth potential in AI optical connectivity (파이퍼 샌들러, AI 광연결 성장 잠재력 높게 평가하며 크레도 지지)",
-    "Astera Labs Stock Pops: What's Going On? (아스테라 랩스(ALAB) 주가 급등, AI 네트워킹 섹터 동반 강세)"
+    "Astera Labs Stock Pops: What's Going On? (아스테라 랩스(ALAB) 주가 급등, AI 네트워킹 섹터 동반 강세)",
+    "Microsoft Stock Slips As Chip Rally Leaves It Behind, Tech Giant Now On Track For First Annual Loss Since 2022 (마이크로소프트 주가 하락 및 2022년 이후 첫 연간 손실 기록 가능성 제기)",
+    "Pentagon Weighs $50 Billion AI Computing Budget Boost as Cloud Giants' Defense Orders Set to Follow (미 국방부, 500억 달러 규모 AI 컴퓨팅 예산 증액 검토 및 클라우드 거물들 수혜 예상)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "Credo Technology Group (NASDAQ:CRDO) Sinks To A Yearly Low As Rivals Close In (크레도 테크놀로지(CRDO), 경쟁사 추격에 연중 최저치 경신)",
-      "Microsoft Stocks Move Lower After an 11-Hour Azure Storage Outage (마이크로소프트, 11시간 애저(Azure) 장애 후 주가 하락)",
       "VIAVI Rides on AI Data Center Demand: Can Growth Momentum Continue? (비아비(VIAVI), AI 데이터센터 수요로 성장 가속화)",
       "The path from AI spend to AI value runs through your infrastructure (마이크로소프트 애저: AI 지출을 가치로 전환하는 핵심은 '인프라 최적화')",
       "Microsoft sees strong E7 adoption and improving Azure returns, Jefferies says (제프리스 \"마이크로소프트, 강력한 E7 채택 및 애저 투자 수익성 개선 확인\")",
@@ -990,7 +988,9 @@
       "CRDO Jan 2028 185.000 call (CRDO280121C00185000) Seasonal returns chart (CRDO 2028년 1월 만기 행사가 185달러 콜옵션 거래 데이터 업데이트)",
       "Credo Soars 8% as Jabil Sees AI Revenue of $27.6 Billion, “Up an Impressive 92%” (자빌(Jabil), AI 매출 92% 급증 전망에 크레도(CRDO) 주가 8% 상승)",
       "Credo Technology gains 8% as Piper Sandler sees growth potential in AI optical connectivity (파이퍼 샌들러, AI 광연결 성장 잠재력 높게 평가하며 크레도 지지)",
-      "Astera Labs Stock Pops: What's Going On? (아스테라 랩스(ALAB) 주가 급등, AI 네트워킹 섹터 동반 강세)"
+      "Astera Labs Stock Pops: What's Going On? (아스테라 랩스(ALAB) 주가 급등, AI 네트워킹 섹터 동반 강세)",
+      "Microsoft Stock Slips As Chip Rally Leaves It Behind, Tech Giant Now On Track For First Annual Loss Since 2022 (마이크로소프트 주가 하락 및 2022년 이후 첫 연간 손실 기록 가능성 제기)",
+      "Pentagon Weighs $50 Billion AI Computing Budget Boost as Cloud Giants' Defense Orders Set to Follow (미 국방부, 500억 달러 규모 AI 컴퓨팅 예산 증액 검토 및 클라우드 거물들 수혜 예상)"
     ]
   },
   "seen_sec_filings": [
