@@ -1,8 +1,5 @@
 {
   "seen_articles": [
-    "credotechnologystockgetshammeredasaichipselloffdeepens",
-    "openaisaispendingwhichcompanieshavethegreatestfinancialexpos",
-    "microsoftmsftdeepensaitiewithmultiyearazurecommitment",
     "awsbetsonaisecuritysafeguardsandlowercoststoaccelerateenterp",
     "crdodec2026205000callcrdo261211c00205000stockpricenewsquotea",
     "whyiscredonasdaqcrdodown7asaistocksslidedaysafterq2revenueju",
@@ -299,13 +296,13 @@
     "crdodec202780000callcrdo271217c00080000interactivestockchart",
     "seagatetechnologyholdingsplcstockstxmovedupby1113ondec16keyd",
     "microsoftssatyanadellajustpokedaholeinwallstreetstrilliondol",
-    "10upsideforasteralabspipersandlerthinkssoandhereshow"
+    "10upsideforasteralabspipersandlerthinkssoandhereshow",
+    "crdojan202975000callcrdo290119c00075000interactivestockchart",
+    "crdodec202697500callcrdo261224c00097500interactivestockchart",
+    "27upsideforcredopipersandlerthinkssoandhereshow"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "credotechnologystockgetshammeredasaichipselloffdeepens",
-      "openaisaispendingwhichcompanieshavethegreatestfinancialexpos",
-      "microsoftmsftdeepensaitiewithmultiyearazurecommitment",
       "awsbetsonaisecuritysafeguardsandlowercoststoaccelerateenterp",
       "crdodec2026205000callcrdo261211c00205000stockpricenewsquotea",
       "whyiscredonasdaqcrdodown7asaistocksslidedaysafterq2revenueju",
@@ -602,11 +599,13 @@
       "crdodec202780000callcrdo271217c00080000interactivestockchart",
       "seagatetechnologyholdingsplcstockstxmovedupby1113ondec16keyd",
       "microsoftssatyanadellajustpokedaholeinwallstreetstrilliondol",
-      "10upsideforasteralabspipersandlerthinkssoandhereshow"
+      "10upsideforasteralabspipersandlerthinkssoandhereshow",
+      "crdojan202975000callcrdo290119c00075000interactivestockchart",
+      "crdodec202697500callcrdo261224c00097500interactivestockchart",
+      "27upsideforcredopipersandlerthinkssoandhereshow"
     ]
   },
   "sent_articles": [
-    "toptelecomrouterandswitchmanufacturersin2027nokiaciscohuawei",
     "asteralabsvsmarvelltechnologywhichtechnologystockisabetterbu",
     "rankingthebestmagnificentsevenstockstobuyfor2027heresmyno2pi",
     "credotechnologypostsbeatandraisereportbutstockdropslate",
@@ -905,10 +904,10 @@
     "pentagonweighs50billionaicomputingbudgetboostascloudgiantsde",
     "hearditatmicrosoftignitenowputittowork",
     "microsoftssatyanadellajustpokedaholeinwallstreetstrilliondol",
-    "seagatetechnologyholdingsplcstockstxmovedupby1113ondec16keyd"
+    "seagatetechnologyholdingsplcstockstxmovedupby1113ondec16keyd",
+    "27upsideforcredopipersandlerthinkssoandhereshow"
   ],
   "recent_sent_topics": [
-    "Microsoft Azure Outages Send MSFT Stock Toward Key Support (마이크로소프트 애저(Azure)의 거듭된 장애 발생, MSFT 주가를 주요 지지선으로 밀어내다)",
     "Microsoft Fixes Azure Services After Outage – Meta Restores Instagram, WhatsApp After Glitch (마이크로소프트 애저 및 메타 서비스 장애 복구 완료)",
     "Shinhan Asset Management Targets AI Data Center 'Optical Communications Bottleneck' with ETF Holding 25% Each in Marvell and Lumentum (신한자산운용, 마블·루멘텀 비중 25% ETF 출시로 AI 데이터센터 '광통신 병목' 공략)",
     "CRDO Dec 2026 99.000 put (CRDO261218P00099000) stock price, news, quote and history (CRDO 2026년 12월 만기 행사가 99달러 풋옵션 거래 데이터 업데이트)",
@@ -947,11 +946,11 @@
     "Pentagon Weighs $50 Billion AI Computing Budget Boost as Cloud Giants' Defense Orders Set to Follow (미 국방부, 500억 달러 규모 AI 컴퓨팅 예산 증액 검토 및 클라우드 거물들 수혜 예상)",
     "Heard it at Microsoft Ignite? Now put it to work (마이크로소프트 이그나이트(Ignite) 발표 기술의 실제 현장 적용 가속화)",
     "Microsoft's Satya Nadella Just Poked a Hole in Wall Street's Trillion-Dollar AI Spending Spree (마이크로소프트 사티아 나델라, 월가의 조 단위 AI 투자 열풍에 경고음)",
-    "Seagate Technology Holdings PLC Stock (STX) Moved Up by 11.13% on Dec 16: Key Drivers Unveiled (씨게이트(STX) 주가 11% 급등, 데이터센터 스토리지 수요 강력)"
+    "Seagate Technology Holdings PLC Stock (STX) Moved Up by 11.13% on Dec 16: Key Drivers Unveiled (씨게이트(STX) 주가 11% 급등, 데이터센터 스토리지 수요 강력)",
+    "27% Upside for Credo? Piper Sandler Thinks So, and Here’s How (파이퍼 샌들러, 크레도(CRDO) 27% 추가 상승 전망 및 긍정적 투자의견 유지)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "Microsoft Azure Outages Send MSFT Stock Toward Key Support (마이크로소프트 애저(Azure)의 거듭된 장애 발생, MSFT 주가를 주요 지지선으로 밀어내다)",
       "Microsoft Fixes Azure Services After Outage – Meta Restores Instagram, WhatsApp After Glitch (마이크로소프트 애저 및 메타 서비스 장애 복구 완료)",
       "Shinhan Asset Management Targets AI Data Center 'Optical Communications Bottleneck' with ETF Holding 25% Each in Marvell and Lumentum (신한자산운용, 마블·루멘텀 비중 25% ETF 출시로 AI 데이터센터 '광통신 병목' 공략)",
       "CRDO Dec 2026 99.000 put (CRDO261218P00099000) stock price, news, quote and history (CRDO 2026년 12월 만기 행사가 99달러 풋옵션 거래 데이터 업데이트)",
@@ -990,7 +989,8 @@
       "Pentagon Weighs $50 Billion AI Computing Budget Boost as Cloud Giants' Defense Orders Set to Follow (미 국방부, 500억 달러 규모 AI 컴퓨팅 예산 증액 검토 및 클라우드 거물들 수혜 예상)",
       "Heard it at Microsoft Ignite? Now put it to work (마이크로소프트 이그나이트(Ignite) 발표 기술의 실제 현장 적용 가속화)",
       "Microsoft's Satya Nadella Just Poked a Hole in Wall Street's Trillion-Dollar AI Spending Spree (마이크로소프트 사티아 나델라, 월가의 조 단위 AI 투자 열풍에 경고음)",
-      "Seagate Technology Holdings PLC Stock (STX) Moved Up by 11.13% on Dec 16: Key Drivers Unveiled (씨게이트(STX) 주가 11% 급등, 데이터센터 스토리지 수요 강력)"
+      "Seagate Technology Holdings PLC Stock (STX) Moved Up by 11.13% on Dec 16: Key Drivers Unveiled (씨게이트(STX) 주가 11% 급등, 데이터센터 스토리지 수요 강력)",
+      "27% Upside for Credo? Piper Sandler Thinks So, and Here’s How (파이퍼 샌들러, 크레도(CRDO) 27% 추가 상승 전망 및 긍정적 투자의견 유지)"
     ]
   },
   "seen_sec_filings": [
