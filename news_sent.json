@@ -1,9 +1,5 @@
 {
   "seen_articles": [
-    "whatweighedonasteralabsnasdaqalabafter154revenuegrowtha739dr",
-    "credostockthreegrowthenginesoneoverreactionwhyimbuyingnasdaq",
-    "crdosep2027105000putcrdo270917p00105000interactivestockchart",
-    "armstockdeclines53in6monthsisthisabuyingopportunity",
     "seagatetechnologyholdingsplcstockstxmoveddownby664ondec7keyd",
     "nasdaqslidesagainasusstocksfall",
     "accenturevsmicrosoftwhichstockisabetterbuyfor2027",
@@ -299,14 +295,14 @@
     "everythingmicrosoftannouncedatignite2026sofarwhatyoucanuseno",
     "morganstanleybreaksdown26majordivergencesinusstocksfor2027th",
     "whyaresemiconductornamesrisingtodayasteralabsnasdaqalabcredo",
-    "top5semiconductorconnectivityandaisiliconplayersrecoveringon"
+    "top5semiconductorconnectivityandaisiliconplayersrecoveringon",
+    "broadcomciscoandmicrosoftareamongthisaianalyststopstockpicks",
+    "techbytesmicrosoftsoftwarepricingshiftmeanshighercostsforcio",
+    "whichforcesarepoweringchipsharestodayasteralabsnasdaqalabcre",
+    "top5aichipandconnectivitynamesreboundingonthursdayasteralabs"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "whatweighedonasteralabsnasdaqalabafter154revenuegrowtha739dr",
-      "credostockthreegrowthenginesoneoverreactionwhyimbuyingnasdaq",
-      "crdosep2027105000putcrdo270917p00105000interactivestockchart",
-      "armstockdeclines53in6monthsisthisabuyingopportunity",
       "seagatetechnologyholdingsplcstockstxmoveddownby664ondec7keyd",
       "nasdaqslidesagainasusstocksfall",
       "accenturevsmicrosoftwhichstockisabetterbuyfor2027",
@@ -602,12 +598,14 @@
       "everythingmicrosoftannouncedatignite2026sofarwhatyoucanuseno",
       "morganstanleybreaksdown26majordivergencesinusstocksfor2027th",
       "whyaresemiconductornamesrisingtodayasteralabsnasdaqalabcredo",
-      "top5semiconductorconnectivityandaisiliconplayersrecoveringon"
+      "top5semiconductorconnectivityandaisiliconplayersrecoveringon",
+      "broadcomciscoandmicrosoftareamongthisaianalyststopstockpicks",
+      "techbytesmicrosoftsoftwarepricingshiftmeanshighercostsforcio",
+      "whichforcesarepoweringchipsharestodayasteralabsnasdaqalabcre",
+      "top5aichipandconnectivitynamesreboundingonthursdayasteralabs"
     ]
   },
   "sent_articles": [
-    "anthropicsbearcaseamassivecomputemortgage",
-    "crdopricetargetcutto200byneedhambuyratingkept",
     "microsoftlayoffs202660000eligiblemsftstock",
     "ondeviceaicostsavingsmicrosofts25mmodel",
     "asteralabssoars18inaweekisamazonsellingtrainiumtooutsidersre",
@@ -905,11 +903,11 @@
     "microsoftnasdaqmsftseesitstopaisuitecatchonasazurereturnsimp",
     "analogmixedsignalstocksmtsimxlandslabarestrongbuys",
     "gevernovaordshsstockgevmovedupby422ondec17driversbehindthemo",
-    "everythingmicrosoftannouncedatignite2026sofarwhatyoucanuseno"
+    "everythingmicrosoftannouncedatignite2026sofarwhatyoucanuseno",
+    "broadcomciscoandmicrosoftareamongthisaianalyststopstockpicks",
+    "techbytesmicrosoftsoftwarepricingshiftmeanshighercostsforcio"
   ],
   "recent_sent_topics": [
-    "Credo Stock Price Prediction: Wall Street Sees More Upside Ahead in 2027 (크레도(CRDO) 주가 전망: 월가, 2027년까지 추가 상승 잠재력에 주목)",
-    "Microsoft Stock Trades at 21x Forward Earnings: Why JPMorgan Thinks MSFT Is Cheap (JP모건, 마이크로소프트(MSFT) 주가 저평가 판단 및 46% 상승 여력 전망)",
     "Microsoft, Alphabet or Amazon: The One Cloud Stock I’d Own Through 2027 (2027년까지 보유해야 할 단 하나의 클라우드 종목: MSFT, GOOGL, AMZN 비교)",
     "AI Investment Shifts to Optical Communication as Connection Becomes New Bottleneck (AI 투자, 연결 병목 현상 해결 위해 광통신 분야로 이동)",
     "Microsoft Azure powers many businesses, and its outage hit IndiGo (마이크로소프트 애저 장애, 인디고 항공 등 글로벌 비즈니스 타격)",
@@ -947,12 +945,12 @@
     "Microsoft (NASDAQ:MSFT) Sees Its Top AI Suite Catch On As Azure Returns Improve (마이크로소프트 애저(Azure) 수익성 개선 및 AI 제품군 채택 확산)",
     "Analog-Mixed Signal Stocks MTSI, MXL and SLAB Are Strong Buys (아날로그-혼성 신호 반도체 섹터(MTSI, MXL, SLAB)에 대한 강력 매수 의견)",
     "Ge Vernova Ord Shs Stock (GEV) Moved Up by 4.22% on Dec 17: Drivers Behind the Movement (GE 버노바(GEV) 주가 4.2% 상승: 데이터센터 전력 인프라 수요 지속)",
-    "Everything Microsoft Announced at Ignite 2026 So Far: What You Can Use Now (마이크로소프트 Ignite 2026: 즉시 사용 가능한 AI 신기술 대거 공개)"
+    "Everything Microsoft Announced at Ignite 2026 So Far: What You Can Use Now (마이크로소프트 Ignite 2026: 즉시 사용 가능한 AI 신기술 대거 공개)",
+    "Broadcom, Cisco, and Microsoft Are Among This AI Analyst’s Top Stock Picks (브로드컴, 시스코, 마이크로소프트: AI 분석가가 꼽은 최선호주 선정)",
+    "Tech Bytes: Microsoft software pricing shift means higher costs for CIOs (마이크로소프트 소프트웨어 가격 체계 변경, CIO들의 비용 부담 가중)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "Credo Stock Price Prediction: Wall Street Sees More Upside Ahead in 2027 (크레도(CRDO) 주가 전망: 월가, 2027년까지 추가 상승 잠재력에 주목)",
-      "Microsoft Stock Trades at 21x Forward Earnings: Why JPMorgan Thinks MSFT Is Cheap (JP모건, 마이크로소프트(MSFT) 주가 저평가 판단 및 46% 상승 여력 전망)",
       "Microsoft, Alphabet or Amazon: The One Cloud Stock I’d Own Through 2027 (2027년까지 보유해야 할 단 하나의 클라우드 종목: MSFT, GOOGL, AMZN 비교)",
       "AI Investment Shifts to Optical Communication as Connection Becomes New Bottleneck (AI 투자, 연결 병목 현상 해결 위해 광통신 분야로 이동)",
       "Microsoft Azure powers many businesses, and its outage hit IndiGo (마이크로소프트 애저 장애, 인디고 항공 등 글로벌 비즈니스 타격)",
@@ -990,7 +988,9 @@
       "Microsoft (NASDAQ:MSFT) Sees Its Top AI Suite Catch On As Azure Returns Improve (마이크로소프트 애저(Azure) 수익성 개선 및 AI 제품군 채택 확산)",
       "Analog-Mixed Signal Stocks MTSI, MXL and SLAB Are Strong Buys (아날로그-혼성 신호 반도체 섹터(MTSI, MXL, SLAB)에 대한 강력 매수 의견)",
       "Ge Vernova Ord Shs Stock (GEV) Moved Up by 4.22% on Dec 17: Drivers Behind the Movement (GE 버노바(GEV) 주가 4.2% 상승: 데이터센터 전력 인프라 수요 지속)",
-      "Everything Microsoft Announced at Ignite 2026 So Far: What You Can Use Now (마이크로소프트 Ignite 2026: 즉시 사용 가능한 AI 신기술 대거 공개)"
+      "Everything Microsoft Announced at Ignite 2026 So Far: What You Can Use Now (마이크로소프트 Ignite 2026: 즉시 사용 가능한 AI 신기술 대거 공개)",
+      "Broadcom, Cisco, and Microsoft Are Among This AI Analyst’s Top Stock Picks (브로드컴, 시스코, 마이크로소프트: AI 분석가가 꼽은 최선호주 선정)",
+      "Tech Bytes: Microsoft software pricing shift means higher costs for CIOs (마이크로소프트 소프트웨어 가격 체계 변경, CIO들의 비용 부담 가중)"
     ]
   },
   "seen_sec_filings": [
@@ -1090,6 +1090,7 @@
     "2026-12-16_pre",
     "2026-12-16_regular",
     "2026-12-16_after",
-    "2026-12-17_pre"
+    "2026-12-17_pre",
+    "2026-12-17_regular"
   ]
 }
