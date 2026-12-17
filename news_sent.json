@@ -1,7 +1,5 @@
 {
   "seen_articles": [
-    "msftstockfalls37asopenairevenuestallsat50b",
-    "microsoftleveragesazureandcopilotasaisaasenginesanalystsfore",
     "microsoftsaysgensparktopped250millioninannualrunrateinundera",
     "edgecorenetworksandpantheontechpartnertodeliveranenterpriser",
     "opticalfiberpatchcablesmarketto2035datacenterandfttpdemandsu",
@@ -299,12 +297,12 @@
     "crdoapr2027110000putcrdo270416p00110000interactivestockchart",
     "datacentercapexjumps95inq3onstrongaiinfrastructuredeployment",
     "178billionyuanorderslammedintoyuanjietechnology",
-    "aiopticalinterconnectsdrivetflnfoundrygrowthglobal"
+    "aiopticalinterconnectsdrivetflnfoundrygrowthglobal",
+    "crdodec2026102000callcrdo261218c00102000interactivestockchar",
+    "credoisdown69sincejuneasrivalschaseits93ormaybe99cablesharet"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "msftstockfalls37asopenairevenuestallsat50b",
-      "microsoftleveragesazureandcopilotasaisaasenginesanalystsfore",
       "microsoftsaysgensparktopped250millioninannualrunrateinundera",
       "edgecorenetworksandpantheontechpartnertodeliveranenterpriser",
       "opticalfiberpatchcablesmarketto2035datacenterandfttpdemandsu",
@@ -602,11 +600,12 @@
       "crdoapr2027110000putcrdo270416p00110000interactivestockchart",
       "datacentercapexjumps95inq3onstrongaiinfrastructuredeployment",
       "178billionyuanorderslammedintoyuanjietechnology",
-      "aiopticalinterconnectsdrivetflnfoundrygrowthglobal"
+      "aiopticalinterconnectsdrivetflnfoundrygrowthglobal",
+      "crdodec2026102000callcrdo261218c00102000interactivestockchar",
+      "credoisdown69sincejuneasrivalschaseits93ormaybe99cablesharet"
     ]
   },
   "sent_articles": [
-    "credotechnologygroupholdingcrdostockmaybe31undervaluedasopti",
     "will22bsupplydealchangeappliedoptoelectronicsstocknarrative",
     "credotechnologygroupholdingltdcrdoq22027earningscallhighligh",
     "ubsglobaltechconference",
@@ -905,10 +904,10 @@
     "googlecloudhits307bup103alphabetvsmeta",
     "datacentercapexjumps95inq3onstrongaiinfrastructuredeployment",
     "178billionyuanorderslammedintoyuanjietechnology",
-    "aiopticalinterconnectsdrivetflnfoundrygrowthglobal"
+    "aiopticalinterconnectsdrivetflnfoundrygrowthglobal",
+    "credoisdown69sincejuneasrivalschaseits93ormaybe99cablesharet"
   ],
   "recent_sent_topics": [
-    "Battery Ventures Puts Cloud Backlog at $1.8 Trillion as AI Spending Climbs (배터리 벤처스, AI 지출 급증에 따른 클라우드 백로그 1.8조 달러 기록 보고)",
     "MSFT Stock Slides to $428 as AI Spending and OpenAI Concerns Grow (MSFT 주가 428달러로 하락, AI 지출 및 OpenAI 관련 우려 심화)",
     "Nvidia offers Amazon up to a year to pay for AI chips: FT (엔비디아, 아마존에 AI 칩 대금 결제 최대 1년 유예 혜택 제공)",
     "What Investors Got Wrong About Credo Technology Group Before The Drop (주가 폭락 전, 투자자들이 크레도 테크놀로지에 대해 간과했던 사실들)",
@@ -947,11 +946,11 @@
     "Google Cloud Hits $30.7B, Up 103%: Alphabet vs Meta (구글 클라우드 매출 307억 달러 기록, 전년 대비 103% 급증: 알파벳 vs 메타)",
     "Data center capex jumps 95% in Q3 on strong AI infrastructure deployments (3분기 데이터센터 자본지출(Capex), AI 인프라 구축 열풍에 전년 대비 95% 폭증)",
     "1.78 billion yuan order slammed into Yuanjie Technology:… (Yuanjie Technology, 17억 8천만 위안 규모의 대규모 광학 부품 수주 달성)",
-    "AI Optical Interconnects Drive TFLN Foundry Growth: Global… (AI 광학 상호연결 수요, TFLN 파운드리 성장 견인: 글로벌 인프라 확장 가속)"
+    "AI Optical Interconnects Drive TFLN Foundry Growth: Global… (AI 광학 상호연결 수요, TFLN 파운드리 성장 견인: 글로벌 인프라 확장 가속)",
+    "Credo Is Down 69% Since June as Rivals Chase Its “93% or Maybe 99%” Cable Share. Time to Buy? (6월 이후 주가 69% 폭락한 크레도, 경쟁사들의 AEC 시장 점유율 탈환 시도 속 매수 기회인가?)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "Battery Ventures Puts Cloud Backlog at $1.8 Trillion as AI Spending Climbs (배터리 벤처스, AI 지출 급증에 따른 클라우드 백로그 1.8조 달러 기록 보고)",
       "MSFT Stock Slides to $428 as AI Spending and OpenAI Concerns Grow (MSFT 주가 428달러로 하락, AI 지출 및 OpenAI 관련 우려 심화)",
       "Nvidia offers Amazon up to a year to pay for AI chips: FT (엔비디아, 아마존에 AI 칩 대금 결제 최대 1년 유예 혜택 제공)",
       "What Investors Got Wrong About Credo Technology Group Before The Drop (주가 폭락 전, 투자자들이 크레도 테크놀로지에 대해 간과했던 사실들)",
@@ -990,7 +989,8 @@
       "Google Cloud Hits $30.7B, Up 103%: Alphabet vs Meta (구글 클라우드 매출 307억 달러 기록, 전년 대비 103% 급증: 알파벳 vs 메타)",
       "Data center capex jumps 95% in Q3 on strong AI infrastructure deployments (3분기 데이터센터 자본지출(Capex), AI 인프라 구축 열풍에 전년 대비 95% 폭증)",
       "1.78 billion yuan order slammed into Yuanjie Technology:… (Yuanjie Technology, 17억 8천만 위안 규모의 대규모 광학 부품 수주 달성)",
-      "AI Optical Interconnects Drive TFLN Foundry Growth: Global… (AI 광학 상호연결 수요, TFLN 파운드리 성장 견인: 글로벌 인프라 확장 가속)"
+      "AI Optical Interconnects Drive TFLN Foundry Growth: Global… (AI 광학 상호연결 수요, TFLN 파운드리 성장 견인: 글로벌 인프라 확장 가속)",
+      "Credo Is Down 69% Since June as Rivals Chase Its “93% or Maybe 99%” Cable Share. Time to Buy? (6월 이후 주가 69% 폭락한 크레도, 경쟁사들의 AEC 시장 점유율 탈환 시도 속 매수 기회인가?)"
     ]
   },
   "seen_sec_filings": [
@@ -1089,6 +1089,7 @@
     "2026-12-15_after",
     "2026-12-16_pre",
     "2026-12-16_regular",
-    "2026-12-16_after"
+    "2026-12-16_after",
+    "2026-12-17_pre"
   ]
 }
