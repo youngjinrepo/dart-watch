@@ -1,8 +1,5 @@
 {
   "seen_articles": [
-    "crdodec202660000callcrdo261204c00060000stockpricenewsquotean",
-    "msftstockfalls37asopenairevenuereportraisesquestionsovermicr",
-    "crdodec202660000callcrdo261211c00060000stockhistoricalprices",
     "day5mymoomooaimomentgooglevsmicrosoft",
     "kuwaitunifiesgovernmentcloudservicestoboostefficiencyandopti",
     "msftstockfalls37asopenairevenuestallsat50b",
@@ -299,13 +296,13 @@
     "microsoftand2enterprisesoftwarestocksforsteadycloudgrowth",
     "crdooct202760000callcrdo271015c00060000interactivestockchart",
     "crdodec202696000callcrdo261218c00096000interactivestockchart",
-    "googlecloudhits307bup103alphabetvsmeta"
+    "googlecloudhits307bup103alphabetvsmeta",
+    "crdodec202690000callcrdo261224c00090000interactivestockchart",
+    "crdoapr2027110000putcrdo270416p00110000interactivestockchart",
+    "datacentercapexjumps95inq3onstrongaiinfrastructuredeployment"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "crdodec202660000callcrdo261204c00060000stockpricenewsquotean",
-      "msftstockfalls37asopenairevenuereportraisesquestionsovermicr",
-      "crdodec202660000callcrdo261211c00060000stockhistoricalprices",
       "day5mymoomooaimomentgooglevsmicrosoft",
       "kuwaitunifiesgovernmentcloudservicestoboostefficiencyandopti",
       "msftstockfalls37asopenairevenuestallsat50b",
@@ -602,11 +599,13 @@
       "microsoftand2enterprisesoftwarestocksforsteadycloudgrowth",
       "crdooct202760000callcrdo271015c00060000interactivestockchart",
       "crdodec202696000callcrdo261218c00096000interactivestockchart",
-      "googlecloudhits307bup103alphabetvsmeta"
+      "googlecloudhits307bup103alphabetvsmeta",
+      "crdodec202690000callcrdo261224c00090000interactivestockchart",
+      "crdoapr2027110000putcrdo270416p00110000interactivestockchart",
+      "datacentercapexjumps95inq3onstrongaiinfrastructuredeployment"
     ]
   },
   "sent_articles": [
-    "credotechnologytumblesasweakoutlookovershadowsstrongq2result",
     "credotechnologyq22027revenuedoublesonaiconnectivitysurge",
     "credobeatsexpectationsbutashrinkingmarginweighsonthestock",
     "credotechnologygroupholdingcrdostockmaybe31undervaluedasopti",
@@ -905,10 +904,10 @@
     "27upsideforcredopipersandlerthinkssoandhereshow",
     "morganstanleybreaksdown26majordivergencesinthe2027usstockmar",
     "microsoftand2enterprisesoftwarestocksforsteadycloudgrowth",
-    "googlecloudhits307bup103alphabetvsmeta"
+    "googlecloudhits307bup103alphabetvsmeta",
+    "datacentercapexjumps95inq3onstrongaiinfrastructuredeployment"
   ],
   "recent_sent_topics": [
-    "Credo: The Optics Bet I Feared Is Now Its Hedge (NASDAQ:CRDO) (크레도(Credo): 우려했던 광통신 부문이 이제는 강력한 헤지 수단으로 변모)",
     "Credo Is Down 72% Since June. Goldman Sachs Still Sees 115% Upside (6월 이후 72% 폭락한 크레도, 골드만삭스는 여전히 115% 상승 잠재력 전망)",
     "Can Microsoft Stock Reach $1,000 by 2030? (마이크로소프트 주가, 2030년까지 1,000달러 도달 가능성 제기)",
     "Battery Ventures Puts Cloud Backlog at $1.8 Trillion as AI Spending Climbs (배터리 벤처스, AI 지출 급증에 따른 클라우드 백로그 1.8조 달러 기록 보고)",
@@ -947,11 +946,11 @@
     "27% Upside for Credo? Piper Sandler Thinks So, and Here’s How (파이퍼 샌들러, 크레도(CRDO) 27% 추가 상승 전망 및 긍정적 투자의견 유지)",
     "Morgan Stanley Breaks Down 26 Major Divergences in the 2027 U.S. Stock Market: As AI Is Used More and More, Who Do the Profits Flow To? (모건스탠리, 2027년 미국 증시 26가지 이견 분석: AI 수익은 결국 누구에게로 흐르는가?)",
     "Microsoft And 2 Enterprise Software Stocks For Steady Cloud Growth (마이크로소프트 및 엔터프라이즈 소프트웨어 2종, 안정적 클라우드 성장 전망)",
-    "Google Cloud Hits $30.7B, Up 103%: Alphabet vs Meta (구글 클라우드 매출 307억 달러 기록, 전년 대비 103% 급증: 알파벳 vs 메타)"
+    "Google Cloud Hits $30.7B, Up 103%: Alphabet vs Meta (구글 클라우드 매출 307억 달러 기록, 전년 대비 103% 급증: 알파벳 vs 메타)",
+    "Data center capex jumps 95% in Q3 on strong AI infrastructure deployments (3분기 데이터센터 자본지출(Capex), AI 인프라 구축 열풍에 전년 대비 95% 폭증)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "Credo: The Optics Bet I Feared Is Now Its Hedge (NASDAQ:CRDO) (크레도(Credo): 우려했던 광통신 부문이 이제는 강력한 헤지 수단으로 변모)",
       "Credo Is Down 72% Since June. Goldman Sachs Still Sees 115% Upside (6월 이후 72% 폭락한 크레도, 골드만삭스는 여전히 115% 상승 잠재력 전망)",
       "Can Microsoft Stock Reach $1,000 by 2030? (마이크로소프트 주가, 2030년까지 1,000달러 도달 가능성 제기)",
       "Battery Ventures Puts Cloud Backlog at $1.8 Trillion as AI Spending Climbs (배터리 벤처스, AI 지출 급증에 따른 클라우드 백로그 1.8조 달러 기록 보고)",
@@ -990,7 +989,8 @@
       "27% Upside for Credo? Piper Sandler Thinks So, and Here’s How (파이퍼 샌들러, 크레도(CRDO) 27% 추가 상승 전망 및 긍정적 투자의견 유지)",
       "Morgan Stanley Breaks Down 26 Major Divergences in the 2027 U.S. Stock Market: As AI Is Used More and More, Who Do the Profits Flow To? (모건스탠리, 2027년 미국 증시 26가지 이견 분석: AI 수익은 결국 누구에게로 흐르는가?)",
       "Microsoft And 2 Enterprise Software Stocks For Steady Cloud Growth (마이크로소프트 및 엔터프라이즈 소프트웨어 2종, 안정적 클라우드 성장 전망)",
-      "Google Cloud Hits $30.7B, Up 103%: Alphabet vs Meta (구글 클라우드 매출 307억 달러 기록, 전년 대비 103% 급증: 알파벳 vs 메타)"
+      "Google Cloud Hits $30.7B, Up 103%: Alphabet vs Meta (구글 클라우드 매출 307억 달러 기록, 전년 대비 103% 급증: 알파벳 vs 메타)",
+      "Data center capex jumps 95% in Q3 on strong AI infrastructure deployments (3분기 데이터센터 자본지출(Capex), AI 인프라 구축 열풍에 전년 대비 95% 폭증)"
     ]
   },
   "seen_sec_filings": [
