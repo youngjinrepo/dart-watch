@@ -1,8 +1,5 @@
 {
   "seen_articles": [
-    "awsbetsonaisecuritysafeguardsandlowercoststoaccelerateenterp",
-    "crdodec2026205000callcrdo261211c00205000stockpricenewsquotea",
-    "whyiscredonasdaqcrdodown7asaistocksslidedaysafterq2revenueju",
     "billionairelouisbaconsmoorecapitalopeneda206millionmetastake",
     "snowflakebeatssp500in2026",
     "marvellrevenuesurgesonaidatacenterdemandaslumentumdealposesr",
@@ -299,13 +296,13 @@
     "10upsideforasteralabspipersandlerthinkssoandhereshow",
     "crdojan202975000callcrdo290119c00075000interactivestockchart",
     "crdodec202697500callcrdo261224c00097500interactivestockchart",
-    "27upsideforcredopipersandlerthinkssoandhereshow"
+    "27upsideforcredopipersandlerthinkssoandhereshow",
+    "crdodec202684000putcrdo261218p00084000interactivestockchart",
+    "morganstanleybreaksdown26majordivergencesinthe2027usstockmar",
+    "microsoftand2enterprisesoftwarestocksforsteadycloudgrowth"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "awsbetsonaisecuritysafeguardsandlowercoststoaccelerateenterp",
-      "crdodec2026205000callcrdo261211c00205000stockpricenewsquotea",
-      "whyiscredonasdaqcrdodown7asaistocksslidedaysafterq2revenueju",
       "billionairelouisbaconsmoorecapitalopeneda206millionmetastake",
       "snowflakebeatssp500in2026",
       "marvellrevenuesurgesonaidatacenterdemandaslumentumdealposesr",
@@ -602,12 +599,13 @@
       "10upsideforasteralabspipersandlerthinkssoandhereshow",
       "crdojan202975000callcrdo290119c00075000interactivestockchart",
       "crdodec202697500callcrdo261224c00097500interactivestockchart",
-      "27upsideforcredopipersandlerthinkssoandhereshow"
+      "27upsideforcredopipersandlerthinkssoandhereshow",
+      "crdodec202684000putcrdo261218p00084000interactivestockchart",
+      "morganstanleybreaksdown26majordivergencesinthe2027usstockmar",
+      "microsoftand2enterprisesoftwarestocksforsteadycloudgrowth"
     ]
   },
   "sent_articles": [
-    "asteralabsvsmarvelltechnologywhichtechnologystockisabetterbu",
-    "rankingthebestmagnificentsevenstockstobuyfor2027heresmyno2pi",
     "credotechnologypostsbeatandraisereportbutstockdropslate",
     "credotechnologytumblesasweakoutlookovershadowsstrongq2result",
     "credotechnologyq22027revenuedoublesonaiconnectivitysurge",
@@ -905,11 +903,11 @@
     "hearditatmicrosoftignitenowputittowork",
     "microsoftssatyanadellajustpokedaholeinwallstreetstrilliondol",
     "seagatetechnologyholdingsplcstockstxmovedupby1113ondec16keyd",
-    "27upsideforcredopipersandlerthinkssoandhereshow"
+    "27upsideforcredopipersandlerthinkssoandhereshow",
+    "morganstanleybreaksdown26majordivergencesinthe2027usstockmar",
+    "microsoftand2enterprisesoftwarestocksforsteadycloudgrowth"
   ],
   "recent_sent_topics": [
-    "Microsoft Fixes Azure Services After Outage – Meta Restores Instagram, WhatsApp After Glitch (마이크로소프트 애저 및 메타 서비스 장애 복구 완료)",
-    "Shinhan Asset Management Targets AI Data Center 'Optical Communications Bottleneck' with ETF Holding 25% Each in Marvell and Lumentum (신한자산운용, 마블·루멘텀 비중 25% ETF 출시로 AI 데이터센터 '광통신 병목' 공략)",
     "CRDO Dec 2026 99.000 put (CRDO261218P00099000) stock price, news, quote and history (CRDO 2026년 12월 만기 행사가 99달러 풋옵션 거래 데이터 업데이트)",
     "Credo: The Optics Bet I Feared Is Now Its Hedge (NASDAQ:CRDO) (크레도(Credo): 우려했던 광통신 부문이 이제는 강력한 헤지 수단으로 변모)",
     "Credo Is Down 72% Since June. Goldman Sachs Still Sees 115% Upside (6월 이후 72% 폭락한 크레도, 골드만삭스는 여전히 115% 상승 잠재력 전망)",
@@ -947,12 +945,12 @@
     "Heard it at Microsoft Ignite? Now put it to work (마이크로소프트 이그나이트(Ignite) 발표 기술의 실제 현장 적용 가속화)",
     "Microsoft's Satya Nadella Just Poked a Hole in Wall Street's Trillion-Dollar AI Spending Spree (마이크로소프트 사티아 나델라, 월가의 조 단위 AI 투자 열풍에 경고음)",
     "Seagate Technology Holdings PLC Stock (STX) Moved Up by 11.13% on Dec 16: Key Drivers Unveiled (씨게이트(STX) 주가 11% 급등, 데이터센터 스토리지 수요 강력)",
-    "27% Upside for Credo? Piper Sandler Thinks So, and Here’s How (파이퍼 샌들러, 크레도(CRDO) 27% 추가 상승 전망 및 긍정적 투자의견 유지)"
+    "27% Upside for Credo? Piper Sandler Thinks So, and Here’s How (파이퍼 샌들러, 크레도(CRDO) 27% 추가 상승 전망 및 긍정적 투자의견 유지)",
+    "Morgan Stanley Breaks Down 26 Major Divergences in the 2027 U.S. Stock Market: As AI Is Used More and More, Who Do the Profits Flow To? (모건스탠리, 2027년 미국 증시 26가지 이견 분석: AI 수익은 결국 누구에게로 흐르는가?)",
+    "Microsoft And 2 Enterprise Software Stocks For Steady Cloud Growth (마이크로소프트 및 엔터프라이즈 소프트웨어 2종, 안정적 클라우드 성장 전망)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "Microsoft Fixes Azure Services After Outage – Meta Restores Instagram, WhatsApp After Glitch (마이크로소프트 애저 및 메타 서비스 장애 복구 완료)",
-      "Shinhan Asset Management Targets AI Data Center 'Optical Communications Bottleneck' with ETF Holding 25% Each in Marvell and Lumentum (신한자산운용, 마블·루멘텀 비중 25% ETF 출시로 AI 데이터센터 '광통신 병목' 공략)",
       "CRDO Dec 2026 99.000 put (CRDO261218P00099000) stock price, news, quote and history (CRDO 2026년 12월 만기 행사가 99달러 풋옵션 거래 데이터 업데이트)",
       "Credo: The Optics Bet I Feared Is Now Its Hedge (NASDAQ:CRDO) (크레도(Credo): 우려했던 광통신 부문이 이제는 강력한 헤지 수단으로 변모)",
       "Credo Is Down 72% Since June. Goldman Sachs Still Sees 115% Upside (6월 이후 72% 폭락한 크레도, 골드만삭스는 여전히 115% 상승 잠재력 전망)",
@@ -990,7 +988,9 @@
       "Heard it at Microsoft Ignite? Now put it to work (마이크로소프트 이그나이트(Ignite) 발표 기술의 실제 현장 적용 가속화)",
       "Microsoft's Satya Nadella Just Poked a Hole in Wall Street's Trillion-Dollar AI Spending Spree (마이크로소프트 사티아 나델라, 월가의 조 단위 AI 투자 열풍에 경고음)",
       "Seagate Technology Holdings PLC Stock (STX) Moved Up by 11.13% on Dec 16: Key Drivers Unveiled (씨게이트(STX) 주가 11% 급등, 데이터센터 스토리지 수요 강력)",
-      "27% Upside for Credo? Piper Sandler Thinks So, and Here’s How (파이퍼 샌들러, 크레도(CRDO) 27% 추가 상승 전망 및 긍정적 투자의견 유지)"
+      "27% Upside for Credo? Piper Sandler Thinks So, and Here’s How (파이퍼 샌들러, 크레도(CRDO) 27% 추가 상승 전망 및 긍정적 투자의견 유지)",
+      "Morgan Stanley Breaks Down 26 Major Divergences in the 2027 U.S. Stock Market: As AI Is Used More and More, Who Do the Profits Flow To? (모건스탠리, 2027년 미국 증시 26가지 이견 분석: AI 수익은 결국 누구에게로 흐르는가?)",
+      "Microsoft And 2 Enterprise Software Stocks For Steady Cloud Growth (마이크로소프트 및 엔터프라이즈 소프트웨어 2종, 안정적 클라우드 성장 전망)"
     ]
   },
   "seen_sec_filings": [
