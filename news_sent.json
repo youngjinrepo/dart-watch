@@ -1,7 +1,5 @@
 {
   "seen_articles": [
-    "microsoftaichiefsaystrailingopenaiandanthropicbytwotothreemo",
-    "uspremarkettechandaistocksdropsharplycoreweavefallsover103",
     "credotechnologygroupholdingand2undervaluedstockstowatch",
     "credotechnologyactiveelectricalcablesalesdriverecordrevenuea",
     "asteralabsdropped15inaweekaftermarvellsualinkwarningbmostill",
@@ -299,12 +297,12 @@
     "credowhyimturningaggressivelybullishaftertheselloffnasdaqcrd",
     "aiboomfaces940billiondebtandgrowingrisksbigbreakingwire",
     "credotechnologycrdogetsahugeboostfrom90bmarketpotential",
-    "thislittleknownaichipcompanycouldbesittingonagoldmine"
+    "thislittleknownaichipcompanycouldbesittingonagoldmine",
+    "credofalls5appliedoptoelectronicsdown6asmicrons68billionoutl",
+    "microsoftsharesextendreboundfridayaswallstreetnamesita2027fa"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "microsoftaichiefsaystrailingopenaiandanthropicbytwotothreemo",
-      "uspremarkettechandaistocksdropsharplycoreweavefallsover103",
       "credotechnologygroupholdingand2undervaluedstockstowatch",
       "credotechnologyactiveelectricalcablesalesdriverecordrevenuea",
       "asteralabsdropped15inaweekaftermarvellsualinkwarningbmostill",
@@ -602,11 +600,12 @@
       "credowhyimturningaggressivelybullishaftertheselloffnasdaqcrd",
       "aiboomfaces940billiondebtandgrowingrisksbigbreakingwire",
       "credotechnologycrdogetsahugeboostfrom90bmarketpotential",
-      "thislittleknownaichipcompanycouldbesittingonagoldmine"
+      "thislittleknownaichipcompanycouldbesittingonagoldmine",
+      "credofalls5appliedoptoelectronicsdown6asmicrons68billionoutl",
+      "microsoftsharesextendreboundfridayaswallstreetnamesita2027fa"
     ]
   },
   "sent_articles": [
-    "highershipmentsofdatacentercablesdroveover90ofq2revenuegrowt",
     "cohrstockdown36in6monthsisthebuyingopportunityintact",
     "3aichipstocksjustflashedthesamewarninghereswhatinvestorsshou",
     "hyperscalersspend3853ofrevenueoncapexasinvestorsweighthepayo",
@@ -905,10 +904,10 @@
     "credowhyimturningaggressivelybullishaftertheselloffnasdaqcrd",
     "aiboomfaces940billiondebtandgrowingrisksbigbreakingwire",
     "credotechnologycrdogetsahugeboostfrom90bmarketpotential",
-    "thislittleknownaichipcompanycouldbesittingonagoldmine"
+    "thislittleknownaichipcompanycouldbesittingonagoldmine",
+    "credofalls5appliedoptoelectronicsdown6asmicrons68billionoutl"
   ],
   "recent_sent_topics": [
-    "Pentagon Weighs $50 Billion AI Computing Budget Boost as Cloud Giants' Defense Orders Set to Follow (미 국방부, 500억 달러 규모 AI 컴퓨팅 예산 증액 검토 및 클라우드 거물들 수혜 예상)",
     "Heard it at Microsoft Ignite? Now put it to work (마이크로소프트 이그나이트(Ignite) 발표 기술의 실제 현장 적용 가속화)",
     "Microsoft's Satya Nadella Just Poked a Hole in Wall Street's Trillion-Dollar AI Spending Spree (마이크로소프트 사티아 나델라, 월가의 조 단위 AI 투자 열풍에 경고음)",
     "Seagate Technology Holdings PLC Stock (STX) Moved Up by 11.13% on Dec 16: Key Drivers Unveiled (씨게이트(STX) 주가 11% 급등, 데이터센터 스토리지 수요 강력)",
@@ -947,11 +946,11 @@
     "Credo: Why I'm Turning Aggressively Bullish After The Selloff (NASDAQ:CRDO) (크레도(CRDO): 주가 급락 이후 '공격적 매수' 의견으로 전환하는 이유)",
     "AI Boom Faces $940 Billion Debt and Growing Risks – Big Breaking Wire (AI 붐, 9,400억 달러 규모의 부채와 리스크 증대에 직면)",
     "Credo Technology (CRDO) Gets a Huge Boost From $90B Market Potential (크레도 테크놀로지(CRDO), 900억 달러 규모의 시장 잠재력으로 강력한 성장 동력 확보)",
-    "This Little-Known AI Chip Company Could Be Sitting on a Gold Mine (이 잘 알려지지 않은 AI 칩 기업은 노다지 위에 앉아 있을 수 있다)"
+    "This Little-Known AI Chip Company Could Be Sitting on a Gold Mine (이 잘 알려지지 않은 AI 칩 기업은 노다지 위에 앉아 있을 수 있다)",
+    "Credo Falls 5%, Applied Optoelectronics Down 6% as Micron’s $68 Billion Outlook Cools AI Chip Rally (마이크론의 680억 달러 전망치 발표 후 AI 칩 랠리 냉각되며 크레도(CRDO) 5% 하락)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "Pentagon Weighs $50 Billion AI Computing Budget Boost as Cloud Giants' Defense Orders Set to Follow (미 국방부, 500억 달러 규모 AI 컴퓨팅 예산 증액 검토 및 클라우드 거물들 수혜 예상)",
       "Heard it at Microsoft Ignite? Now put it to work (마이크로소프트 이그나이트(Ignite) 발표 기술의 실제 현장 적용 가속화)",
       "Microsoft's Satya Nadella Just Poked a Hole in Wall Street's Trillion-Dollar AI Spending Spree (마이크로소프트 사티아 나델라, 월가의 조 단위 AI 투자 열풍에 경고음)",
       "Seagate Technology Holdings PLC Stock (STX) Moved Up by 11.13% on Dec 16: Key Drivers Unveiled (씨게이트(STX) 주가 11% 급등, 데이터센터 스토리지 수요 강력)",
@@ -990,7 +989,8 @@
       "Credo: Why I'm Turning Aggressively Bullish After The Selloff (NASDAQ:CRDO) (크레도(CRDO): 주가 급락 이후 '공격적 매수' 의견으로 전환하는 이유)",
       "AI Boom Faces $940 Billion Debt and Growing Risks – Big Breaking Wire (AI 붐, 9,400억 달러 규모의 부채와 리스크 증대에 직면)",
       "Credo Technology (CRDO) Gets a Huge Boost From $90B Market Potential (크레도 테크놀로지(CRDO), 900억 달러 규모의 시장 잠재력으로 강력한 성장 동력 확보)",
-      "This Little-Known AI Chip Company Could Be Sitting on a Gold Mine (이 잘 알려지지 않은 AI 칩 기업은 노다지 위에 앉아 있을 수 있다)"
+      "This Little-Known AI Chip Company Could Be Sitting on a Gold Mine (이 잘 알려지지 않은 AI 칩 기업은 노다지 위에 앉아 있을 수 있다)",
+      "Credo Falls 5%, Applied Optoelectronics Down 6% as Micron’s $68 Billion Outlook Cools AI Chip Rally (마이크론의 680억 달러 전망치 발표 후 AI 칩 랠리 냉각되며 크레도(CRDO) 5% 하락)"
     ]
   },
   "seen_sec_filings": [
