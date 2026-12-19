@@ -1,6 +1,5 @@
 {
   "seen_articles": [
-    "eunamesawsandazurecloudgatekeepersunderdigitalmarketsact",
     "aristanetworksstockpricetargetraisedto225bytdcowenonaiswitch",
     "longestcopperreachthethinnestgaugeorthequickestbringupgetall",
     "wallstreetsees35to124upsideinsalesforcemicrosoftandoraclefor",
@@ -299,11 +298,11 @@
     "microsoftsharesextendreboundaswallstreetnamesstocka2027favor",
     "fromcopilottocybersecuritywhatadepartingmicrosoftmanagerreve",
     "supermicrocomputerq4resultsstocksurges8onmicrosoftaicapex",
-    "wowlightsitsfirst800gwavelengthonribboninfrastructure"
+    "wowlightsitsfirst800gwavelengthonribboninfrastructure",
+    "wolfecoveredbothaicablestocksinoneminuteandlikedonlythebigge"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "eunamesawsandazurecloudgatekeepersunderdigitalmarketsact",
       "aristanetworksstockpricetargetraisedto225bytdcowenonaiswitch",
       "longestcopperreachthethinnestgaugeorthequickestbringupgetall",
       "wallstreetsees35to124upsideinsalesforcemicrosoftandoraclefor",
@@ -602,11 +601,11 @@
       "microsoftsharesextendreboundaswallstreetnamesstocka2027favor",
       "fromcopilottocybersecuritywhatadepartingmicrosoftmanagerreve",
       "supermicrocomputerq4resultsstocksurges8onmicrosoftaicapex",
-      "wowlightsitsfirst800gwavelengthonribboninfrastructure"
+      "wowlightsitsfirst800gwavelengthonribboninfrastructure",
+      "wolfecoveredbothaicablestocksinoneminuteandlikedonlythebigge"
     ]
   },
   "sent_articles": [
-    "threeaichipcompaniesfacecustomerconcentrationrisks",
     "crdolowermultiplesmissthestoryaiconnectivitydemandstilldrive",
     "microsoftstocknear477as677bnbacklogtests170bnaispendingbill",
     "snowflakecommitsbillionstomicrosoftazureandplugscortexaiinto",
@@ -905,10 +904,10 @@
     "companyaispendhasonlyrisenbymaybesingledigitslatelyperrampmi",
     "fromcopilottocybersecuritywhatadepartingmicrosoftmanagerreve",
     "supermicrocomputerq4resultsstocksurges8onmicrosoftaicapex",
-    "wowlightsitsfirst800gwavelengthonribboninfrastructure"
+    "wowlightsitsfirst800gwavelengthonribboninfrastructure",
+    "wolfecoveredbothaicablestocksinoneminuteandlikedonlythebigge"
   ],
   "recent_sent_topics": [
-    "Morgan Stanley Breaks Down 26 Major Divergences in the 2027 U.S. Stock Market: As AI Is Used More and More, Who Do the Profits Flow To? (모건스탠리, 2027년 미국 증시 26가지 이견 분석: AI 수익은 결국 누구에게로 흐르는가?)",
     "Microsoft And 2 Enterprise Software Stocks For Steady Cloud Growth (마이크로소프트 및 엔터프라이즈 소프트웨어 2종, 안정적 클라우드 성장 전망)",
     "Google Cloud Hits $30.7B, Up 103%: Alphabet vs Meta (구글 클라우드 매출 307억 달러 기록, 전년 대비 103% 급증: 알파벳 vs 메타)",
     "Data center capex jumps 95% in Q3 on strong AI infrastructure deployments (3분기 데이터센터 자본지출(Capex), AI 인프라 구축 열풍에 전년 대비 95% 폭증)",
@@ -947,11 +946,11 @@
     "Company AI Spend Has “Only Risen by Maybe Single Digits” Lately, per Ramp. Microsoft’s Payback Just Got Harder (기업 AI 지출 증가율 한 자릿수 불과, 마이크로소프트의 투자 회수 난이도 상승)",
     "From Copilot to cybersecurity: What a departing Microsoft manager revealed (코파일럿부터 사이버 보안까지: 퇴사하는 마이크로소프트 매니저가 밝힌 내부 실태)",
     "Super Micro Computer Q4 Results: Stock surges 8% on Microsoft AI capex (슈퍼마이크로 4분기 실적 발표: 마이크로소프트 AI 자본지출 확대 소식에 주가 8% 급등)",
-    "WOW! Lights Its First 800G Wavelength on Ribbon Infrastructure (WOW!, 리본 인프라 기반 최초의 800G 파장 서비스 개시)"
+    "WOW! Lights Its First 800G Wavelength on Ribbon Infrastructure (WOW!, 리본 인프라 기반 최초의 800G 파장 서비스 개시)",
+    "Wolfe covered both AI cable stocks in one minute and liked only the bigger one (울프 리서치, AI 케이블 종목 비교 분석에서 대형주 선호 의견 제시)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "Morgan Stanley Breaks Down 26 Major Divergences in the 2027 U.S. Stock Market: As AI Is Used More and More, Who Do the Profits Flow To? (모건스탠리, 2027년 미국 증시 26가지 이견 분석: AI 수익은 결국 누구에게로 흐르는가?)",
       "Microsoft And 2 Enterprise Software Stocks For Steady Cloud Growth (마이크로소프트 및 엔터프라이즈 소프트웨어 2종, 안정적 클라우드 성장 전망)",
       "Google Cloud Hits $30.7B, Up 103%: Alphabet vs Meta (구글 클라우드 매출 307억 달러 기록, 전년 대비 103% 급증: 알파벳 vs 메타)",
       "Data center capex jumps 95% in Q3 on strong AI infrastructure deployments (3분기 데이터센터 자본지출(Capex), AI 인프라 구축 열풍에 전년 대비 95% 폭증)",
@@ -990,7 +989,8 @@
       "Company AI Spend Has “Only Risen by Maybe Single Digits” Lately, per Ramp. Microsoft’s Payback Just Got Harder (기업 AI 지출 증가율 한 자릿수 불과, 마이크로소프트의 투자 회수 난이도 상승)",
       "From Copilot to cybersecurity: What a departing Microsoft manager revealed (코파일럿부터 사이버 보안까지: 퇴사하는 마이크로소프트 매니저가 밝힌 내부 실태)",
       "Super Micro Computer Q4 Results: Stock surges 8% on Microsoft AI capex (슈퍼마이크로 4분기 실적 발표: 마이크로소프트 AI 자본지출 확대 소식에 주가 8% 급등)",
-      "WOW! Lights Its First 800G Wavelength on Ribbon Infrastructure (WOW!, 리본 인프라 기반 최초의 800G 파장 서비스 개시)"
+      "WOW! Lights Its First 800G Wavelength on Ribbon Infrastructure (WOW!, 리본 인프라 기반 최초의 800G 파장 서비스 개시)",
+      "Wolfe covered both AI cable stocks in one minute and liked only the bigger one (울프 리서치, AI 케이블 종목 비교 분석에서 대형주 선호 의견 제시)"
     ]
   },
   "seen_sec_filings": [
