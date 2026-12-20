@@ -1,7 +1,5 @@
 {
   "seen_articles": [
-    "everyoneisdiscussingaicapexdowngradesbloomberg",
-    "datacenterinterconnectmarketsizeshareforecast2036",
     "credosinks22inaweekasaichipsslideandmarvellclaimsindustryslo",
     "credotechnologygroupnasdaqcrdomorethandoublesrevenueonailink",
     "microsoftcfoamyhoodaispendingwillpayoffonlyifthemathworksfor",
@@ -299,12 +297,12 @@
     "appleisdoingnothinginaiandstillledbigtechthisyearmicrosoftsc",
     "whatmicrosoftstocksanalystupgradesmeanforshareholders",
     "marvellpriceforecastmrvl14862172upsidetargeton39bq4guide",
-    "nasdaqsurgesto2442018asnvidiasoars11andchipstocksextendtheir"
+    "nasdaqsurgesto2442018asnvidiasoars11andchipstocksextendtheir",
+    "sandiskstockforecastcanaistoragedemandjustifysndkspremiumval",
+    "microsoftazurerampssloweraispendinggrowthraisespaybackquesti"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "everyoneisdiscussingaicapexdowngradesbloomberg",
-      "datacenterinterconnectmarketsizeshareforecast2036",
       "credosinks22inaweekasaichipsslideandmarvellclaimsindustryslo",
       "credotechnologygroupnasdaqcrdomorethandoublesrevenueonailink",
       "microsoftcfoamyhoodaispendingwillpayoffonlyifthemathworksfor",
@@ -602,12 +600,12 @@
       "appleisdoingnothinginaiandstillledbigtechthisyearmicrosoftsc",
       "whatmicrosoftstocksanalystupgradesmeanforshareholders",
       "marvellpriceforecastmrvl14862172upsidetargeton39bq4guide",
-      "nasdaqsurgesto2442018asnvidiasoars11andchipstocksextendtheir"
+      "nasdaqsurgesto2442018asnvidiasoars11andchipstocksextendtheir",
+      "sandiskstockforecastcanaistoragedemandjustifysndkspremiumval",
+      "microsoftazurerampssloweraispendinggrowthraisespaybackquesti"
     ]
   },
   "sent_articles": [
-    "crdofalls172inamonthisthepullbackabuyingopportunity",
-    "canmicrosoftmsftbeundervaluedifaispendingkeepsrising",
     "credotechnologygroupholdingcrdostockseesmodestfairvaluecutas",
     "nomurasoutlookonchinasaioverthenexttwoyears",
     "credotechnologygroupholdingand2otherundervaluedtechstocks",
@@ -905,11 +903,11 @@
     "appleisdoingnothinginaiandstillledbigtechthisyearmicrosoftsc",
     "whatmicrosoftstocksanalystupgradesmeanforshareholders",
     "marvellpriceforecastmrvl14862172upsidetargeton39bq4guide",
-    "nasdaqsurgesto2442018asnvidiasoars11andchipstocksextendtheir"
+    "nasdaqsurgesto2442018asnvidiasoars11andchipstocksextendtheir",
+    "microsoftazurerampssloweraispendinggrowthraisespaybackquesti",
+    "sandiskstockforecastcanaistoragedemandjustifysndkspremiumval"
   ],
   "recent_sent_topics": [
-    "Microsoft Azure engineering manager is leaving, says internal AI use is messy and full of abandonware (MS 애저 엔지니어링 매니저 퇴사하며 내부 AI 운영의 비효율성 비판)",
-    "What Is a Neocloud? How AI Cloud Companies Like CoreWeave and Nebius Make Money (네오클라우드(Neocloud)의 부상: 코어위브와 네비우스는 어떻게 수익을 창출하는가)",
     "Chip Stocks Enter Bull Market – CRDO, LSCC, COHR, MRVL Lead Year-End Rebound (반도체 섹터 강세장 진입 – CRDO, LSCC, COHR, MRVL 연말 반등 주도)",
     "Microsoft Azure engineering manager quits, says internal AI adoption is uneven and security fixes are... (MS 애저 엔지니어링 매니저 퇴사, 내부 AI 도입 불균형 및 보안 취약점 경고)",
     "Cloud Giants and AI Software: What the Market Model Counts, and What Anthropic’s S-1 Changed (클라우드 거물과 AI 소프트웨어: 시장 모델의 계산법과 앤스로픽 S-1이 바꾼 것들)",
@@ -947,12 +945,12 @@
     "Apple Is “Doing Nothing in AI” and Still Led Big Tech This Year. Microsoft’s Capex Has Some Explaining to Do (애플의 '저비용 AI' 전략 대비 마이크로소프트의 막대한 자본지출 정당성 논란)",
     "What Microsoft Stock's Analyst Upgrades Mean For Shareholders (마이크로소프트 애널리스트 상향 조정이 주주에게 의미하는 바)",
     "Marvell Price Forecast — MRVL ($148.62) $172 Upside Target on $3.9B Q4 Guide (마벨(Marvell) 주가 전망 — 4분기 39억 달러 가이던스 기반 목표가 상향)",
-    "Nasdaq Surges to 24,420.18 as Nvidia Soars 11% and Chip Stocks Extend Their Rebound (나스닥 24,420 돌파, 엔비디아 11% 급등 및 반도체주 반등 지속)"
+    "Nasdaq Surges to 24,420.18 as Nvidia Soars 11% and Chip Stocks Extend Their Rebound (나스닥 24,420 돌파, 엔비디아 11% 급등 및 반도체주 반등 지속)",
+    "Microsoft Azure: Ramp’s Slower AI Spending Growth Raises Payback Questions, Not Proof of Stalled Demand (마이크로소프트 애저: AI 지출 성장 둔화, 수요 정체보다는 투자 회수율(ROI) 검증 단계 진입)",
+    "Sandisk Stock Forecast: Can AI Storage Demand Justify SNDK's Premium Valuation Ahead of Earnings? (샌디스크 실적 전망: AI 스토리지 수요가 프리미엄 밸류에이션을 정당화할 수 있는가?)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "Microsoft Azure engineering manager is leaving, says internal AI use is messy and full of abandonware (MS 애저 엔지니어링 매니저 퇴사하며 내부 AI 운영의 비효율성 비판)",
-      "What Is a Neocloud? How AI Cloud Companies Like CoreWeave and Nebius Make Money (네오클라우드(Neocloud)의 부상: 코어위브와 네비우스는 어떻게 수익을 창출하는가)",
       "Chip Stocks Enter Bull Market – CRDO, LSCC, COHR, MRVL Lead Year-End Rebound (반도체 섹터 강세장 진입 – CRDO, LSCC, COHR, MRVL 연말 반등 주도)",
       "Microsoft Azure engineering manager quits, says internal AI adoption is uneven and security fixes are... (MS 애저 엔지니어링 매니저 퇴사, 내부 AI 도입 불균형 및 보안 취약점 경고)",
       "Cloud Giants and AI Software: What the Market Model Counts, and What Anthropic’s S-1 Changed (클라우드 거물과 AI 소프트웨어: 시장 모델의 계산법과 앤스로픽 S-1이 바꾼 것들)",
@@ -990,7 +988,9 @@
       "Apple Is “Doing Nothing in AI” and Still Led Big Tech This Year. Microsoft’s Capex Has Some Explaining to Do (애플의 '저비용 AI' 전략 대비 마이크로소프트의 막대한 자본지출 정당성 논란)",
       "What Microsoft Stock's Analyst Upgrades Mean For Shareholders (마이크로소프트 애널리스트 상향 조정이 주주에게 의미하는 바)",
       "Marvell Price Forecast — MRVL ($148.62) $172 Upside Target on $3.9B Q4 Guide (마벨(Marvell) 주가 전망 — 4분기 39억 달러 가이던스 기반 목표가 상향)",
-      "Nasdaq Surges to 24,420.18 as Nvidia Soars 11% and Chip Stocks Extend Their Rebound (나스닥 24,420 돌파, 엔비디아 11% 급등 및 반도체주 반등 지속)"
+      "Nasdaq Surges to 24,420.18 as Nvidia Soars 11% and Chip Stocks Extend Their Rebound (나스닥 24,420 돌파, 엔비디아 11% 급등 및 반도체주 반등 지속)",
+      "Microsoft Azure: Ramp’s Slower AI Spending Growth Raises Payback Questions, Not Proof of Stalled Demand (마이크로소프트 애저: AI 지출 성장 둔화, 수요 정체보다는 투자 회수율(ROI) 검증 단계 진입)",
+      "Sandisk Stock Forecast: Can AI Storage Demand Justify SNDK's Premium Valuation Ahead of Earnings? (샌디스크 실적 전망: AI 스토리지 수요가 프리미엄 밸류에이션을 정당화할 수 있는가?)"
     ]
   },
   "seen_sec_filings": [
