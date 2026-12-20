@@ -1,6 +1,5 @@
 {
   "seen_articles": [
-    "credotechnologygroupnasdaqcrdomorethandoublesrevenueonailink",
     "microsoftcfoamyhoodaispendingwillpayoffonlyifthemathworksfor",
     "thisstockhasarealisticpathto100upsideheresthecase",
     "chipmakeretopusraises15masaidatacentrespushfasterlinks",
@@ -299,11 +298,11 @@
     "nasdaqsurgesto2442018asnvidiasoars11andchipstocksextendtheir",
     "sandiskstockforecastcanaistoragedemandjustifysndkspremiumval",
     "microsoftazurerampssloweraispendinggrowthraisespaybackquesti",
-    "philadelphiasemiconductorindexreturnstotechnicalbullmarketsu"
+    "philadelphiasemiconductorindexreturnstotechnicalbullmarketsu",
+    "appliedoptoelectronicsisdown22inamonthandissliding5todaywhat"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "credotechnologygroupnasdaqcrdomorethandoublesrevenueonailink",
       "microsoftcfoamyhoodaispendingwillpayoffonlyifthemathworksfor",
       "thisstockhasarealisticpathto100upsideheresthecase",
       "chipmakeretopusraises15masaidatacentrespushfasterlinks",
@@ -602,11 +601,11 @@
       "nasdaqsurgesto2442018asnvidiasoars11andchipstocksextendtheir",
       "sandiskstockforecastcanaistoragedemandjustifysndkspremiumval",
       "microsoftazurerampssloweraispendinggrowthraisespaybackquesti",
-      "philadelphiasemiconductorindexreturnstotechnicalbullmarketsu"
+      "philadelphiasemiconductorindexreturnstotechnicalbullmarketsu",
+      "appliedoptoelectronicsisdown22inamonthandissliding5todaywhat"
     ]
   },
   "sent_articles": [
-    "nomurasoutlookonchinasaioverthenexttwoyears",
     "credotechnologygroupholdingand2otherundervaluedtechstocks",
     "ismicrosoftmsftpricedforperfectiononaicashflow",
     "easttenderoptoelectronicsfy2026q3earningscalltaiwanseasttend",
@@ -905,10 +904,10 @@
     "nasdaqsurgesto2442018asnvidiasoars11andchipstocksextendtheir",
     "microsoftazurerampssloweraispendinggrowthraisespaybackquesti",
     "sandiskstockforecastcanaistoragedemandjustifysndkspremiumval",
-    "philadelphiasemiconductorindexreturnstotechnicalbullmarketsu"
+    "philadelphiasemiconductorindexreturnstotechnicalbullmarketsu",
+    "appliedoptoelectronicsisdown22inamonthandissliding5todaywhat"
   ],
   "recent_sent_topics": [
-    "Microsoft Azure engineering manager quits, says internal AI adoption is uneven and security fixes are... (MS 애저 엔지니어링 매니저 퇴사, 내부 AI 도입 불균형 및 보안 취약점 경고)",
     "Cloud Giants and AI Software: What the Market Model Counts, and What Anthropic’s S-1 Changed (클라우드 거물과 AI 소프트웨어: 시장 모델의 계산법과 앤스로픽 S-1이 바꾼 것들)",
     "Why Microsoft stock is becoming a Wall Street favourite for 2027 (마이크로소프트, 2027년 월가가 가장 선호하는 종목으로 부상하는 이유)",
     "Astera Labs Just Gained 32% in a Week. Take Profits, or Buy More? (아스테라 랩스 일주일 만에 32% 급등, 차익 실현인가 추가 매수인가?)",
@@ -947,11 +946,11 @@
     "Nasdaq Surges to 24,420.18 as Nvidia Soars 11% and Chip Stocks Extend Their Rebound (나스닥 24,420 돌파, 엔비디아 11% 급등 및 반도체주 반등 지속)",
     "Microsoft Azure: Ramp’s Slower AI Spending Growth Raises Payback Questions, Not Proof of Stalled Demand (마이크로소프트 애저: AI 지출 성장 둔화, 수요 정체보다는 투자 회수율(ROI) 검증 단계 진입)",
     "Sandisk Stock Forecast: Can AI Storage Demand Justify SNDK's Premium Valuation Ahead of Earnings? (샌디스크 실적 전망: AI 스토리지 수요가 프리미엄 밸류에이션을 정당화할 수 있는가?)",
-    "Philadelphia Semiconductor Index Returns to Technical Bull Market, Surging 15.2% in Two Days for Biggest Two-Day Gain Since 2002 (필라델피아 반도체 지수, 이틀간 15.2% 급등하며 기술적 강세장 복귀... 2002년 이후 최대 상승폭)"
+    "Philadelphia Semiconductor Index Returns to Technical Bull Market, Surging 15.2% in Two Days for Biggest Two-Day Gain Since 2002 (필라델피아 반도체 지수, 이틀간 15.2% 급등하며 기술적 강세장 복귀... 2002년 이후 최대 상승폭)",
+    "Applied Optoelectronics Is Down 22% in a Month and Is Sliding 5% Today. What Will It Take to Get AAOI Stock Back to $45? (어플라이드 옵토일렉트로닉스(AAOI) 한 달간 22% 급락, 45달러 회복 가능성은?)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "Microsoft Azure engineering manager quits, says internal AI adoption is uneven and security fixes are... (MS 애저 엔지니어링 매니저 퇴사, 내부 AI 도입 불균형 및 보안 취약점 경고)",
       "Cloud Giants and AI Software: What the Market Model Counts, and What Anthropic’s S-1 Changed (클라우드 거물과 AI 소프트웨어: 시장 모델의 계산법과 앤스로픽 S-1이 바꾼 것들)",
       "Why Microsoft stock is becoming a Wall Street favourite for 2027 (마이크로소프트, 2027년 월가가 가장 선호하는 종목으로 부상하는 이유)",
       "Astera Labs Just Gained 32% in a Week. Take Profits, or Buy More? (아스테라 랩스 일주일 만에 32% 급등, 차익 실현인가 추가 매수인가?)",
@@ -990,7 +989,8 @@
       "Nasdaq Surges to 24,420.18 as Nvidia Soars 11% and Chip Stocks Extend Their Rebound (나스닥 24,420 돌파, 엔비디아 11% 급등 및 반도체주 반등 지속)",
       "Microsoft Azure: Ramp’s Slower AI Spending Growth Raises Payback Questions, Not Proof of Stalled Demand (마이크로소프트 애저: AI 지출 성장 둔화, 수요 정체보다는 투자 회수율(ROI) 검증 단계 진입)",
       "Sandisk Stock Forecast: Can AI Storage Demand Justify SNDK's Premium Valuation Ahead of Earnings? (샌디스크 실적 전망: AI 스토리지 수요가 프리미엄 밸류에이션을 정당화할 수 있는가?)",
-      "Philadelphia Semiconductor Index Returns to Technical Bull Market, Surging 15.2% in Two Days for Biggest Two-Day Gain Since 2002 (필라델피아 반도체 지수, 이틀간 15.2% 급등하며 기술적 강세장 복귀... 2002년 이후 최대 상승폭)"
+      "Philadelphia Semiconductor Index Returns to Technical Bull Market, Surging 15.2% in Two Days for Biggest Two-Day Gain Since 2002 (필라델피아 반도체 지수, 이틀간 15.2% 급등하며 기술적 강세장 복귀... 2002년 이후 최대 상승폭)",
+      "Applied Optoelectronics Is Down 22% in a Month and Is Sliding 5% Today. What Will It Take to Get AAOI Stock Back to $45? (어플라이드 옵토일렉트로닉스(AAOI) 한 달간 22% 급락, 45달러 회복 가능성은?)"
     ]
   },
   "seen_sec_filings": [
