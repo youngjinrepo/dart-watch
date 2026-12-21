@@ -1,7 +1,5 @@
 {
   "seen_articles": [
-    "loadtransferswitchesmarketto2035datacenterandbessdemanddrive",
-    "theidealscriptforusstocksbofaamoderateslowdownin",
     "recessionchancesfor2027arenow30doublenormalperdianeswonkanai",
     "marvellextendscopperreachforaiinterconnectswith800g16tactive",
     "microsoftsprofitsgrew32lastquarterbutitsstockisupjust16overt",
@@ -299,12 +297,12 @@
     "microsoftceoaiattackswillimposepermanenttaxondefense",
     "crdojul2027250000putcrdo270716p00250000stockpricenewsquotean",
     "aispendingin2026readfromthefilings202baquarter",
-    "gptadajoinsgpt63astrainmicrosoftfoundry"
+    "gptadajoinsgpt63astrainmicrosoftfoundry",
+    "nvidiastockalternativesinaichipsasexportcontrolsreshapechina",
+    "2026yearinreviewayearofgrowthexpansionandinnovation"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "loadtransferswitchesmarketto2035datacenterandbessdemanddrive",
-      "theidealscriptforusstocksbofaamoderateslowdownin",
       "recessionchancesfor2027arenow30doublenormalperdianeswonkanai",
       "marvellextendscopperreachforaiinterconnectswith800g16tactive",
       "microsoftsprofitsgrew32lastquarterbutitsstockisupjust16overt",
@@ -602,12 +600,12 @@
       "microsoftceoaiattackswillimposepermanenttaxondefense",
       "crdojul2027250000putcrdo270716p00250000stockpricenewsquotean",
       "aispendingin2026readfromthefilings202baquarter",
-      "gptadajoinsgpt63astrainmicrosoftfoundry"
+      "gptadajoinsgpt63astrainmicrosoftfoundry",
+      "nvidiastockalternativesinaichipsasexportcontrolsreshapechina",
+      "2026yearinreviewayearofgrowthexpansionandinnovation"
     ]
   },
   "sent_articles": [
-    "opticalreceiversmarketforecastto2035datacenter800gshiftand5g",
-    "ifaislowstrumpstopeconomistsaysusgrowthwouldbeslightlynegati",
     "whatsustainsjensenhuangstrilliondollarmarvell",
     "credotechnologystockgetshammeredasaichipselloffdeepens",
     "openaisaispendingwhichcompanieshavethegreatestfinancialexpos",
@@ -905,11 +903,11 @@
     "credocofounderchengsold169mofcrdostockin2026",
     "microsoftceoaiattackswillimposepermanenttaxondefense",
     "aispendingin2026readfromthefilings202baquarter",
-    "gptadajoinsgpt63astrainmicrosoftfoundry"
+    "gptadajoinsgpt63astrainmicrosoftfoundry",
+    "nvidiastockalternativesinaichipsasexportcontrolsreshapechina",
+    "2026yearinreviewayearofgrowthexpansionandinnovation"
   ],
   "recent_sent_topics": [
-    "MU, SNDK, Other Memory Stocks Under Pressure? Dan Ives Warns Memory Names Face ‘Guilty Until Proven Innocent’ Test (댄 아이브스 경고: 메모리 섹터 '유죄 추정'의 시험대 직면, AI 칩 전반 심리 위축)",
-    "This time it’s different, just like the last time: What history tells us about the AI boom (T. 로우 프라이스: AI 붐의 역사적 교훈과 '이번에는 다르다'는 주장에 대한 경고)",
     "Hyperscaler Spending Could Reach 3.3% of GDP in 2027 – What Do AI Stock Investors Get in Return? (하이퍼스케일러 지출 2027년 GDP의 3.3% 도달 전망 - AI 투자 회수율 주목)",
     "Opinion: AI Will Be “30, 40% of IT Budgets,” per Dan Ives. Microsoft Collects; Salesforce Has to Fight (댄 아이브스 'AI, 전체 IT 예산의 30~40% 차지할 것' - MS 수혜 집중)",
     "Apple AI Capex: $9.04B vs Microsoft $116B, Stock +24.6% (애플 AI 자본지출 90억 달러 vs 마이크로소프트 1,160억 달러 격차 확대)",
@@ -947,12 +945,12 @@
     "Credo Co-Founder Cheng Sold $169M of CRDO Stock in 2026 (Credo 공동 창업자 Cheng, 2026년 중 1억 6,900만 달러 규모 CRDO 주식 매각)",
     "Microsoft CEO: AI Attacks Will Impose 'Permanent Tax' on Defense (마이크로소프트 CEO: AI 공격은 방어 비용 측면에서 '영구적 세금'이 될 것)",
     "AI Spending in 2026, Read From the Filings: $202B a Quarter (2026년 AI 지출 전망: 분기당 2,020억 달러 규모로 급증)",
-    "GPT-Ada joins GPT-6.3 Astra in Microsoft Foundry (마이크로소프트 파운드리, GPT-Ada 및 GPT-6.3 Astra 신규 모델 통합)"
+    "GPT-Ada joins GPT-6.3 Astra in Microsoft Foundry (마이크로소프트 파운드리, GPT-Ada 및 GPT-6.3 Astra 신규 모델 통합)",
+    "Nvidia Stock Alternatives In AI Chips As Export Controls Reshape China Exposure (중국 수출 규제 속 엔비디아의 AI 칩 대안주로 부상하는 반도체 기업들)",
+    "2026 Year in Review: A Year of Growth, Expansion and Innovation (2026년 회고: 광통신 시장의 폭발적 성장과 혁신의 해)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "MU, SNDK, Other Memory Stocks Under Pressure? Dan Ives Warns Memory Names Face ‘Guilty Until Proven Innocent’ Test (댄 아이브스 경고: 메모리 섹터 '유죄 추정'의 시험대 직면, AI 칩 전반 심리 위축)",
-      "This time it’s different, just like the last time: What history tells us about the AI boom (T. 로우 프라이스: AI 붐의 역사적 교훈과 '이번에는 다르다'는 주장에 대한 경고)",
       "Hyperscaler Spending Could Reach 3.3% of GDP in 2027 – What Do AI Stock Investors Get in Return? (하이퍼스케일러 지출 2027년 GDP의 3.3% 도달 전망 - AI 투자 회수율 주목)",
       "Opinion: AI Will Be “30, 40% of IT Budgets,” per Dan Ives. Microsoft Collects; Salesforce Has to Fight (댄 아이브스 'AI, 전체 IT 예산의 30~40% 차지할 것' - MS 수혜 집중)",
       "Apple AI Capex: $9.04B vs Microsoft $116B, Stock +24.6% (애플 AI 자본지출 90억 달러 vs 마이크로소프트 1,160억 달러 격차 확대)",
@@ -990,7 +988,9 @@
       "Credo Co-Founder Cheng Sold $169M of CRDO Stock in 2026 (Credo 공동 창업자 Cheng, 2026년 중 1억 6,900만 달러 규모 CRDO 주식 매각)",
       "Microsoft CEO: AI Attacks Will Impose 'Permanent Tax' on Defense (마이크로소프트 CEO: AI 공격은 방어 비용 측면에서 '영구적 세금'이 될 것)",
       "AI Spending in 2026, Read From the Filings: $202B a Quarter (2026년 AI 지출 전망: 분기당 2,020억 달러 규모로 급증)",
-      "GPT-Ada joins GPT-6.3 Astra in Microsoft Foundry (마이크로소프트 파운드리, GPT-Ada 및 GPT-6.3 Astra 신규 모델 통합)"
+      "GPT-Ada joins GPT-6.3 Astra in Microsoft Foundry (마이크로소프트 파운드리, GPT-Ada 및 GPT-6.3 Astra 신규 모델 통합)",
+      "Nvidia Stock Alternatives In AI Chips As Export Controls Reshape China Exposure (중국 수출 규제 속 엔비디아의 AI 칩 대안주로 부상하는 반도체 기업들)",
+      "2026 Year in Review: A Year of Growth, Expansion and Innovation (2026년 회고: 광통신 시장의 폭발적 성장과 혁신의 해)"
     ]
   },
   "seen_sec_filings": [
