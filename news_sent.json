@@ -1,8 +1,5 @@
 {
   "seen_articles": [
-    "credotechnologygroupholdingltdcrdostockpricenewsquotehistory",
-    "jabilvscelesticawhichaiinfrastructurestockisabetterbuy",
-    "marvellactiveelectricalcables800gand16tspecs",
     "maxlinearatwellsfargotmtsummitopticalgrowthaccelerates",
     "microsoftsbuyoutwindowclosesandmostofits60000eligiblestaffar",
     "howaicabledemandatamphenolaphhaschangeditsinvestmentstory",
@@ -299,13 +296,13 @@
     "crdodec2026122000callcrdo261224c00122000stockpricenewsquotea",
     "crdodec2026101000callcrdo261224c00101000stockpricenewsquotea",
     "crdodec202687000putcrdo261224p00087000stockpricenewsquoteand",
-    "whyismicrosoftstockupmsftrises29astechralliesdec18"
+    "whyismicrosoftstockupmsftrises29astechralliesdec18",
+    "crdojan202795000callcrdo270122c00095000interactivestockchart",
+    "aisecuritydemandigniteschinaasharesmultiplecybersecuritystoc",
+    "satyanadellasaicyberattackwarningisbigtechmakingtheworldmore"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "credotechnologygroupholdingltdcrdostockpricenewsquotehistory",
-      "jabilvscelesticawhichaiinfrastructurestockisabetterbuy",
-      "marvellactiveelectricalcables800gand16tspecs",
       "maxlinearatwellsfargotmtsummitopticalgrowthaccelerates",
       "microsoftsbuyoutwindowclosesandmostofits60000eligiblestaffar",
       "howaicabledemandatamphenolaphhaschangeditsinvestmentstory",
@@ -602,12 +599,13 @@
       "crdodec2026122000callcrdo261224c00122000stockpricenewsquotea",
       "crdodec2026101000callcrdo261224c00101000stockpricenewsquotea",
       "crdodec202687000putcrdo261224p00087000stockpricenewsquoteand",
-      "whyismicrosoftstockupmsftrises29astechralliesdec18"
+      "whyismicrosoftstockupmsftrises29astechralliesdec18",
+      "crdojan202795000callcrdo270122c00095000interactivestockchart",
+      "aisecuritydemandigniteschinaasharesmultiplecybersecuritystoc",
+      "satyanadellasaicyberattackwarningisbigtechmakingtheworldmore"
     ]
   },
   "sent_articles": [
-    "celesticastockslides381insixmonthsbuyholdorsell",
-    "opticalfibercirculatorsmarketto2035growthdrivenbycoherenttra",
     "alabjumps21inamonthshouldyoubuysellorholdthestock",
     "microsoftstockfalls2hereswhy",
     "microsoftsharesslideasopenairevenuegrowthstallsnear50billion",
@@ -905,11 +903,11 @@
     "crdosep2027170000callcrdo270917c00170000interactivestockchar",
     "microsoftceowarnsaigivesindividualsnationstatecyberattackcap",
     "crdodec2026122000callcrdo261224c00122000stockpricenewsquotea",
-    "whyismicrosoftstockupmsftrises29astechralliesdec18"
+    "whyismicrosoftstockupmsftrises29astechralliesdec18",
+    "aisecuritydemandigniteschinaasharesmultiplecybersecuritystoc",
+    "satyanadellasaicyberattackwarningisbigtechmakingtheworldmore"
   ],
   "recent_sent_topics": [
-    "Credo Technology (CRDO) Gets a Huge Boost From $90B Market Potential (크레도 테크놀로지(CRDO), 900억 달러 규모의 시장 잠재력으로 강력한 성장 동력 확보)",
-    "This Little-Known AI Chip Company Could Be Sitting on a Gold Mine (이 잘 알려지지 않은 AI 칩 기업은 노다지 위에 앉아 있을 수 있다)",
     "Credo Falls 5%, Applied Optoelectronics Down 6% as Micron’s $68 Billion Outlook Cools AI Chip Rally (마이크론의 680억 달러 전망치 발표 후 AI 칩 랠리 냉각되며 크레도(CRDO) 5% 하락)",
     "Company AI Spend Has “Only Risen by Maybe Single Digits” Lately, per Ramp. Microsoft’s Payback Just Got Harder (기업 AI 지출 증가율 한 자릿수 불과, 마이크로소프트의 투자 회수 난이도 상승)",
     "From Copilot to cybersecurity: What a departing Microsoft manager revealed (코파일럿부터 사이버 보안까지: 퇴사하는 마이크로소프트 매니저가 밝힌 내부 실태)",
@@ -947,12 +945,12 @@
     "CRDO Sep 2027 170.000 call (CRDO270917C00170000) interactive stock chart (CRDO 2027년 9월 만기 행사가 170달러 콜옵션 거래 포착)",
     "Microsoft CEO warns AI gives individuals nation-state cyberattack capabilities (마이크로소프트 CEO, AI가 개인에게 국가 수준의 사이버 공격 능력을 부여한다고 경고)",
     "CRDO Dec 2026 122.000 call (CRDO261224C00122000) stock price, news, quote and history (CRDO 2026년 12월 만기 행사가 122달러 콜옵션 거래 포착)",
-    "Why Is Microsoft Stock Up? MSFT Rises 2.9% as Tech Rallies (Dec 18) (마이크로소프트 주가 2.9% 상승, 빅테크 랠리 속 AI 투자 신뢰 회복)"
+    "Why Is Microsoft Stock Up? MSFT Rises 2.9% as Tech Rallies (Dec 18) (마이크로소프트 주가 2.9% 상승, 빅테크 랠리 속 AI 투자 신뢰 회복)",
+    "AI Security Demand Ignites China A-Shares: Multiple Cybersecurity Stocks Hit Limit-Up; Microsoft Moves Post-Quantum Cryptography Migration Up to 2027 (마이크로소프트, 포스트 양자 암호화 전환 시점 2027년으로 앞당겨... AI 보안 수요 급증)",
+    "Satya Nadella's AI cyberattack warning: Is Big Tech making the world more expensive to keep safe? (사티아 나델라의 AI 사이버 공격 경고: 빅테크의 보안 유지 비용 상승 우려)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "Credo Technology (CRDO) Gets a Huge Boost From $90B Market Potential (크레도 테크놀로지(CRDO), 900억 달러 규모의 시장 잠재력으로 강력한 성장 동력 확보)",
-      "This Little-Known AI Chip Company Could Be Sitting on a Gold Mine (이 잘 알려지지 않은 AI 칩 기업은 노다지 위에 앉아 있을 수 있다)",
       "Credo Falls 5%, Applied Optoelectronics Down 6% as Micron’s $68 Billion Outlook Cools AI Chip Rally (마이크론의 680억 달러 전망치 발표 후 AI 칩 랠리 냉각되며 크레도(CRDO) 5% 하락)",
       "Company AI Spend Has “Only Risen by Maybe Single Digits” Lately, per Ramp. Microsoft’s Payback Just Got Harder (기업 AI 지출 증가율 한 자릿수 불과, 마이크로소프트의 투자 회수 난이도 상승)",
       "From Copilot to cybersecurity: What a departing Microsoft manager revealed (코파일럿부터 사이버 보안까지: 퇴사하는 마이크로소프트 매니저가 밝힌 내부 실태)",
@@ -990,7 +988,9 @@
       "CRDO Sep 2027 170.000 call (CRDO270917C00170000) interactive stock chart (CRDO 2027년 9월 만기 행사가 170달러 콜옵션 거래 포착)",
       "Microsoft CEO warns AI gives individuals nation-state cyberattack capabilities (마이크로소프트 CEO, AI가 개인에게 국가 수준의 사이버 공격 능력을 부여한다고 경고)",
       "CRDO Dec 2026 122.000 call (CRDO261224C00122000) stock price, news, quote and history (CRDO 2026년 12월 만기 행사가 122달러 콜옵션 거래 포착)",
-      "Why Is Microsoft Stock Up? MSFT Rises 2.9% as Tech Rallies (Dec 18) (마이크로소프트 주가 2.9% 상승, 빅테크 랠리 속 AI 투자 신뢰 회복)"
+      "Why Is Microsoft Stock Up? MSFT Rises 2.9% as Tech Rallies (Dec 18) (마이크로소프트 주가 2.9% 상승, 빅테크 랠리 속 AI 투자 신뢰 회복)",
+      "AI Security Demand Ignites China A-Shares: Multiple Cybersecurity Stocks Hit Limit-Up; Microsoft Moves Post-Quantum Cryptography Migration Up to 2027 (마이크로소프트, 포스트 양자 암호화 전환 시점 2027년으로 앞당겨... AI 보안 수요 급증)",
+      "Satya Nadella's AI cyberattack warning: Is Big Tech making the world more expensive to keep safe? (사티아 나델라의 AI 사이버 공격 경고: 빅테크의 보안 유지 비용 상승 우려)"
     ]
   },
   "seen_sec_filings": [
