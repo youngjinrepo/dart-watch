@@ -1,9 +1,5 @@
 {
   "seen_articles": [
-    "microsoftplanshugedeploymentofitsownaichipswithaneyeonsaving",
-    "asteralabsincalabstockpricenewsquotehistory",
-    "keyfactsiispatchtigressliftstargetmicrosoftsharesfall",
-    "adivsavgo",
     "crdodec2026126000putcrdo261211p00126000stockhistoricalprices",
     "densewavelengthdivisionmultiplexingtransceiversmarketto20354",
     "appliedoptoelectronicsracestoexpandoutputasdatacenterdemando",
@@ -299,14 +295,14 @@
     "microsoftpalantirappleamongyorkvilleivesfavoritestocksfor202",
     "siverssemiconductorsannounces58minitialinplaserpurchaseorder",
     "nadellawarnsofaicybersecuritycostsurgeasanalystsflagsaasbudg",
-    "ismicrosoftstockabuyafteritsbest4dayrunsinceaugust"
+    "ismicrosoftstockabuyafteritsbest4dayrunsinceaugust",
+    "earningsrisksandcontrarianpicksamongmidcapchipstocks",
+    "investorsseeaicapexpeakingby2028barclayssurveyshows",
+    "microsoftinvestorslost10inamonthoneanalystpredictsa57surgefr",
+    "githubrunsover20frontiermodelsmicrosoftsdeveloperbusinessdoe"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "microsoftplanshugedeploymentofitsownaichipswithaneyeonsaving",
-      "asteralabsincalabstockpricenewsquotehistory",
-      "keyfactsiispatchtigressliftstargetmicrosoftsharesfall",
-      "adivsavgo",
       "crdodec2026126000putcrdo261211p00126000stockhistoricalprices",
       "densewavelengthdivisionmultiplexingtransceiversmarketto20354",
       "appliedoptoelectronicsracestoexpandoutputasdatacenterdemando",
@@ -602,13 +598,14 @@
       "microsoftpalantirappleamongyorkvilleivesfavoritestocksfor202",
       "siverssemiconductorsannounces58minitialinplaserpurchaseorder",
       "nadellawarnsofaicybersecuritycostsurgeasanalystsflagsaasbudg",
-      "ismicrosoftstockabuyafteritsbest4dayrunsinceaugust"
+      "ismicrosoftstockabuyafteritsbest4dayrunsinceaugust",
+      "earningsrisksandcontrarianpicksamongmidcapchipstocks",
+      "investorsseeaicapexpeakingby2028barclayssurveyshows",
+      "microsoftinvestorslost10inamonthoneanalystpredictsa57surgefr",
+      "githubrunsover20frontiermodelsmicrosoftsdeveloperbusinessdoe"
     ]
   },
   "sent_articles": [
-    "edgecorenetworksandpantheontechpartnertodeliveranenterpriser",
-    "opticalfiberpatchcablesmarketto2035datacenterandfttpdemandsu",
-    "softwareoneaddsgreenpixiedatatocloudaifinops",
     "forgetamazonvsnvidiacredohasmoretogainfromamazonstrainiumonl",
     "microsoftsazureturbobeatonrevenueandearningsraisedgrowthguid",
     "aiinfrastructurespendingsurgehitsasnagnewcloudslashescapital",
@@ -905,12 +902,12 @@
     "siverssemiconductorsannounces58minitialinplaserpurchaseorder",
     "microsoftpalantirappleamongyorkvilleivesfavoritestocksfor202",
     "nadellawarnsofaicybersecuritycostsurgeasanalystsflagsaasbudg",
-    "ismicrosoftstockabuyafteritsbest4dayrunsinceaugust"
+    "ismicrosoftstockabuyafteritsbest4dayrunsinceaugust",
+    "earningsrisksandcontrarianpicksamongmidcapchipstocks",
+    "investorsseeaicapexpeakingby2028barclayssurveyshows",
+    "microsoftinvestorslost10inamonthoneanalystpredictsa57surgefr"
   ],
   "recent_sent_topics": [
-    "Philadelphia Semiconductor Index Returns to Technical Bull Market, Surging 15.2% in Two Days for Biggest Two-Day Gain Since 2002 (필라델피아 반도체 지수, 이틀간 15.2% 급등하며 기술적 강세장 복귀... 2002년 이후 최대 상승폭)",
-    "Applied Optoelectronics Is Down 22% in a Month and Is Sliding 5% Today. What Will It Take to Get AAOI Stock Back to $45? (어플라이드 옵토일렉트로닉스(AAOI) 한 달간 22% 급락, 45달러 회복 가능성은?)",
-    "AWS vs Azure vs Google Cloud: 28% vs 21% vs 14% Share (클라우드 시장 점유율 현황: AWS 28%, 애저 21%, 구글 클라우드 14%)",
     "CRDO Sep 2027 170.000 call (CRDO270917C00170000) interactive stock chart (CRDO 2027년 9월 만기 행사가 170달러 콜옵션 거래 포착)",
     "Microsoft CEO warns AI gives individuals nation-state cyberattack capabilities (마이크로소프트 CEO, AI가 개인에게 국가 수준의 사이버 공격 능력을 부여한다고 경고)",
     "CRDO Dec 2026 122.000 call (CRDO261224C00122000) stock price, news, quote and history (CRDO 2026년 12월 만기 행사가 122달러 콜옵션 거래 포착)",
@@ -947,13 +944,13 @@
     "Sivers Semiconductors Announces $5.8M Initial InP Laser Purchase Order from WT Microelectronics (Sivers Semiconductors, WT Microelectronics로부터 580만 달러 규모 InP 레이저 초도 주문 수주)",
     "Microsoft, Palantir, Apple among Yorkville Ives favorite stocks for 2027 (Yorkville Ives, 2027년 최선호주로 마이크로소프트, 팔란티어, 애플 선정)",
     "Nadella Warns of AI Cybersecurity Cost Surge as Analysts Flag SaaS Budget Pressure (나델라 CEO, AI 사이버 보안 비용 급증 경고 및 SaaS 예산 압박 가시화)",
-    "Is Microsoft Stock a Buy After Its Best 4-Day Run Since August? (마이크로소프트, 8월 이후 최대 4일 연속 상승 기록: 지금이 매수 적기인가?)"
+    "Is Microsoft Stock a Buy After Its Best 4-Day Run Since August? (마이크로소프트, 8월 이후 최대 4일 연속 상승 기록: 지금이 매수 적기인가?)",
+    "Earnings risks and contrarian picks among mid-cap chip stocks (중소형 반도체주 실적 리스크와 역발상 투자 기회)",
+    "Investors See AI Capex Peaking by 2028, Barclays Survey Shows (바클레이즈 설문: 투자자들, AI 자본지출(Capex) 2028년 정점 도달 전망)",
+    "Microsoft Investors Lost 10% in a Month. One Analyst Predicts a 57% Surge From Here (마이크로소프트 주가 10% 하락 후 57% 급등 전망 제기)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "Philadelphia Semiconductor Index Returns to Technical Bull Market, Surging 15.2% in Two Days for Biggest Two-Day Gain Since 2002 (필라델피아 반도체 지수, 이틀간 15.2% 급등하며 기술적 강세장 복귀... 2002년 이후 최대 상승폭)",
-      "Applied Optoelectronics Is Down 22% in a Month and Is Sliding 5% Today. What Will It Take to Get AAOI Stock Back to $45? (어플라이드 옵토일렉트로닉스(AAOI) 한 달간 22% 급락, 45달러 회복 가능성은?)",
-      "AWS vs Azure vs Google Cloud: 28% vs 21% vs 14% Share (클라우드 시장 점유율 현황: AWS 28%, 애저 21%, 구글 클라우드 14%)",
       "CRDO Sep 2027 170.000 call (CRDO270917C00170000) interactive stock chart (CRDO 2027년 9월 만기 행사가 170달러 콜옵션 거래 포착)",
       "Microsoft CEO warns AI gives individuals nation-state cyberattack capabilities (마이크로소프트 CEO, AI가 개인에게 국가 수준의 사이버 공격 능력을 부여한다고 경고)",
       "CRDO Dec 2026 122.000 call (CRDO261224C00122000) stock price, news, quote and history (CRDO 2026년 12월 만기 행사가 122달러 콜옵션 거래 포착)",
@@ -990,7 +987,10 @@
       "Sivers Semiconductors Announces $5.8M Initial InP Laser Purchase Order from WT Microelectronics (Sivers Semiconductors, WT Microelectronics로부터 580만 달러 규모 InP 레이저 초도 주문 수주)",
       "Microsoft, Palantir, Apple among Yorkville Ives favorite stocks for 2027 (Yorkville Ives, 2027년 최선호주로 마이크로소프트, 팔란티어, 애플 선정)",
       "Nadella Warns of AI Cybersecurity Cost Surge as Analysts Flag SaaS Budget Pressure (나델라 CEO, AI 사이버 보안 비용 급증 경고 및 SaaS 예산 압박 가시화)",
-      "Is Microsoft Stock a Buy After Its Best 4-Day Run Since August? (마이크로소프트, 8월 이후 최대 4일 연속 상승 기록: 지금이 매수 적기인가?)"
+      "Is Microsoft Stock a Buy After Its Best 4-Day Run Since August? (마이크로소프트, 8월 이후 최대 4일 연속 상승 기록: 지금이 매수 적기인가?)",
+      "Earnings risks and contrarian picks among mid-cap chip stocks (중소형 반도체주 실적 리스크와 역발상 투자 기회)",
+      "Investors See AI Capex Peaking by 2028, Barclays Survey Shows (바클레이즈 설문: 투자자들, AI 자본지출(Capex) 2028년 정점 도달 전망)",
+      "Microsoft Investors Lost 10% in a Month. One Analyst Predicts a 57% Surge From Here (마이크로소프트 주가 10% 하락 후 57% 급등 전망 제기)"
     ]
   },
   "seen_sec_filings": [
