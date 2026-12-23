@@ -1,6 +1,5 @@
 {
   "seen_articles": [
-    "microsoftmsftbringshealthcareaiintoclinicalworkflowsandmenta",
     "azurestorageoutageforcesindigointomanualcheckinandflightcanc",
     "microsoftazurehitbyglobaloutagestorageplatformglitchtriggers",
     "aiinfrastructurestocksforhigherforlongerratesanddatacenterde",
@@ -299,11 +298,11 @@
     "microsoftcorporationmsftoutperformedonacceleratedazurecloudb",
     "siverssecuresmajorwtmicroelectronicsorderfor100mwlaserstarge",
     "credotechnologygroupholdingcrdostockahiddenvaluetrapunpackin",
-    "opticalstocksslideascongresssendschipexportcurbstotrump"
+    "opticalstocksslideascongresssendschipexportcurbstotrump",
+    "predictingainetworkperformancebeforebottlenecksstrike"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "microsoftmsftbringshealthcareaiintoclinicalworkflowsandmenta",
       "azurestorageoutageforcesindigointomanualcheckinandflightcanc",
       "microsoftazurehitbyglobaloutagestorageplatformglitchtriggers",
       "aiinfrastructurestocksforhigherforlongerratesanddatacenterde",
@@ -602,11 +601,11 @@
       "microsoftcorporationmsftoutperformedonacceleratedazurecloudb",
       "siverssecuresmajorwtmicroelectronicsorderfor100mwlaserstarge",
       "credotechnologygroupholdingcrdostockahiddenvaluetrapunpackin",
-      "opticalstocksslideascongresssendschipexportcurbstotrump"
+      "opticalstocksslideascongresssendschipexportcurbstotrump",
+      "predictingainetworkperformancebeforebottlenecksstrike"
     ]
   },
   "sent_articles": [
-    "acctonstocknovemberrevenuesurges1066percentonaidemand",
     "whatissamsungelectronicskosea005930askingwitha15billionaicoo",
     "weeklyrecapmicrosoftcapexandleasesandburrysassessment",
     "keyfactsmicrosoftaispendingcloudoutageimpactagentinitiative",
@@ -905,10 +904,10 @@
     "microsoftcorporationmsftoutperformedonacceleratedazurecloudb",
     "siverssecuresmajorwtmicroelectronicsorderfor100mwlaserstarge",
     "credotechnologygroupholdingcrdostockahiddenvaluetrapunpackin",
-    "opticalstocksslideascongresssendschipexportcurbstotrump"
+    "opticalstocksslideascongresssendschipexportcurbstotrump",
+    "predictingainetworkperformancebeforebottlenecksstrike"
   ],
   "recent_sent_topics": [
-    "GPT-Ada joins GPT-6.3 Astra in Microsoft Foundry (마이크로소프트 파운드리, GPT-Ada 및 GPT-6.3 Astra 신규 모델 통합)",
     "Nvidia Stock Alternatives In AI Chips As Export Controls Reshape China Exposure (중국 수출 규제 속 엔비디아의 AI 칩 대안주로 부상하는 반도체 기업들)",
     "2026 Year in Review: A Year of Growth, Expansion and Innovation (2026년 회고: 광통신 시장의 폭발적 성장과 혁신의 해)",
     "Microsoft Stock Investors Get Blunt Warning on AI Boom's Cost (마이크로소프트 투자자들, AI 붐에 따른 비용 급증 경고 직면)",
@@ -947,11 +946,11 @@
     "Microsoft Corporation (MSFT) Outperformed on Accelerated Azure Cloud Business (마이크로소프트, 애저(Azure) 클라우드 사업 가속화로 시장 수익률 상회)",
     "Sivers Secures Major WT Microelectronics Order for 100mW Lasers Targeting AI Data Centres (Sivers, AI 데이터센터용 100mW 레이저 대규모 수주 확보)",
     "Credo Technology Group Holding (CRDO) Stock: A Hidden Value Trap? Unpacking the Risks and Rewards (크레도 테크놀로지(CRDO): 숨겨진 가치 함정인가? 리스크와 보상 분석)",
-    "Optical stocks slide as Congress sends chip export curbs to Trump (미 의회, 트럼프 당선인에게 반도체 수출 규제안 송부하며 광통신 섹터 하락)"
+    "Optical stocks slide as Congress sends chip export curbs to Trump (미 의회, 트럼프 당선인에게 반도체 수출 규제안 송부하며 광통신 섹터 하락)",
+    "Predicting AI Network Performance Before Bottlenecks Strike (병목 현상 발생 전 AI 네트워크 성능 예측의 중요성 대두)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "GPT-Ada joins GPT-6.3 Astra in Microsoft Foundry (마이크로소프트 파운드리, GPT-Ada 및 GPT-6.3 Astra 신규 모델 통합)",
       "Nvidia Stock Alternatives In AI Chips As Export Controls Reshape China Exposure (중국 수출 규제 속 엔비디아의 AI 칩 대안주로 부상하는 반도체 기업들)",
       "2026 Year in Review: A Year of Growth, Expansion and Innovation (2026년 회고: 광통신 시장의 폭발적 성장과 혁신의 해)",
       "Microsoft Stock Investors Get Blunt Warning on AI Boom's Cost (마이크로소프트 투자자들, AI 붐에 따른 비용 급증 경고 직면)",
@@ -990,7 +989,8 @@
       "Microsoft Corporation (MSFT) Outperformed on Accelerated Azure Cloud Business (마이크로소프트, 애저(Azure) 클라우드 사업 가속화로 시장 수익률 상회)",
       "Sivers Secures Major WT Microelectronics Order for 100mW Lasers Targeting AI Data Centres (Sivers, AI 데이터센터용 100mW 레이저 대규모 수주 확보)",
       "Credo Technology Group Holding (CRDO) Stock: A Hidden Value Trap? Unpacking the Risks and Rewards (크레도 테크놀로지(CRDO): 숨겨진 가치 함정인가? 리스크와 보상 분석)",
-      "Optical stocks slide as Congress sends chip export curbs to Trump (미 의회, 트럼프 당선인에게 반도체 수출 규제안 송부하며 광통신 섹터 하락)"
+      "Optical stocks slide as Congress sends chip export curbs to Trump (미 의회, 트럼프 당선인에게 반도체 수출 규제안 송부하며 광통신 섹터 하락)",
+      "Predicting AI Network Performance Before Bottlenecks Strike (병목 현상 발생 전 AI 네트워크 성능 예측의 중요성 대두)"
     ]
   },
   "seen_sec_filings": [
