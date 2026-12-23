@@ -1,6 +1,5 @@
 {
   "seen_articles": [
-    "aiinfrastructurestocksforhigherforlongerratesanddatacenterde",
     "microsoftazureoutagedisruptscloudservicesacrosssixcontinents",
     "nvdamsftorclfedskashkaridismissesaibubblefearswhichaistockha",
     "barclays300targetsayscredos71selloffwenttoofar",
@@ -299,11 +298,11 @@
     "opticalstocksslideascongresssendschipexportcurbstotrump",
     "predictingainetworkperformancebeforebottlenecksstrike",
     "billionairebillackmansaysstocksarestupidcheap2artificialinte",
-    "goldmansachspartnermarkwilsonconsumerstaplesvaluationsat208x"
+    "goldmansachspartnermarkwilsonconsumerstaplesvaluationsat208x",
+    "keyfactscredoforecastssalesupabout20reportsadjustedearningso"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "aiinfrastructurestocksforhigherforlongerratesanddatacenterde",
       "microsoftazureoutagedisruptscloudservicesacrosssixcontinents",
       "nvdamsftorclfedskashkaridismissesaibubblefearswhichaistockha",
       "barclays300targetsayscredos71selloffwenttoofar",
@@ -602,11 +601,11 @@
       "opticalstocksslideascongresssendschipexportcurbstotrump",
       "predictingainetworkperformancebeforebottlenecksstrike",
       "billionairebillackmansaysstocksarestupidcheap2artificialinte",
-      "goldmansachspartnermarkwilsonconsumerstaplesvaluationsat208x"
+      "goldmansachspartnermarkwilsonconsumerstaplesvaluationsat208x",
+      "keyfactscredoforecastssalesupabout20reportsadjustedearningso"
     ]
   },
   "sent_articles": [
-    "keyfactsmicrosoftaispendingcloudoutageimpactagentinitiative",
     "gitex2026microsofttoopenseconduaecloudregioninabudhabiin2027",
     "microsoftsaiambitionshaveitlaggingopenaiandanthropicdelibera",
     "credonottheaivalueopportunityitmayseem",
@@ -905,10 +904,10 @@
     "opticalstocksslideascongresssendschipexportcurbstotrump",
     "predictingainetworkperformancebeforebottlenecksstrike",
     "billionairebillackmansaysstocksarestupidcheap2artificialinte",
-    "goldmansachspartnermarkwilsonconsumerstaplesvaluationsat208x"
+    "goldmansachspartnermarkwilsonconsumerstaplesvaluationsat208x",
+    "keyfactscredoforecastssalesupabout20reportsadjustedearningso"
   ],
   "recent_sent_topics": [
-    "Microsoft Stock Investors Get Blunt Warning on AI Boom's Cost (마이크로소프트 투자자들, AI 붐에 따른 비용 급증 경고 직면)",
     "Jeff Bezos Calls AI a Bubble While Amazon Spends $77 Billion a Quarter. Should Shareholders Worry? (제프 베이조스의 AI 거품론 경고 속 아마존 분기당 770억 달러 지출, 주주 우려 확산)",
     "Deep Dive: Credo's Secret Weapon - The Next Billion-Dollar Growth Engine (NASDAQ:CRDO) (심층 분석: Credo의 비밀 병기 - 차세대 10억 달러 규모의 성장 엔진)",
     "Credo Technology Group (NASDAQ:CRDO) Beats Guidance and Guides Higher on AI Demand (Credo Technology(CRDO), AI 수요 덕분에 가이던스 상회 및 향후 전망 상향 조정)",
@@ -947,11 +946,11 @@
     "Optical stocks slide as Congress sends chip export curbs to Trump (미 의회, 트럼프 당선인에게 반도체 수출 규제안 송부하며 광통신 섹터 하락)",
     "Predicting AI Network Performance Before Bottlenecks Strike (병목 현상 발생 전 AI 네트워크 성능 예측의 중요성 대두)",
     "Billionaire Bill Ackman Says Stocks Are \"Stupid Cheap.\" 2 Artificial Intelligence (AI) Stocks to Buy Hand Over Fist Before 2027. (빌 애크먼, 주식 시장 저평가 진단 및 2027년 이전 매수해야 할 AI 종목으로 마이크로소프트(MSFT) 지목)",
-    "Goldman Sachs Partner Mark Wilson: Consumer Staples Valuations at 20.8x Overtake Hyperscale Cloud Providers, as AI Capex Faces a \"Payer\" Reckoning in 2027 (골드만삭스 파트너 마크 윌슨: 하이퍼스케일러 밸류에이션, 필수 소비재에 역전... 2027년 AI 투자 수익성 심판대 직면)"
+    "Goldman Sachs Partner Mark Wilson: Consumer Staples Valuations at 20.8x Overtake Hyperscale Cloud Providers, as AI Capex Faces a \"Payer\" Reckoning in 2027 (골드만삭스 파트너 마크 윌슨: 하이퍼스케일러 밸류에이션, 필수 소비재에 역전... 2027년 AI 투자 수익성 심판대 직면)",
+    "Key facts: Credo forecasts sales up about 20%; reports adjusted earnings of $1.36 per share (Credo, 매출 약 20% 성장 전망 및 조정 주당순이익(EPS) $1.36 기록)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "Microsoft Stock Investors Get Blunt Warning on AI Boom's Cost (마이크로소프트 투자자들, AI 붐에 따른 비용 급증 경고 직면)",
       "Jeff Bezos Calls AI a Bubble While Amazon Spends $77 Billion a Quarter. Should Shareholders Worry? (제프 베이조스의 AI 거품론 경고 속 아마존 분기당 770억 달러 지출, 주주 우려 확산)",
       "Deep Dive: Credo's Secret Weapon - The Next Billion-Dollar Growth Engine (NASDAQ:CRDO) (심층 분석: Credo의 비밀 병기 - 차세대 10억 달러 규모의 성장 엔진)",
       "Credo Technology Group (NASDAQ:CRDO) Beats Guidance and Guides Higher on AI Demand (Credo Technology(CRDO), AI 수요 덕분에 가이던스 상회 및 향후 전망 상향 조정)",
@@ -990,7 +989,8 @@
       "Optical stocks slide as Congress sends chip export curbs to Trump (미 의회, 트럼프 당선인에게 반도체 수출 규제안 송부하며 광통신 섹터 하락)",
       "Predicting AI Network Performance Before Bottlenecks Strike (병목 현상 발생 전 AI 네트워크 성능 예측의 중요성 대두)",
       "Billionaire Bill Ackman Says Stocks Are \"Stupid Cheap.\" 2 Artificial Intelligence (AI) Stocks to Buy Hand Over Fist Before 2027. (빌 애크먼, 주식 시장 저평가 진단 및 2027년 이전 매수해야 할 AI 종목으로 마이크로소프트(MSFT) 지목)",
-      "Goldman Sachs Partner Mark Wilson: Consumer Staples Valuations at 20.8x Overtake Hyperscale Cloud Providers, as AI Capex Faces a \"Payer\" Reckoning in 2027 (골드만삭스 파트너 마크 윌슨: 하이퍼스케일러 밸류에이션, 필수 소비재에 역전... 2027년 AI 투자 수익성 심판대 직면)"
+      "Goldman Sachs Partner Mark Wilson: Consumer Staples Valuations at 20.8x Overtake Hyperscale Cloud Providers, as AI Capex Faces a \"Payer\" Reckoning in 2027 (골드만삭스 파트너 마크 윌슨: 하이퍼스케일러 밸류에이션, 필수 소비재에 역전... 2027년 AI 투자 수익성 심판대 직면)",
+      "Key facts: Credo forecasts sales up about 20%; reports adjusted earnings of $1.36 per share (Credo, 매출 약 20% 성장 전망 및 조정 주당순이익(EPS) $1.36 기록)"
     ]
   },
   "seen_sec_filings": [
