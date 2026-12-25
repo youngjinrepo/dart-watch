@@ -1,7 +1,5 @@
 {
   "seen_articles": [
-    "microsoftfixesazureservicesafteroutagemetarestoresinstagramw",
-    "microsoftazureoutagessendmsftstocktowardakeysupport",
     "shinhanassetmanagementtargetsaidatacenteropticalcommunicatio",
     "shinhanassetmanagementlistssolusaiopticalcommunicationstop2p",
     "crdodec202699000putcrdo261218p00099000stockpricenewsquoteand",
@@ -299,12 +297,12 @@
     "afterthetechstockperfectstormwhocanleadin2027danivesnamesmic",
     "microsoft710analysttargetandchinachiprentsendmsftstocktomajo",
     "coherentsinks13asteralabsdown7ashouseunanimouslypasseschipex",
-    "irenandcoherentsharesfallmorethan3atusmarketopen"
+    "irenandcoherentsharesfallmorethan3atusmarketopen",
+    "credotechnologygroupholdingcrdojumps39gfscore77100",
+    "intcvslsccstockcomparisonsidebyside"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "microsoftfixesazureservicesafteroutagemetarestoresinstagramw",
-      "microsoftazureoutagessendmsftstocktowardakeysupport",
       "shinhanassetmanagementtargetsaidatacenteropticalcommunicatio",
       "shinhanassetmanagementlistssolusaiopticalcommunicationstop2p",
       "crdodec202699000putcrdo261218p00099000stockpricenewsquoteand",
@@ -602,11 +600,12 @@
       "afterthetechstockperfectstormwhocanleadin2027danivesnamesmic",
       "microsoft710analysttargetandchinachiprentsendmsftstocktomajo",
       "coherentsinks13asteralabsdown7ashouseunanimouslypasseschipex",
-      "irenandcoherentsharesfallmorethan3atusmarketopen"
+      "irenandcoherentsharesfallmorethan3atusmarketopen",
+      "credotechnologygroupholdingcrdojumps39gfscore77100",
+      "intcvslsccstockcomparisonsidebyside"
     ]
   },
   "sent_articles": [
-    "eunamesawsandazurecloudgatekeepersegressfeebanarrivesnearlyf",
     "marvelllaunches800gand16tcablestoextendcopperconnectivityfor",
     "microsoftsamyhoodonmakingaispendingcountgoldmansachstalksatg",
     "microsoftsharesslipaseudesignatesazureagatekeeper",
@@ -905,10 +904,10 @@
     "whatmattersnowforasteralabsstock",
     "marvelltechnologyslipsassemiconductorcompetitionintensifies",
     "afterthetechstockperfectstormwhocanleadin2027danivesnamesmic",
-    "coherentsinks13asteralabsdown7ashouseunanimouslypasseschipex"
+    "coherentsinks13asteralabsdown7ashouseunanimouslypasseschipex",
+    "credotechnologygroupholdingcrdojumps39gfscore77100"
   ],
   "recent_sent_topics": [
-    "Microsoft Corporation (MSFT) Outperformed on Accelerated Azure Cloud Business (마이크로소프트, 애저(Azure) 클라우드 사업 가속화로 시장 수익률 상회)",
     "Sivers Secures Major WT Microelectronics Order for 100mW Lasers Targeting AI Data Centres (Sivers, AI 데이터센터용 100mW 레이저 대규모 수주 확보)",
     "Credo Technology Group Holding (CRDO) Stock: A Hidden Value Trap? Unpacking the Risks and Rewards (크레도 테크놀로지(CRDO): 숨겨진 가치 함정인가? 리스크와 보상 분석)",
     "Optical stocks slide as Congress sends chip export curbs to Trump (미 의회, 트럼프 당선인에게 반도체 수출 규제안 송부하며 광통신 섹터 하락)",
@@ -947,11 +946,11 @@
     "What Matters Now For Astera Labs Stock? (아스테라 랩스(ALAB)의 시장 지배력 확대와 향후 전망)",
     "Marvell Technology Slips as Semiconductor Competition Intensifies (반도체 경쟁 심화로 인한 마벨 테크놀로지(MRVL) 주가 하락)",
     "After the Tech Stock \"Perfect Storm,\" Who Can Lead in 2027? Dan Ives Names Microsoft, Palantir and Three Other AI Winners, Sees Apple's AI Business Worth Up to $75 Per Share (기술주 '퍼펙트 스톰' 이후 2027년 승자는? 댄 아이브스, 마이크로소프트와 팔란티어 등 지목)",
-    "Coherent Sinks 13%, Astera Labs Down 7% as House Unanimously Passes Chip Export Curbs (미 하원, 칩 수출 규제 만장일치 통과에 코히어런트 13%, 아스테라 랩스 7% 급락)"
+    "Coherent Sinks 13%, Astera Labs Down 7% as House Unanimously Passes Chip Export Curbs (미 하원, 칩 수출 규제 만장일치 통과에 코히어런트 13%, 아스테라 랩스 7% 급락)",
+    "Credo Technology Group Holding (CRDO) Jumps 3.9%, GF Score 77/100 (크레도 테크놀로지(CRDO) 주가 3.9% 상승, GF 스코어 77점 기록)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "Microsoft Corporation (MSFT) Outperformed on Accelerated Azure Cloud Business (마이크로소프트, 애저(Azure) 클라우드 사업 가속화로 시장 수익률 상회)",
       "Sivers Secures Major WT Microelectronics Order for 100mW Lasers Targeting AI Data Centres (Sivers, AI 데이터센터용 100mW 레이저 대규모 수주 확보)",
       "Credo Technology Group Holding (CRDO) Stock: A Hidden Value Trap? Unpacking the Risks and Rewards (크레도 테크놀로지(CRDO): 숨겨진 가치 함정인가? 리스크와 보상 분석)",
       "Optical stocks slide as Congress sends chip export curbs to Trump (미 의회, 트럼프 당선인에게 반도체 수출 규제안 송부하며 광통신 섹터 하락)",
@@ -990,7 +989,8 @@
       "What Matters Now For Astera Labs Stock? (아스테라 랩스(ALAB)의 시장 지배력 확대와 향후 전망)",
       "Marvell Technology Slips as Semiconductor Competition Intensifies (반도체 경쟁 심화로 인한 마벨 테크놀로지(MRVL) 주가 하락)",
       "After the Tech Stock \"Perfect Storm,\" Who Can Lead in 2027? Dan Ives Names Microsoft, Palantir and Three Other AI Winners, Sees Apple's AI Business Worth Up to $75 Per Share (기술주 '퍼펙트 스톰' 이후 2027년 승자는? 댄 아이브스, 마이크로소프트와 팔란티어 등 지목)",
-      "Coherent Sinks 13%, Astera Labs Down 7% as House Unanimously Passes Chip Export Curbs (미 하원, 칩 수출 규제 만장일치 통과에 코히어런트 13%, 아스테라 랩스 7% 급락)"
+      "Coherent Sinks 13%, Astera Labs Down 7% as House Unanimously Passes Chip Export Curbs (미 하원, 칩 수출 규제 만장일치 통과에 코히어런트 13%, 아스테라 랩스 7% 급락)",
+      "Credo Technology Group Holding (CRDO) Jumps 3.9%, GF Score 77/100 (크레도 테크놀로지(CRDO) 주가 3.9% 상승, GF 스코어 77점 기록)"
     ]
   },
   "seen_sec_filings": [
