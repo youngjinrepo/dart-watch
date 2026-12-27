@@ -1,8 +1,5 @@
 {
   "seen_articles": [
-    "crdodec202765000callcrdo271217c00065000stockpricenewsquotean",
-    "crdooct2027390000callcrdo271015c00390000interactivestockchar",
-    "hearditatmicrosoftignitenowputittowork",
     "crdodec202680000putcrdo261231p00080000interactivestockchart",
     "crdodec202780000callcrdo271217c00080000interactivestockchart",
     "seagatetechnologyholdingsplcstockstxmovedupby1113ondec16keyd",
@@ -299,13 +296,13 @@
     "usdatacenterapprovalshitlocalresistanceturningpowerandexisti",
     "theaiselloffmayhavegonetoofar3stockstobuyand2toavoidfor2027",
     "bestof2026microsofthastheaibacklogbutthiscompanyhasthereturn",
-    "whowillbenefitin2027whennewusdatacentersfaceobstacles"
+    "whowillbenefitin2027whennewusdatacentersfaceobstacles",
+    "crdodec202685000callcrdo261231c00085000stockpricenewsquotean",
+    "microsoftisdown13in2026despite48azuregrowthjanuarysreportmus",
+    "fvalredefiningwhatvaluemeansinagrowtheranysearcafval"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "crdodec202765000callcrdo271217c00065000stockpricenewsquotean",
-      "crdooct2027390000callcrdo271015c00390000interactivestockchar",
-      "hearditatmicrosoftignitenowputittowork",
       "crdodec202680000putcrdo261231p00080000interactivestockchart",
       "crdodec202780000callcrdo271217c00080000interactivestockchart",
       "seagatetechnologyholdingsplcstockstxmovedupby1113ondec16keyd",
@@ -602,12 +599,13 @@
       "usdatacenterapprovalshitlocalresistanceturningpowerandexisti",
       "theaiselloffmayhavegonetoofar3stockstobuyand2toavoidfor2027",
       "bestof2026microsofthastheaibacklogbutthiscompanyhasthereturn",
-      "whowillbenefitin2027whennewusdatacentersfaceobstacles"
+      "whowillbenefitin2027whennewusdatacentersfaceobstacles",
+      "crdodec202685000callcrdo261231c00085000stockpricenewsquotean",
+      "microsoftisdown13in2026despite48azuregrowthjanuarysreportmus",
+      "fvalredefiningwhatvaluemeansinagrowtheranysearcafval"
     ]
   },
   "sent_articles": [
-    "lsccvsmrvlstockcomparisonsidebyside",
-    "magicorangenamedmicrosoftssapartneroftheyear",
     "loadtransferswitchesmarketto2035datacenterandbessdemanddrive",
     "theidealscriptforusstocksbofaamoderateslowdownin",
     "recessionchancesfor2027arenow30doublenormalperdianeswonkanai",
@@ -905,11 +903,11 @@
     "usdatacenterapprovalshitlocalresistanceturningpowerandexisti",
     "theaiselloffmayhavegonetoofar3stockstobuyand2toavoidfor2027",
     "bestof2026microsofthastheaibacklogbutthiscompanyhasthereturn",
-    "whowillbenefitin2027whennewusdatacentersfaceobstacles"
+    "whowillbenefitin2027whennewusdatacentersfaceobstacles",
+    "microsoftisdown13in2026despite48azuregrowthjanuarysreportmus",
+    "crdodec202685000callcrdo261231c00085000stockpricenewsquotean"
   ],
   "recent_sent_topics": [
-    "Microsoft Has More Demand Than It Can Supply (마이크로소프트, 공급이 수요를 따라가지 못하는 AI 인프라 병목 현상 지속)",
-    "Microsoft $710 Analyst Target and China Chip Rent Send MSFT to Major Resistance (MSFT 목표주가 710달러 상향과 중국 칩 렌탈 규제 변수 발생)",
     "Credo Technology Group Holding (CRDO) Stock Looks Cheap Relative To Fair Value (크레도 테크놀로지(CRDO), 적정 가치 대비 저평가 국면 진입)",
     "What Matters Now For Astera Labs Stock? (아스테라 랩스(ALAB)의 시장 지배력 확대와 향후 전망)",
     "Marvell Technology Slips as Semiconductor Competition Intensifies (반도체 경쟁 심화로 인한 마벨 테크놀로지(MRVL) 주가 하락)",
@@ -947,12 +945,12 @@
     "US Data Center Approvals Hit Local Resistance, Turning Power and Existing Racks Into Scarce Assets (미국 데이터센터 인허가 지역 반발 직면, 전력 및 기존 랙 자산 희소성 증대)",
     "The AI Sell-Off May Have Gone Too Far: 3 Stocks to Buy and 2 to Avoid for 2027 (2027년 AI 섹터 매도세 과잉 우려: 매수해야 할 3종목과 피해야 할 2종목)",
     "Best of 2026: Microsoft Has the AI Backlog, But This Company Has the Returns (2026년 최고의 선택: 마이크로소프트의 AI 수주 잔고와 수익성 가시성)",
-    "Who Will Benefit in 2027 When New US Data Centers Face Obstacles? (2027년 미국 데이터센터 신규 구축 장애물 직면, 수혜자는 누구인가?)"
+    "Who Will Benefit in 2027 When New US Data Centers Face Obstacles? (2027년 미국 데이터센터 신규 구축 장애물 직면, 수혜자는 누구인가?)",
+    "Microsoft Is Down 1.3% in 2026 Despite 48% Azure Growth. January’s Report Must Show Capex Pays (마이크로소프트, 애저 48% 성장에도 2026년 주가 1.3% 하락: 1월 실적에서 Capex 성과 증명 필요)",
+    "CRDO Dec 2026 85.000 call (CRDO261231C00085000) stock price, news, quote and history (CRDO 2026년 12월 만기 행사가 $85 콜옵션 거래 현황 업데이트)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "Microsoft Has More Demand Than It Can Supply (마이크로소프트, 공급이 수요를 따라가지 못하는 AI 인프라 병목 현상 지속)",
-      "Microsoft $710 Analyst Target and China Chip Rent Send MSFT to Major Resistance (MSFT 목표주가 710달러 상향과 중국 칩 렌탈 규제 변수 발생)",
       "Credo Technology Group Holding (CRDO) Stock Looks Cheap Relative To Fair Value (크레도 테크놀로지(CRDO), 적정 가치 대비 저평가 국면 진입)",
       "What Matters Now For Astera Labs Stock? (아스테라 랩스(ALAB)의 시장 지배력 확대와 향후 전망)",
       "Marvell Technology Slips as Semiconductor Competition Intensifies (반도체 경쟁 심화로 인한 마벨 테크놀로지(MRVL) 주가 하락)",
@@ -990,7 +988,9 @@
       "US Data Center Approvals Hit Local Resistance, Turning Power and Existing Racks Into Scarce Assets (미국 데이터센터 인허가 지역 반발 직면, 전력 및 기존 랙 자산 희소성 증대)",
       "The AI Sell-Off May Have Gone Too Far: 3 Stocks to Buy and 2 to Avoid for 2027 (2027년 AI 섹터 매도세 과잉 우려: 매수해야 할 3종목과 피해야 할 2종목)",
       "Best of 2026: Microsoft Has the AI Backlog, But This Company Has the Returns (2026년 최고의 선택: 마이크로소프트의 AI 수주 잔고와 수익성 가시성)",
-      "Who Will Benefit in 2027 When New US Data Centers Face Obstacles? (2027년 미국 데이터센터 신규 구축 장애물 직면, 수혜자는 누구인가?)"
+      "Who Will Benefit in 2027 When New US Data Centers Face Obstacles? (2027년 미국 데이터센터 신규 구축 장애물 직면, 수혜자는 누구인가?)",
+      "Microsoft Is Down 1.3% in 2026 Despite 48% Azure Growth. January’s Report Must Show Capex Pays (마이크로소프트, 애저 48% 성장에도 2026년 주가 1.3% 하락: 1월 실적에서 Capex 성과 증명 필요)",
+      "CRDO Dec 2026 85.000 call (CRDO261231C00085000) stock price, news, quote and history (CRDO 2026년 12월 만기 행사가 $85 콜옵션 거래 현황 업데이트)"
     ]
   },
   "seen_sec_filings": [
