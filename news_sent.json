@@ -1,11 +1,5 @@
 {
   "seen_articles": [
-    "credovsasteralabswhichaiconnectivitystockhasmoreupside",
-    "crdojan2028300000putcrdo280121p00300000interactivestockchart",
-    "credostockaecsarejustthebeginningnasdaqcrdo",
-    "crdojan202975000putcrdo290119p00075000interactivestockchart",
-    "aiinvestmentnearlydoubledthisyearinvestorsarebracingforaslow",
-    "amzngooglnvdamuinfocusaicapexgrowthtoslowsubstantiallynextye",
     "buyingaistockstherightwayfor2027sp500",
     "morningstarwarnsaicapexgrowthtodeceleratesharplyin2027nvidia",
     "56offundmanagersnowexpectbigtechtocutaispending",
@@ -299,16 +293,16 @@
     "crdodec202693000putcrdo261231p00093000interactivestockcharty",
     "crdodec202673000putcrdo261231p00073000interactivestockcharty",
     "burn335bincashorbank186bamazonvsmicrosoftjustexposedwhosactu",
-    "microsoftceosatyanadellawantsanemergencybrakeonaiagents"
+    "microsoftceosatyanadellawantsanemergencybrakeonaiagents",
+    "crdodec202696500callcrdo261231c00096500stockpricenewsquotean",
+    "crdodec202676000putcrdo261231p00076000interactivestockcharty",
+    "crdofeb202765000putcrdo270219p00065000interactivestockchart",
+    "michaelburrysaibubblewarningdatacenterspendingcircularfinanc",
+    "microsoftbanks186binfreecashwhileamazonburns335bontheaibuild",
+    "weeklyrecapmicrosoftrevenuerises19andforecastsazuregrowthof4"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "credovsasteralabswhichaiconnectivitystockhasmoreupside",
-      "crdojan2028300000putcrdo280121p00300000interactivestockchart",
-      "credostockaecsarejustthebeginningnasdaqcrdo",
-      "crdojan202975000putcrdo290119p00075000interactivestockchart",
-      "aiinvestmentnearlydoubledthisyearinvestorsarebracingforaslow",
-      "amzngooglnvdamuinfocusaicapexgrowthtoslowsubstantiallynextye",
       "buyingaistockstherightwayfor2027sp500",
       "morningstarwarnsaicapexgrowthtodeceleratesharplyin2027nvidia",
       "56offundmanagersnowexpectbigtechtocutaispending",
@@ -602,13 +596,16 @@
       "crdodec202693000putcrdo261231p00093000interactivestockcharty",
       "crdodec202673000putcrdo261231p00073000interactivestockcharty",
       "burn335bincashorbank186bamazonvsmicrosoftjustexposedwhosactu",
-      "microsoftceosatyanadellawantsanemergencybrakeonaiagents"
+      "microsoftceosatyanadellawantsanemergencybrakeonaiagents",
+      "crdodec202696500callcrdo261231c00096500stockpricenewsquotean",
+      "crdodec202676000putcrdo261231p00076000interactivestockcharty",
+      "crdofeb202765000putcrdo270219p00065000interactivestockchart",
+      "michaelburrysaibubblewarningdatacenterspendingcircularfinanc",
+      "microsoftbanks186binfreecashwhileamazonburns335bontheaibuild",
+      "weeklyrecapmicrosoftrevenuerises19andforecastsazuregrowthof4"
     ]
   },
   "sent_articles": [
-    "cablesalessurgemightchangethecaseforinvestingincredostockcrd",
-    "microsoftmsftazurewasnamedaneugatekeeperunderthedma",
-    "credoithoughtitwasovervalueduntilididthemathagainnasdaqcrdo",
     "microsoftplanshugedeploymentofitsownaichipswithaneyeonsaving",
     "keyfactsiispatchtigressliftstargetmicrosoftsharesfall",
     "adivsavgo",
@@ -905,12 +902,12 @@
     "ismichaelburryrightabouttheaiboom",
     "credoistherealwinnerinmusksmajorlimitingfactorscommentonspac",
     "burn335bincashorbank186bamazonvsmicrosoftjustexposedwhosactu",
-    "microsoftceosatyanadellawantsanemergencybrakeonaiagents"
+    "microsoftceosatyanadellawantsanemergencybrakeonaiagents",
+    "weeklyrecapmicrosoftrevenuerises19andforecastsazuregrowthof4",
+    "michaelburrysaibubblewarningdatacenterspendingcircularfinanc",
+    "microsoftbanks186binfreecashwhileamazonburns335bontheaibuild"
   ],
   "recent_sent_topics": [
-    "Behind the prompts: What agentic attackers’ own conversations reveal (마이크로소프트, 에이전트 기반 AI 공격자의 대화 분석 결과 공개)",
-    "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It? (빅테크, 2026년 자본 지출 2배 급증: AI 골드러시는 그만한 가치가 있었나?)",
-    "This Magnificent Seven Stock Could Surprise Wall Street in 2027 (2027년 월가를 놀라게 할 매그니피센트 7 종목: 마이크로소프트의 AI 인프라 가속화)",
     "Ciena (CIEN) is an Incredible Growth Stock: 3 Reasons Why (광전송 장비 기업 시에나(Ciena), 강력한 성장 동력 확보: 3가지 핵심 이유)",
     "I Own Nvidia and Alphabet. Here's What It Would Take for Me to Buy Microsoft Stock in 2027. (엔비디아·알파벳 보유 투자자가 2027년 마이크로소프트 매수를 위해 고려하는 조건)",
     "AWS and Azure Are Now DMA Gatekeepers: What Changes for Cloud Customers by June 2027 (AWS와 애저, 2027년 6월부터 DMA 게이트키퍼 적용: 클라우드 고객에게 미칠 변화)",
@@ -947,13 +944,13 @@
     "Is Michael Burry Right About the A.I. Boom? (마이클 버리는 AI 붐에 대해 옳은 판단을 하고 있는가?)",
     "Credo Is the Real Winner in Musk’s “Major Limiting Factors” Comment on SpaceX’s Grok Training (일론 머스크의 'Grok 훈련 제한 요인' 발언, 진정한 승자는 Credo)",
     "Burn $33.5B in Cash or Bank $18.6B? Amazon vs. Microsoft Just Exposed Who’s Actually Paying for AI (335억 달러 현금 소진 vs 186억 달러 확보: 아마존과 마이크로소프트의 AI 수익화 격차)",
-    "Microsoft CEO Satya Nadella Wants an Emergency Brake on AI Agents (사티아 나델라 MS CEO, AI 에이전트에 대한 '비상 브레이크' 필요성 언급)"
+    "Microsoft CEO Satya Nadella Wants an Emergency Brake on AI Agents (사티아 나델라 MS CEO, AI 에이전트에 대한 '비상 브레이크' 필요성 언급)",
+    "Weekly Recap: Microsoft revenue rises 19% and forecasts Azure growth of 49% to 50% (MS 주간 요약: 매출 19% 증가 및 애저(Azure) 성장률 49~50% 전망)",
+    "Michael Burry’s AI Bubble Warning: Data-Center Spending, Circular Financing and Microsoft’s Returns (마이클 버리의 AI 거품 경고: 데이터센터 지출 및 순환 금융 구조의 위험성)",
+    "Microsoft Banks $18.6B in Free Cash While Amazon Burns $33.5B on the AI Build-Out (MS의 186억 달러 잉여현금흐름 vs 아마존의 335억 달러 현금 소진 격차)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "Behind the prompts: What agentic attackers’ own conversations reveal (마이크로소프트, 에이전트 기반 AI 공격자의 대화 분석 결과 공개)",
-      "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It? (빅테크, 2026년 자본 지출 2배 급증: AI 골드러시는 그만한 가치가 있었나?)",
-      "This Magnificent Seven Stock Could Surprise Wall Street in 2027 (2027년 월가를 놀라게 할 매그니피센트 7 종목: 마이크로소프트의 AI 인프라 가속화)",
       "Ciena (CIEN) is an Incredible Growth Stock: 3 Reasons Why (광전송 장비 기업 시에나(Ciena), 강력한 성장 동력 확보: 3가지 핵심 이유)",
       "I Own Nvidia and Alphabet. Here's What It Would Take for Me to Buy Microsoft Stock in 2027. (엔비디아·알파벳 보유 투자자가 2027년 마이크로소프트 매수를 위해 고려하는 조건)",
       "AWS and Azure Are Now DMA Gatekeepers: What Changes for Cloud Customers by June 2027 (AWS와 애저, 2027년 6월부터 DMA 게이트키퍼 적용: 클라우드 고객에게 미칠 변화)",
@@ -990,7 +987,10 @@
       "Is Michael Burry Right About the A.I. Boom? (마이클 버리는 AI 붐에 대해 옳은 판단을 하고 있는가?)",
       "Credo Is the Real Winner in Musk’s “Major Limiting Factors” Comment on SpaceX’s Grok Training (일론 머스크의 'Grok 훈련 제한 요인' 발언, 진정한 승자는 Credo)",
       "Burn $33.5B in Cash or Bank $18.6B? Amazon vs. Microsoft Just Exposed Who’s Actually Paying for AI (335억 달러 현금 소진 vs 186억 달러 확보: 아마존과 마이크로소프트의 AI 수익화 격차)",
-      "Microsoft CEO Satya Nadella Wants an Emergency Brake on AI Agents (사티아 나델라 MS CEO, AI 에이전트에 대한 '비상 브레이크' 필요성 언급)"
+      "Microsoft CEO Satya Nadella Wants an Emergency Brake on AI Agents (사티아 나델라 MS CEO, AI 에이전트에 대한 '비상 브레이크' 필요성 언급)",
+      "Weekly Recap: Microsoft revenue rises 19% and forecasts Azure growth of 49% to 50% (MS 주간 요약: 매출 19% 증가 및 애저(Azure) 성장률 49~50% 전망)",
+      "Michael Burry’s AI Bubble Warning: Data-Center Spending, Circular Financing and Microsoft’s Returns (마이클 버리의 AI 거품 경고: 데이터센터 지출 및 순환 금융 구조의 위험성)",
+      "Microsoft Banks $18.6B in Free Cash While Amazon Burns $33.5B on the AI Build-Out (MS의 186억 달러 잉여현금흐름 vs 아마존의 335억 달러 현금 소진 격차)"
     ]
   },
   "seen_sec_filings": [
