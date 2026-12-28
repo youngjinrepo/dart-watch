@@ -1,7 +1,5 @@
 {
   "seen_articles": [
-    "gevernovaordshsstockgevmovedupby422ondec17driversbehindthemo",
-    "everythingmicrosoftannouncedatignite2026sofarwhatyoucanuseno",
     "morganstanleybreaksdown26majordivergencesinusstocksfor2027th",
     "whyaresemiconductornamesrisingtodayasteralabsnasdaqalabcredo",
     "top5semiconductorconnectivityandaisiliconplayersrecoveringon",
@@ -299,12 +297,12 @@
     "muskthespeedoflightguaranteesavastnumberofsuperintelligences",
     "onesmallcapstockthatcouldoutperformthesp500through2030",
     "microsoftvsalibabawhichaicloudstockhasanedgerightnow",
-    "nasdaqcompositetestskeyswingareaafterfallingshortofthe200day"
+    "nasdaqcompositetestskeyswingareaafterfallingshortofthe200day",
+    "microsoftcorpmsftsurgedasazureaccelerationcalmsaispendingfea",
+    "3toprankedainetworkingstockstobuyin2027"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "gevernovaordshsstockgevmovedupby422ondec17driversbehindthemo",
-      "everythingmicrosoftannouncedatignite2026sofarwhatyoucanuseno",
       "morganstanleybreaksdown26majordivergencesinusstocksfor2027th",
       "whyaresemiconductornamesrisingtodayasteralabsnasdaqalabcredo",
       "top5semiconductorconnectivityandaisiliconplayersrecoveringon",
@@ -602,11 +600,12 @@
       "muskthespeedoflightguaranteesavastnumberofsuperintelligences",
       "onesmallcapstockthatcouldoutperformthesp500through2030",
       "microsoftvsalibabawhichaicloudstockhasanedgerightnow",
-      "nasdaqcompositetestskeyswingareaafterfallingshortofthe200day"
+      "nasdaqcompositetestskeyswingareaafterfallingshortofthe200day",
+      "microsoftcorpmsftsurgedasazureaccelerationcalmsaispendingfea",
+      "3toprankedainetworkingstockstobuyin2027"
     ]
   },
   "sent_articles": [
-    "couldmicrosoftnasdaqmsftkeepslidingaftera36droptonear441tied",
     "aidatacentergrowthmightchangethecaseforinvestinginmaxlinearm",
     "credotechnologyhasdroppedby30overthelastmonthhereswhyitsstil",
     "dannilesopenaimissingtheirrevenuetargetsby20istherealaistory",
@@ -905,10 +904,10 @@
     "willdividendsandbuybackskeepmicrosoftstockappealingamidcapex",
     "muskthespeedoflightguaranteesavastnumberofsuperintelligences",
     "onesmallcapstockthatcouldoutperformthesp500through2030",
-    "microsoftvsalibabawhichaicloudstockhasanedgerightnow"
+    "microsoftvsalibabawhichaicloudstockhasanedgerightnow",
+    "3toprankedainetworkingstockstobuyin2027"
   ],
   "recent_sent_topics": [
-    "Nearly 45% of the Vanguard Information Technology ETF Sits in Just 3 Stocks. Here's What That Means for Investors. (Vanguard IT ETF의 45%가 단 3개 종목에 집중: 투자자에게 미치는 영향)",
     "Azure Acceleration Strengthens Microsoft Corp.’s (MSFT) Performance (애저(Azure) 성장 가속화, 마이크로소프트의 실적 견인력 강화)",
     "Microsoft Corp. (MSFT) Outperforms as AI Investments Translate into Accelerating Revenue Growth (마이크로소프트, AI 투자가 실제 매출 성장으로 전환되며 시장 수익률 상회)",
     "Opinion: A Capex Slowdown Is “Enough to Send the Stocks Down Another 25%.” Nvidia Holders Need Hyperscalers to Keep Spending (설비투자(Capex) 둔화 우려: 하이퍼스케일러 지출 감소 시 기술주 추가 25% 하락 가능성)",
@@ -947,11 +946,11 @@
     "Will Dividends and Buybacks Keep Microsoft Stock Appealing Amid Capex? (막대한 Capex 지출 속 배당과 자사주 매입이 MSFT의 매력을 유지할 수 있을까?)",
     "Musk: The Speed of Light “Guarantees a Vast Number of Super Intelligences.” No Single AI Lab Gets to Win (일론 머스크: \"빛의 속도 한계로 인해 다수의 초지능 출현 불가피, 단일 AI 랩의 독점은 없다\")",
     "One Small-Cap Stock That Could Outperform the S&P 500 Through 2030 (2030년까지 S&P 500 수익률을 압도할 수 있는 소형주: Credo Technology)",
-    "Microsoft vs. Alibaba: Which AI Cloud Stock Has an Edge Right Now? (마이크로소프트 vs 알리바바: 현재 어떤 AI 클라우드 주식이 우위에 있는가?)"
+    "Microsoft vs. Alibaba: Which AI Cloud Stock Has an Edge Right Now? (마이크로소프트 vs 알리바바: 현재 어떤 AI 클라우드 주식이 우위에 있는가?)",
+    "3 Top-Ranked AI Networking Stocks to Buy in 2027 (2027년 매수해야 할 최상위 AI 네트워킹 주식 3선)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "Nearly 45% of the Vanguard Information Technology ETF Sits in Just 3 Stocks. Here's What That Means for Investors. (Vanguard IT ETF의 45%가 단 3개 종목에 집중: 투자자에게 미치는 영향)",
       "Azure Acceleration Strengthens Microsoft Corp.’s (MSFT) Performance (애저(Azure) 성장 가속화, 마이크로소프트의 실적 견인력 강화)",
       "Microsoft Corp. (MSFT) Outperforms as AI Investments Translate into Accelerating Revenue Growth (마이크로소프트, AI 투자가 실제 매출 성장으로 전환되며 시장 수익률 상회)",
       "Opinion: A Capex Slowdown Is “Enough to Send the Stocks Down Another 25%.” Nvidia Holders Need Hyperscalers to Keep Spending (설비투자(Capex) 둔화 우려: 하이퍼스케일러 지출 감소 시 기술주 추가 25% 하락 가능성)",
@@ -990,7 +989,8 @@
       "Will Dividends and Buybacks Keep Microsoft Stock Appealing Amid Capex? (막대한 Capex 지출 속 배당과 자사주 매입이 MSFT의 매력을 유지할 수 있을까?)",
       "Musk: The Speed of Light “Guarantees a Vast Number of Super Intelligences.” No Single AI Lab Gets to Win (일론 머스크: \"빛의 속도 한계로 인해 다수의 초지능 출현 불가피, 단일 AI 랩의 독점은 없다\")",
       "One Small-Cap Stock That Could Outperform the S&P 500 Through 2030 (2030년까지 S&P 500 수익률을 압도할 수 있는 소형주: Credo Technology)",
-      "Microsoft vs. Alibaba: Which AI Cloud Stock Has an Edge Right Now? (마이크로소프트 vs 알리바바: 현재 어떤 AI 클라우드 주식이 우위에 있는가?)"
+      "Microsoft vs. Alibaba: Which AI Cloud Stock Has an Edge Right Now? (마이크로소프트 vs 알리바바: 현재 어떤 AI 클라우드 주식이 우위에 있는가?)",
+      "3 Top-Ranked AI Networking Stocks to Buy in 2027 (2027년 매수해야 할 최상위 AI 네트워킹 주식 3선)"
     ]
   },
   "seen_sec_filings": [
