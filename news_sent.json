@@ -1,7 +1,5 @@
 {
   "seen_articles": [
-    "morganstanleybreaksdown26majordivergencesinthe2027usstockmar",
-    "microsoftand2enterprisesoftwarestocksforsteadycloudgrowth",
     "crdooct202760000callcrdo271015c00060000interactivestockchart",
     "crdodec202696000callcrdo261218c00096000interactivestockchart",
     "googlecloudhits307bup103alphabetvsmeta",
@@ -299,12 +297,12 @@
     "2027aispendingforecastssplitfrom12trillionto17trillionascash",
     "celesticaleadstheaiethernetswitchmarketnysecls",
     "marvellstockcanitscustomasicpipelinedrivemrvlabove230",
-    "microsoftmsftceodoubtsaiwilltrulyimprovelives"
+    "microsoftmsftceodoubtsaiwilltrulyimprovelives",
+    "crdodec202694000putcrdo261231p00094000stockpricenewsquoteand",
+    "credotechnologygroupholdingbkkcrdo80cyclicallyadjustedpsrati"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "morganstanleybreaksdown26majordivergencesinthe2027usstockmar",
-      "microsoftand2enterprisesoftwarestocksforsteadycloudgrowth",
       "crdooct202760000callcrdo271015c00060000interactivestockchart",
       "crdodec202696000callcrdo261218c00096000interactivestockchart",
       "googlecloudhits307bup103alphabetvsmeta",
@@ -602,11 +600,12 @@
       "2027aispendingforecastssplitfrom12trillionto17trillionascash",
       "celesticaleadstheaiethernetswitchmarketnysecls",
       "marvellstockcanitscustomasicpipelinedrivemrvlabove230",
-      "microsoftmsftceodoubtsaiwilltrulyimprovelives"
+      "microsoftmsftceodoubtsaiwilltrulyimprovelives",
+      "crdodec202694000putcrdo261231p00094000stockpricenewsquoteand",
+      "credotechnologygroupholdingbkkcrdo80cyclicallyadjustedpsrati"
     ]
   },
   "sent_articles": [
-    "credotechnologycrdostockcouldtradebelowfairvaluetoday",
     "microsoftmetaandgooglejustsilencedaispendingcriticsinoneearn",
     "awsandmicrosoftazurefaceeudmaobligationsafterbeinglabeleddig",
     "aaoistockdips80inthepast6monthsshouldyoubuysellorhold",
@@ -905,10 +904,10 @@
     "opiniontopfivehyperscalersspendover1trillionnextyearperjimle",
     "celesticaleadstheaiethernetswitchmarketnysecls",
     "marvellstockcanitscustomasicpipelinedrivemrvlabove230",
-    "microsoftmsftceodoubtsaiwilltrulyimprovelives"
+    "microsoftmsftceodoubtsaiwilltrulyimprovelives",
+    "credotechnologygroupholdingbkkcrdo80cyclicallyadjustedpsrati"
   ],
   "recent_sent_topics": [
-    "Palo Alto Networks (PANW) Stock Gets Fair Value Bump On AI Security Demand (팔로알토 네트웍스(PANW), AI 보안 수요로 적정 가치 상향 조정)",
     "Credo Technology Group Holding (CRDO) Appoints Jeff Richardson As Independent Director (크레도 테크놀로지(CRDO), 제프 리처드슨 신규 사외이사 선임)",
     "What Makes Credo Technology (CRDO) a Compelling Opportunity? (크레도 테크놀로지(CRDO)가 매력적인 투자 기회인 이유)",
     "Microsoft Stock Leads This AI Trade as Foreign Money Returns to US Tech (외국인 자금의 미국 빅테크 귀환, 마이크로소프트가 AI 트레이드 주도)",
@@ -947,11 +946,11 @@
     "Opinion: Top Five Hyperscalers Spend “Over $1 Trillion” Next Year, per Jim Lebenthal. That Floor Should Steady Nvidia Holders (Jim Lebenthal: 5대 하이퍼스케일러 내년 1조 달러 지출, 엔비디아 주주들에게 하방 지지선 제공)",
     "Celestica Leads The AI Ethernet Switch Market (NYSE:CLS) (셀레스티카(Celestica), AI 이더넷 스위치 시장 주도권 확보)",
     "Marvell Stock: Can Its Custom ASIC Pipeline Drive MRVL Above $230? (마벨(Marvell) 주가 전망: 커스텀 ASIC 파이프라인이 230달러 돌파를 견인할 수 있을까?)",
-    "Microsoft (MSFT) CEO Doubts AI Will Truly Improve Lives (마이크로소프트(MSFT) CEO, AI의 실질적 삶의 질 개선 효과에 의구심 표명)"
+    "Microsoft (MSFT) CEO Doubts AI Will Truly Improve Lives (마이크로소프트(MSFT) CEO, AI의 실질적 삶의 질 개선 효과에 의구심 표명)",
+    "Credo Technology Group Holding (BKK:CRDO80) Cyclically Adjusted PS Ratio : (As of Dec. 27, 2026) (Credo Technology Group (CRDO) 경기조정 주가매출비율(PS Ratio) 업데이트)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "Palo Alto Networks (PANW) Stock Gets Fair Value Bump On AI Security Demand (팔로알토 네트웍스(PANW), AI 보안 수요로 적정 가치 상향 조정)",
       "Credo Technology Group Holding (CRDO) Appoints Jeff Richardson As Independent Director (크레도 테크놀로지(CRDO), 제프 리처드슨 신규 사외이사 선임)",
       "What Makes Credo Technology (CRDO) a Compelling Opportunity? (크레도 테크놀로지(CRDO)가 매력적인 투자 기회인 이유)",
       "Microsoft Stock Leads This AI Trade as Foreign Money Returns to US Tech (외국인 자금의 미국 빅테크 귀환, 마이크로소프트가 AI 트레이드 주도)",
@@ -990,7 +989,8 @@
       "Opinion: Top Five Hyperscalers Spend “Over $1 Trillion” Next Year, per Jim Lebenthal. That Floor Should Steady Nvidia Holders (Jim Lebenthal: 5대 하이퍼스케일러 내년 1조 달러 지출, 엔비디아 주주들에게 하방 지지선 제공)",
       "Celestica Leads The AI Ethernet Switch Market (NYSE:CLS) (셀레스티카(Celestica), AI 이더넷 스위치 시장 주도권 확보)",
       "Marvell Stock: Can Its Custom ASIC Pipeline Drive MRVL Above $230? (마벨(Marvell) 주가 전망: 커스텀 ASIC 파이프라인이 230달러 돌파를 견인할 수 있을까?)",
-      "Microsoft (MSFT) CEO Doubts AI Will Truly Improve Lives (마이크로소프트(MSFT) CEO, AI의 실질적 삶의 질 개선 효과에 의구심 표명)"
+      "Microsoft (MSFT) CEO Doubts AI Will Truly Improve Lives (마이크로소프트(MSFT) CEO, AI의 실질적 삶의 질 개선 효과에 의구심 표명)",
+      "Credo Technology Group Holding (BKK:CRDO80) Cyclically Adjusted PS Ratio : (As of Dec. 27, 2026) (Credo Technology Group (CRDO) 경기조정 주가매출비율(PS Ratio) 업데이트)"
     ]
   },
   "seen_sec_filings": [
