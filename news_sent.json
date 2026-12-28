@@ -1,6 +1,5 @@
 {
   "seen_articles": [
-    "crdodec202680000putcrdo261231p00080000interactivestockchart",
     "crdodec202780000callcrdo271217c00080000interactivestockchart",
     "seagatetechnologyholdingsplcstockstxmovedupby1113ondec16keyd",
     "microsoftssatyanadellajustpokedaholeinwallstreetstrilliondol",
@@ -299,11 +298,11 @@
     "whowillbenefitin2027whennewusdatacentersfaceobstacles",
     "crdodec202685000callcrdo261231c00085000stockpricenewsquotean",
     "microsoftisdown13in2026despite48azuregrowthjanuarysreportmus",
-    "fvalredefiningwhatvaluemeansinagrowtheranysearcafval"
+    "fvalredefiningwhatvaluemeansinagrowtheranysearcafval",
+    "crdomay2027150000putcrdo270521p00150000interactivestockchart"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "crdodec202680000putcrdo261231p00080000interactivestockchart",
       "crdodec202780000callcrdo271217c00080000interactivestockchart",
       "seagatetechnologyholdingsplcstockstxmovedupby1113ondec16keyd",
       "microsoftssatyanadellajustpokedaholeinwallstreetstrilliondol",
@@ -602,11 +601,11 @@
       "whowillbenefitin2027whennewusdatacentersfaceobstacles",
       "crdodec202685000callcrdo261231c00085000stockpricenewsquotean",
       "microsoftisdown13in2026despite48azuregrowthjanuarysreportmus",
-      "fvalredefiningwhatvaluemeansinagrowtheranysearcafval"
+      "fvalredefiningwhatvaluemeansinagrowtheranysearcafval",
+      "crdomay2027150000putcrdo270521p00150000interactivestockchart"
     ]
   },
   "sent_articles": [
-    "loadtransferswitchesmarketto2035datacenterandbessdemanddrive",
     "theidealscriptforusstocksbofaamoderateslowdownin",
     "recessionchancesfor2027arenow30doublenormalperdianeswonkanai",
     "microsoftsprofitsgrew32lastquarterbutitsstockisupjust16overt",
@@ -905,10 +904,10 @@
     "bestof2026microsofthastheaibacklogbutthiscompanyhasthereturn",
     "whowillbenefitin2027whennewusdatacentersfaceobstacles",
     "microsoftisdown13in2026despite48azuregrowthjanuarysreportmus",
-    "crdodec202685000callcrdo261231c00085000stockpricenewsquotean"
+    "crdodec202685000callcrdo261231c00085000stockpricenewsquotean",
+    "crdomay2027150000putcrdo270521p00150000interactivestockchart"
   ],
   "recent_sent_topics": [
-    "Credo Technology Group Holding (CRDO) Stock Looks Cheap Relative To Fair Value (크레도 테크놀로지(CRDO), 적정 가치 대비 저평가 국면 진입)",
     "What Matters Now For Astera Labs Stock? (아스테라 랩스(ALAB)의 시장 지배력 확대와 향후 전망)",
     "Marvell Technology Slips as Semiconductor Competition Intensifies (반도체 경쟁 심화로 인한 마벨 테크놀로지(MRVL) 주가 하락)",
     "After the Tech Stock \"Perfect Storm,\" Who Can Lead in 2027? Dan Ives Names Microsoft, Palantir and Three Other AI Winners, Sees Apple's AI Business Worth Up to $75 Per Share (기술주 '퍼펙트 스톰' 이후 2027년 승자는? 댄 아이브스, 마이크로소프트와 팔란티어 등 지목)",
@@ -947,11 +946,11 @@
     "Best of 2026: Microsoft Has the AI Backlog, But This Company Has the Returns (2026년 최고의 선택: 마이크로소프트의 AI 수주 잔고와 수익성 가시성)",
     "Who Will Benefit in 2027 When New US Data Centers Face Obstacles? (2027년 미국 데이터센터 신규 구축 장애물 직면, 수혜자는 누구인가?)",
     "Microsoft Is Down 1.3% in 2026 Despite 48% Azure Growth. January’s Report Must Show Capex Pays (마이크로소프트, 애저 48% 성장에도 2026년 주가 1.3% 하락: 1월 실적에서 Capex 성과 증명 필요)",
-    "CRDO Dec 2026 85.000 call (CRDO261231C00085000) stock price, news, quote and history (CRDO 2026년 12월 만기 행사가 $85 콜옵션 거래 현황 업데이트)"
+    "CRDO Dec 2026 85.000 call (CRDO261231C00085000) stock price, news, quote and history (CRDO 2026년 12월 만기 행사가 $85 콜옵션 거래 현황 업데이트)",
+    "CRDO May 2027 150.000 put (CRDO270521P00150000) Interactive Stock Chart - Yahoo Finance (CRDO 2027년 5월 만기 행사가 $150 풋옵션 거래 현황 업데이트)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "Credo Technology Group Holding (CRDO) Stock Looks Cheap Relative To Fair Value (크레도 테크놀로지(CRDO), 적정 가치 대비 저평가 국면 진입)",
       "What Matters Now For Astera Labs Stock? (아스테라 랩스(ALAB)의 시장 지배력 확대와 향후 전망)",
       "Marvell Technology Slips as Semiconductor Competition Intensifies (반도체 경쟁 심화로 인한 마벨 테크놀로지(MRVL) 주가 하락)",
       "After the Tech Stock \"Perfect Storm,\" Who Can Lead in 2027? Dan Ives Names Microsoft, Palantir and Three Other AI Winners, Sees Apple's AI Business Worth Up to $75 Per Share (기술주 '퍼펙트 스톰' 이후 2027년 승자는? 댄 아이브스, 마이크로소프트와 팔란티어 등 지목)",
@@ -990,7 +989,8 @@
       "Best of 2026: Microsoft Has the AI Backlog, But This Company Has the Returns (2026년 최고의 선택: 마이크로소프트의 AI 수주 잔고와 수익성 가시성)",
       "Who Will Benefit in 2027 When New US Data Centers Face Obstacles? (2027년 미국 데이터센터 신규 구축 장애물 직면, 수혜자는 누구인가?)",
       "Microsoft Is Down 1.3% in 2026 Despite 48% Azure Growth. January’s Report Must Show Capex Pays (마이크로소프트, 애저 48% 성장에도 2026년 주가 1.3% 하락: 1월 실적에서 Capex 성과 증명 필요)",
-      "CRDO Dec 2026 85.000 call (CRDO261231C00085000) stock price, news, quote and history (CRDO 2026년 12월 만기 행사가 $85 콜옵션 거래 현황 업데이트)"
+      "CRDO Dec 2026 85.000 call (CRDO261231C00085000) stock price, news, quote and history (CRDO 2026년 12월 만기 행사가 $85 콜옵션 거래 현황 업데이트)",
+      "CRDO May 2027 150.000 put (CRDO270521P00150000) Interactive Stock Chart - Yahoo Finance (CRDO 2027년 5월 만기 행사가 $150 풋옵션 거래 현황 업데이트)"
     ]
   },
   "seen_sec_filings": [
