@@ -1,11 +1,5 @@
 {
   "seen_articles": [
-    "crdoapr2027110000putcrdo270416p00110000interactivestockchart",
-    "datacentercapexjumps95inq3onstrongaiinfrastructuredeployment",
-    "178billionyuanorderslammedintoyuanjietechnology",
-    "aiopticalinterconnectsdrivetflnfoundrygrowthglobal",
-    "crdodec2026102000callcrdo261218c00102000interactivestockchar",
-    "credoisdown69sincejuneasrivalschaseits93ormaybe99cablesharet",
     "credovsasteralabswhichaiconnectivitystockhasmoreupside",
     "crdojan2028300000putcrdo280121p00300000interactivestockchart",
     "credostockaecsarejustthebeginningnasdaqcrdo",
@@ -299,16 +293,16 @@
     "crdodec202677000putcrdo261231p00077000stockpricenewsquotehis",
     "dellvshewlettpackardenterprisewhichaiserverstockisabetterbuy",
     "ismichaelburryrightabouttheaiboom",
-    "eugatekeeperrulingforazureandawscouldgiveitnegotiatingpoweri"
+    "eugatekeeperrulingforazureandawscouldgiveitnegotiatingpoweri",
+    "credoistherealwinnerinmusksmajorlimitingfactorscommentonspac",
+    "crdodec2026101000callcrdo261231c00101000stockpricenewsquoteh",
+    "crdodec202693000putcrdo261231p00093000interactivestockcharty",
+    "crdodec202673000putcrdo261231p00073000interactivestockcharty",
+    "burn335bincashorbank186bamazonvsmicrosoftjustexposedwhosactu",
+    "microsoftceosatyanadellawantsanemergencybrakeonaiagents"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "crdoapr2027110000putcrdo270416p00110000interactivestockchart",
-      "datacentercapexjumps95inq3onstrongaiinfrastructuredeployment",
-      "178billionyuanorderslammedintoyuanjietechnology",
-      "aiopticalinterconnectsdrivetflnfoundrygrowthglobal",
-      "crdodec2026102000callcrdo261218c00102000interactivestockchar",
-      "credoisdown69sincejuneasrivalschaseits93ormaybe99cablesharet",
       "credovsasteralabswhichaiconnectivitystockhasmoreupside",
       "crdojan2028300000putcrdo280121p00300000interactivestockchart",
       "credostockaecsarejustthebeginningnasdaqcrdo",
@@ -602,13 +596,16 @@
       "crdodec202677000putcrdo261231p00077000stockpricenewsquotehis",
       "dellvshewlettpackardenterprisewhichaiserverstockisabetterbuy",
       "ismichaelburryrightabouttheaiboom",
-      "eugatekeeperrulingforazureandawscouldgiveitnegotiatingpoweri"
+      "eugatekeeperrulingforazureandawscouldgiveitnegotiatingpoweri",
+      "credoistherealwinnerinmusksmajorlimitingfactorscommentonspac",
+      "crdodec2026101000callcrdo261231c00101000stockpricenewsquoteh",
+      "crdodec202693000putcrdo261231p00093000interactivestockcharty",
+      "crdodec202673000putcrdo261231p00073000interactivestockcharty",
+      "burn335bincashorbank186bamazonvsmicrosoftjustexposedwhosactu",
+      "microsoftceosatyanadellawantsanemergencybrakeonaiagents"
     ]
   },
   "sent_articles": [
-    "rambusstockhasanewgrowthcatalystwallstreetmaybeunderestimati",
-    "anewdatacentercableis10xlighteranduses30lesspowerthancompara",
-    "anthropictakes55ofenterpriseaimodelapispendingpermenloventur",
     "cablesalessurgemightchangethecaseforinvestingincredostockcrd",
     "microsoftmsftazurewasnamedaneugatekeeperunderthedma",
     "credoithoughtitwasovervalueduntilididthemathagainnasdaqcrdo",
@@ -905,12 +902,12 @@
     "credotechnologygroupholdingbkkcrdo80cyclicallyadjustedpsrati",
     "dellvshewlettpackardenterprisewhichaiserverstockisabetterbuy",
     "eugatekeeperrulingforazureandawscouldgiveitnegotiatingpoweri",
-    "ismichaelburryrightabouttheaiboom"
+    "ismichaelburryrightabouttheaiboom",
+    "credoistherealwinnerinmusksmajorlimitingfactorscommentonspac",
+    "burn335bincashorbank186bamazonvsmicrosoftjustexposedwhosactu",
+    "microsoftceosatyanadellawantsanemergencybrakeonaiagents"
   ],
   "recent_sent_topics": [
-    "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst (댄 아이브스, 반도체 매도세는 과도 — 하이퍼스케일러 설비투자가 다음 촉매제)",
-    "Goldman Sachs’ “2027 AI Prove-It Year”: From Chip Hype to Cash-Flow Scrutiny (골드만삭스의 '2027년 AI 증명의 해': 칩 열풍에서 현금 흐름 검증으로 전환)",
-    "US chip curbs cloud Malaysia’s data centre outlook (미국의 칩 수출 규제, 말레이시아 데이터센터 전망에 먹구름)",
     "Behind the prompts: What agentic attackers’ own conversations reveal (마이크로소프트, 에이전트 기반 AI 공격자의 대화 분석 결과 공개)",
     "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It? (빅테크, 2026년 자본 지출 2배 급증: AI 골드러시는 그만한 가치가 있었나?)",
     "This Magnificent Seven Stock Could Surprise Wall Street in 2027 (2027년 월가를 놀라게 할 매그니피센트 7 종목: 마이크로소프트의 AI 인프라 가속화)",
@@ -947,13 +944,13 @@
     "Credo Technology Group Holding (BKK:CRDO80) Cyclically Adjusted PS Ratio : (As of Dec. 27, 2026) (Credo Technology Group (CRDO) 경기조정 주가매출비율(PS Ratio) 업데이트)",
     "Dell vs. Hewlett Packard Enterprise: Which AI Server Stock Is a Better Buy? (델 vs HPE: 어떤 AI 서버 주식이 더 나은 선택인가?)",
     "EU ‘gatekeeper’ ruling for Azure and AWS could give IT negotiating power in 2027 (EU '게이트키퍼' 판결, 2027년 Azure 및 AWS의 협상력 약화 가능성)",
-    "Is Michael Burry Right About the A.I. Boom? (마이클 버리는 AI 붐에 대해 옳은 판단을 하고 있는가?)"
+    "Is Michael Burry Right About the A.I. Boom? (마이클 버리는 AI 붐에 대해 옳은 판단을 하고 있는가?)",
+    "Credo Is the Real Winner in Musk’s “Major Limiting Factors” Comment on SpaceX’s Grok Training (일론 머스크의 'Grok 훈련 제한 요인' 발언, 진정한 승자는 Credo)",
+    "Burn $33.5B in Cash or Bank $18.6B? Amazon vs. Microsoft Just Exposed Who’s Actually Paying for AI (335억 달러 현금 소진 vs 186억 달러 확보: 아마존과 마이크로소프트의 AI 수익화 격차)",
+    "Microsoft CEO Satya Nadella Wants an Emergency Brake on AI Agents (사티아 나델라 MS CEO, AI 에이전트에 대한 '비상 브레이크' 필요성 언급)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst (댄 아이브스, 반도체 매도세는 과도 — 하이퍼스케일러 설비투자가 다음 촉매제)",
-      "Goldman Sachs’ “2027 AI Prove-It Year”: From Chip Hype to Cash-Flow Scrutiny (골드만삭스의 '2027년 AI 증명의 해': 칩 열풍에서 현금 흐름 검증으로 전환)",
-      "US chip curbs cloud Malaysia’s data centre outlook (미국의 칩 수출 규제, 말레이시아 데이터센터 전망에 먹구름)",
       "Behind the prompts: What agentic attackers’ own conversations reveal (마이크로소프트, 에이전트 기반 AI 공격자의 대화 분석 결과 공개)",
       "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It? (빅테크, 2026년 자본 지출 2배 급증: AI 골드러시는 그만한 가치가 있었나?)",
       "This Magnificent Seven Stock Could Surprise Wall Street in 2027 (2027년 월가를 놀라게 할 매그니피센트 7 종목: 마이크로소프트의 AI 인프라 가속화)",
@@ -990,7 +987,10 @@
       "Credo Technology Group Holding (BKK:CRDO80) Cyclically Adjusted PS Ratio : (As of Dec. 27, 2026) (Credo Technology Group (CRDO) 경기조정 주가매출비율(PS Ratio) 업데이트)",
       "Dell vs. Hewlett Packard Enterprise: Which AI Server Stock Is a Better Buy? (델 vs HPE: 어떤 AI 서버 주식이 더 나은 선택인가?)",
       "EU ‘gatekeeper’ ruling for Azure and AWS could give IT negotiating power in 2027 (EU '게이트키퍼' 판결, 2027년 Azure 및 AWS의 협상력 약화 가능성)",
-      "Is Michael Burry Right About the A.I. Boom? (마이클 버리는 AI 붐에 대해 옳은 판단을 하고 있는가?)"
+      "Is Michael Burry Right About the A.I. Boom? (마이클 버리는 AI 붐에 대해 옳은 판단을 하고 있는가?)",
+      "Credo Is the Real Winner in Musk’s “Major Limiting Factors” Comment on SpaceX’s Grok Training (일론 머스크의 'Grok 훈련 제한 요인' 발언, 진정한 승자는 Credo)",
+      "Burn $33.5B in Cash or Bank $18.6B? Amazon vs. Microsoft Just Exposed Who’s Actually Paying for AI (335억 달러 현금 소진 vs 186억 달러 확보: 아마존과 마이크로소프트의 AI 수익화 격차)",
+      "Microsoft CEO Satya Nadella Wants an Emergency Brake on AI Agents (사티아 나델라 MS CEO, AI 에이전트에 대한 '비상 브레이크' 필요성 언급)"
     ]
   },
   "seen_sec_filings": [
@@ -1035,7 +1035,6 @@
     "CRDO"
   ],
   "sent_market_sessions": [
-    "2026-11-27_pre",
     "2026-11-27_regular",
     "2026-11-27_after",
     "2026-11-30_pre",
@@ -1094,6 +1093,7 @@
     "2026-12-23_after",
     "2026-12-24_pre",
     "2026-12-24_regular",
-    "2026-12-24_after"
+    "2026-12-24_after",
+    "2026-12-28_pre"
   ]
 }
