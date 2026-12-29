@@ -1,7 +1,5 @@
 {
   "seen_articles": [
-    "fromcopilottocybersecuritywhatadepartingmicrosoftmanagerreve",
-    "supermicrocomputerq4resultsstocksurges8onmicrosoftaicapex",
     "wowlightsitsfirst800gwavelengthonribboninfrastructure",
     "wolfecoveredbothaicablestocksinoneminuteandlikedonlythebigge",
     "microsoftismorganstanleystopsoftwarepickfor2027itwasfor2026t",
@@ -299,12 +297,12 @@
     "microsoftdeclareda098quarterlydividendp",
     "canfnsustainitsgrowthamidaidrivendemandforadvancedoptics",
     "literidesonstrongailedopticaldemandcanitbeataaoiandfn",
-    "microsoftturned1000intomorethan7300in10yearsbeforecountingdi"
+    "microsoftturned1000intomorethan7300in10yearsbeforecountingdi",
+    "crdodec202685000callcrdo261231c00085000interactivestockchart",
+    "sp500falls05atmiddayas7yeartreasuryauctionclearsat4985"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "fromcopilottocybersecuritywhatadepartingmicrosoftmanagerreve",
-      "supermicrocomputerq4resultsstocksurges8onmicrosoftaicapex",
       "wowlightsitsfirst800gwavelengthonribboninfrastructure",
       "wolfecoveredbothaicablestocksinoneminuteandlikedonlythebigge",
       "microsoftismorganstanleystopsoftwarepickfor2027itwasfor2026t",
@@ -602,11 +600,12 @@
       "microsoftdeclareda098quarterlydividendp",
       "canfnsustainitsgrowthamidaidrivendemandforadvancedoptics",
       "literidesonstrongailedopticaldemandcanitbeataaoiandfn",
-      "microsoftturned1000intomorethan7300in10yearsbeforecountingdi"
+      "microsoftturned1000intomorethan7300in10yearsbeforecountingdi",
+      "crdodec202685000callcrdo261231c00085000interactivestockchart",
+      "sp500falls05atmiddayas7yeartreasuryauctionclearsat4985"
     ]
   },
   "sent_articles": [
-    "donttakeloanslayoffsarecomingin2027techiepleadsemployeestoav",
     "metaoutageinstagramfacebookmuseandwhatsappdownnowrecovering",
     "aifirmsseepoorconsumerretentionbigspendingcontinues",
     "microsoftazureservicesrestoredafteroutagelastingmorethan11ho",
@@ -905,10 +904,10 @@
     "canfnsustainitsgrowthamidaidrivendemandforadvancedoptics",
     "microsoftdeclareda098quarterlydividendp",
     "literidesonstrongailedopticaldemandcanitbeataaoiandfn",
-    "microsoftturned1000intomorethan7300in10yearsbeforecountingdi"
+    "microsoftturned1000intomorethan7300in10yearsbeforecountingdi",
+    "sp500falls05atmiddayas7yeartreasuryauctionclearsat4985"
   ],
   "recent_sent_topics": [
-    "Marvell Stock: Can Its Custom ASIC Pipeline Drive MRVL Above $230? (마벨(Marvell) 주가 전망: 커스텀 ASIC 파이프라인이 230달러 돌파를 견인할 수 있을까?)",
     "Microsoft (MSFT) CEO Doubts AI Will Truly Improve Lives (마이크로소프트(MSFT) CEO, AI의 실질적 삶의 질 개선 효과에 의구심 표명)",
     "Credo Technology Group Holding (BKK:CRDO80) Cyclically Adjusted PS Ratio : (As of Dec. 27, 2026) (Credo Technology Group (CRDO) 경기조정 주가매출비율(PS Ratio) 업데이트)",
     "Dell vs. Hewlett Packard Enterprise: Which AI Server Stock Is a Better Buy? (델 vs HPE: 어떤 AI 서버 주식이 더 나은 선택인가?)",
@@ -947,11 +946,11 @@
     "Can FN Sustain Its Growth Amid AI-Driven Demand for Advanced Optics? (Fabrinet(FN), AI 기반 광학 부품 수요 급증 속 성장 지속 가능성 주목)",
     "Microsoft declared a $0.98 quarterly dividend p... (마이크로소프트, 주당 0.98달러 분기 배당 선언)",
     "LITE Rides on Strong AI-Led Optical Demand: Can It Beat AAOI and FN? (Lumentum(LITE), AI 기반 광학 수요로 급성장: AAOI 및 Fabrinet과의 경쟁 구도 심화)",
-    "Microsoft Turned $1,000 Into More Than $7,300 in 10 Years Before Counting Dividends (마이크로소프트, 배당 제외하고도 10년간 1,000달러를 7,300달러로 불려)"
+    "Microsoft Turned $1,000 Into More Than $7,300 in 10 Years Before Counting Dividends (마이크로소프트, 배당 제외하고도 10년간 1,000달러를 7,300달러로 불려)",
+    "S&P 500 falls 0.5% at midday as 7-year Treasury auction clears at 4.985% (7년물 국채 입찰 금리 4.985% 기록하며 S&P 500 하락세)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "Marvell Stock: Can Its Custom ASIC Pipeline Drive MRVL Above $230? (마벨(Marvell) 주가 전망: 커스텀 ASIC 파이프라인이 230달러 돌파를 견인할 수 있을까?)",
       "Microsoft (MSFT) CEO Doubts AI Will Truly Improve Lives (마이크로소프트(MSFT) CEO, AI의 실질적 삶의 질 개선 효과에 의구심 표명)",
       "Credo Technology Group Holding (BKK:CRDO80) Cyclically Adjusted PS Ratio : (As of Dec. 27, 2026) (Credo Technology Group (CRDO) 경기조정 주가매출비율(PS Ratio) 업데이트)",
       "Dell vs. Hewlett Packard Enterprise: Which AI Server Stock Is a Better Buy? (델 vs HPE: 어떤 AI 서버 주식이 더 나은 선택인가?)",
@@ -990,7 +989,8 @@
       "Can FN Sustain Its Growth Amid AI-Driven Demand for Advanced Optics? (Fabrinet(FN), AI 기반 광학 부품 수요 급증 속 성장 지속 가능성 주목)",
       "Microsoft declared a $0.98 quarterly dividend p... (마이크로소프트, 주당 0.98달러 분기 배당 선언)",
       "LITE Rides on Strong AI-Led Optical Demand: Can It Beat AAOI and FN? (Lumentum(LITE), AI 기반 광학 수요로 급성장: AAOI 및 Fabrinet과의 경쟁 구도 심화)",
-      "Microsoft Turned $1,000 Into More Than $7,300 in 10 Years Before Counting Dividends (마이크로소프트, 배당 제외하고도 10년간 1,000달러를 7,300달러로 불려)"
+      "Microsoft Turned $1,000 Into More Than $7,300 in 10 Years Before Counting Dividends (마이크로소프트, 배당 제외하고도 10년간 1,000달러를 7,300달러로 불려)",
+      "S&P 500 falls 0.5% at midday as 7-year Treasury auction clears at 4.985% (7년물 국채 입찰 금리 4.985% 기록하며 S&P 500 하락세)"
     ]
   },
   "seen_sec_filings": [
@@ -1036,7 +1036,6 @@
     "CRDO"
   ],
   "sent_market_sessions": [
-    "2026-11-30_regular",
     "2026-11-30_after",
     "2026-12-01_pre",
     "2026-12-01_regular",
@@ -1095,6 +1094,7 @@
     "2026-12-28_pre",
     "2026-12-28_regular",
     "2026-12-28_after",
-    "2026-12-29_pre"
+    "2026-12-29_pre",
+    "2026-12-29_regular"
   ]
 }
