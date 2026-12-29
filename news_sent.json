@@ -1,7 +1,5 @@
 {
   "seen_articles": [
-    "whichforcesarepoweringchipsharestodayasteralabsnasdaqalabcre",
-    "top5aichipandconnectivitynamesreboundingonthursdayasteralabs",
     "crdojan2029320000putcrdo290119p00320000seasonalreturnschart",
     "returnoninvestedcapitalmovestotheforefrontin2027perericsheri",
     "crdodec202676000putcrdo261218p00076000stockpricenewsquoteand",
@@ -299,12 +297,12 @@
     "credostockcrdoonebuyerwas51ofsalesupfrom16",
     "snowridesonstrongagenticaisolutionscanitbeatavgoandorcl",
     "satyanadellaquestionswhetheraiwillleavepeoplebetteroff",
-    "credotechnologygroupholdingltdcrdolateststocknewsheadlines"
+    "credotechnologygroupholdingltdcrdolateststocknewsheadlines",
+    "crdodec202691000callcrdo261231c00091000interactivestockchart",
+    "aidatacenterrestrictionsmayfavorbigcloudbutazuregpucapacityr"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "whichforcesarepoweringchipsharestodayasteralabsnasdaqalabcre",
-      "top5aichipandconnectivitynamesreboundingonthursdayasteralabs",
       "crdojan2029320000putcrdo290119p00320000seasonalreturnschart",
       "returnoninvestedcapitalmovestotheforefrontin2027perericsheri",
       "crdodec202676000putcrdo261218p00076000stockpricenewsquoteand",
@@ -602,11 +600,12 @@
       "credostockcrdoonebuyerwas51ofsalesupfrom16",
       "snowridesonstrongagenticaisolutionscanitbeatavgoandorcl",
       "satyanadellaquestionswhetheraiwillleavepeoplebetteroff",
-      "credotechnologygroupholdingltdcrdolateststocknewsheadlines"
+      "credotechnologygroupholdingltdcrdolateststocknewsheadlines",
+      "crdodec202691000callcrdo261231c00091000interactivestockchart",
+      "aidatacenterrestrictionsmayfavorbigcloudbutazuregpucapacityr"
     ]
   },
   "sent_articles": [
-    "hyperscalercapexgrowthslowstoabout45after110thisyearperaninv",
     "investorswereaskedtosuspendourcollectivedisbeliefonhyperscal",
     "opinionmetalooksreallygoodtomeperdannilesunlikemicrosoftitha",
     "crdodec2026215000callcrdo261211c00215000interactivestockchar",
@@ -905,10 +904,10 @@
     "whatcredotechnologygroupholdingcrdosxainetworkupgradesmeansf",
     "credostockcrdoonebuyerwas51ofsalesupfrom16",
     "snowridesonstrongagenticaisolutionscanitbeatavgoandorcl",
-    "satyanadellaquestionswhetheraiwillleavepeoplebetteroff"
+    "satyanadellaquestionswhetheraiwillleavepeoplebetteroff",
+    "aidatacenterrestrictionsmayfavorbigcloudbutazuregpucapacityr"
   ],
   "recent_sent_topics": [
-    "AI Model Economics Index: 439 of 571 Offerings Lack Token Prices, Complicating Foundry Budgets (AI 모델 경제성 지표: 571개 서비스 중 439개가 가격 미정, 예산 수립 난항)",
     "The stingiest Apple won the most money-burning year (가장 인색했던 애플, 가장 많은 비용을 지출하는 해를 맞이하다)",
     "China's silicon photonics chip leader Xihe Technology debuts on STAR Market, surges 263% on first day (중국 실리콘 포토닉스 선두주자 시허 테크놀로지, 커촹반 상장 첫날 263% 급등)",
     "AllianceDAO Partner Is Bearish on AI Giants Long-Term? Says He'll Rotate Into the S&P 500 Once Valuations Mean-Revert (얼라이언스DAO 파트너, AI 거대 기업에 대한 장기적 비관론 제기)",
@@ -947,11 +946,11 @@
     "What Credo Technology Group Holding (CRDO)'s xAI Network Upgrades Means For Shareholders (Credo(CRDO)의 xAI 네트워크 업그레이드가 주주에게 갖는 의미)",
     "Credo Stock (CRDO): One Buyer Was 51% of Sales, Up From 16% (Credo 매출의 51%가 단일 고객사에서 발생, 의존도 급증)",
     "SNOW Rides on Strong Agentic AI Solutions: Can It Beat AVGO and ORCL? (스노우플레이크(SNOW), 에이전트 AI 솔루션 강화로 AVGO 및 ORCL과 경쟁)",
-    "Satya Nadella Questions Whether AI Will Leave People Better Off (사티아 나델라 MS CEO, AI가 인류의 삶을 개선할지에 대한 근본적 의문 제기)"
+    "Satya Nadella Questions Whether AI Will Leave People Better Off (사티아 나델라 MS CEO, AI가 인류의 삶을 개선할지에 대한 근본적 의문 제기)",
+    "AI Data Center Restrictions May Favor Big Cloud, but Azure GPU Capacity Remains Uncertain (AI 데이터센터 규제가 대형 클라우드에 유리할 수 있으나, Azure GPU 용량은 여전히 불확실)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "AI Model Economics Index: 439 of 571 Offerings Lack Token Prices, Complicating Foundry Budgets (AI 모델 경제성 지표: 571개 서비스 중 439개가 가격 미정, 예산 수립 난항)",
       "The stingiest Apple won the most money-burning year (가장 인색했던 애플, 가장 많은 비용을 지출하는 해를 맞이하다)",
       "China's silicon photonics chip leader Xihe Technology debuts on STAR Market, surges 263% on first day (중국 실리콘 포토닉스 선두주자 시허 테크놀로지, 커촹반 상장 첫날 263% 급등)",
       "AllianceDAO Partner Is Bearish on AI Giants Long-Term? Says He'll Rotate Into the S&P 500 Once Valuations Mean-Revert (얼라이언스DAO 파트너, AI 거대 기업에 대한 장기적 비관론 제기)",
@@ -990,7 +989,8 @@
       "What Credo Technology Group Holding (CRDO)'s xAI Network Upgrades Means For Shareholders (Credo(CRDO)의 xAI 네트워크 업그레이드가 주주에게 갖는 의미)",
       "Credo Stock (CRDO): One Buyer Was 51% of Sales, Up From 16% (Credo 매출의 51%가 단일 고객사에서 발생, 의존도 급증)",
       "SNOW Rides on Strong Agentic AI Solutions: Can It Beat AVGO and ORCL? (스노우플레이크(SNOW), 에이전트 AI 솔루션 강화로 AVGO 및 ORCL과 경쟁)",
-      "Satya Nadella Questions Whether AI Will Leave People Better Off (사티아 나델라 MS CEO, AI가 인류의 삶을 개선할지에 대한 근본적 의문 제기)"
+      "Satya Nadella Questions Whether AI Will Leave People Better Off (사티아 나델라 MS CEO, AI가 인류의 삶을 개선할지에 대한 근본적 의문 제기)",
+      "AI Data Center Restrictions May Favor Big Cloud, but Azure GPU Capacity Remains Uncertain (AI 데이터센터 규제가 대형 클라우드에 유리할 수 있으나, Azure GPU 용량은 여전히 불확실)"
     ]
   },
   "seen_sec_filings": [
