@@ -1,6 +1,5 @@
 {
   "seen_articles": [
-    "nasdaqsurgesto2442018asnvidiasoars11andchipstocksextendtheir",
     "sandiskstockforecastcanaistoragedemandjustifysndkspremiumval",
     "microsoftazurerampssloweraispendinggrowthraisespaybackquesti",
     "philadelphiasemiconductorindexreturnstotechnicalbullmarketsu",
@@ -299,11 +298,11 @@
     "aitrade202712tcapexwinnersbeyondtech",
     "aispendingcouldreach14trillionin2027whowillmakethemoney",
     "aitokenusejumps89withspendingflatas2027capexseenat12t",
-    "canazureliftmicrosoftstockascloudgrowthfacesscrutiny"
+    "canazureliftmicrosoftstockascloudgrowthfacesscrutiny",
+    "aistocksforecastwhichcompanieswillturnaispendingintoprofits"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "nasdaqsurgesto2442018asnvidiasoars11andchipstocksextendtheir",
       "sandiskstockforecastcanaistoragedemandjustifysndkspremiumval",
       "microsoftazurerampssloweraispendinggrowthraisespaybackquesti",
       "philadelphiasemiconductorindexreturnstotechnicalbullmarketsu",
@@ -602,11 +601,11 @@
       "aitrade202712tcapexwinnersbeyondtech",
       "aispendingcouldreach14trillionin2027whowillmakethemoney",
       "aitokenusejumps89withspendingflatas2027capexseenat12t",
-      "canazureliftmicrosoftstockascloudgrowthfacesscrutiny"
+      "canazureliftmicrosoftstockascloudgrowthfacesscrutiny",
+      "aistocksforecastwhichcompanieswillturnaispendingintoprofits"
     ]
   },
   "sent_articles": [
-    "canmicrosoftstockreach1000by2030",
     "batteryventuresputscloudbacklogat18trillionasaispendingclimb",
     "msftstockslidesto428asaispendingandopenaiconcernsgrow",
     "nvidiaoffersamazonuptoayeartopayforaichipsft",
@@ -905,10 +904,10 @@
     "crns2026aistartuplistfireworksaiinmicrosoftfoundrylackseudat",
     "ashortageofdspchipsiscredosopeningagainstmarvellsestimated60",
     "techgiants2027capitalspendingcouldhit12trillion",
-    "canazureliftmicrosoftstockascloudgrowthfacesscrutiny"
+    "canazureliftmicrosoftstockascloudgrowthfacesscrutiny",
+    "aistocksforecastwhichcompanieswillturnaispendingintoprofits"
   ],
   "recent_sent_topics": [
-    "AI Data Center Restrictions May Favor Big Cloud, but Azure GPU Capacity Remains Uncertain (AI 데이터센터 규제가 대형 클라우드에 유리할 수 있으나, Azure GPU 용량은 여전히 불확실)",
     "AcroMeta Lands Customer Commitment For Microsoft Azure OpenAI Services (아크로메타, 마이크로소프트 애저 오픈AI 서비스 고객 유치 성공)",
     "Microsoft CEO Satya Nadella has a reality check for those investing millions into AI models to build bett (마이크로소프트 CEO 사티아 나델라, AI 모델 투자 수익성에 대한 현실적 경고)",
     "Marvell Introduces Active Electrical Cables for AI Data Centers (마벨, AI 데이터센터용 액티브 전기 케이블(AEC) 솔루션 출시)",
@@ -947,11 +946,11 @@
     "CRN’s 2026 AI Startup List: Fireworks AI in Microsoft Foundry Lacks EU Data Boundary and FedRAMP Support (MS 파운드리의 Fireworks AI, EU 데이터 경계 및 FedRAMP 미지원으로 규제 직면)",
     "A “Shortage of DSP Chips” Is Credo’s Opening Against Marvell’s Estimated 60% to 70% Share (DSP 칩 공급 부족 발생, 마벨의 60~70% 점유율 독점 구도에 크레도의 침투 기회 열려)",
     "Tech Giants’ 2027 Capital Spending Could Hit $1.2 Trillion (테크 거물들의 2027년 자본 지출, 1조 2,000억 달러 도달 가능성)",
-    "Can Azure Lift Microsoft Stock as Cloud Growth Faces Scrutiny? (클라우드 성장률 정밀 조사 속, 애저(Azure)가 마이크로소프트 주가를 견인할 수 있을까?)"
+    "Can Azure Lift Microsoft Stock as Cloud Growth Faces Scrutiny? (클라우드 성장률 정밀 조사 속, 애저(Azure)가 마이크로소프트 주가를 견인할 수 있을까?)",
+    "AI Stocks Forecast: Which Companies Will Turn AI Spending Into Profits? (AI 주식 전망: 어떤 기업이 AI 지출을 실제 수익으로 전환할 것인가?)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "AI Data Center Restrictions May Favor Big Cloud, but Azure GPU Capacity Remains Uncertain (AI 데이터센터 규제가 대형 클라우드에 유리할 수 있으나, Azure GPU 용량은 여전히 불확실)",
       "AcroMeta Lands Customer Commitment For Microsoft Azure OpenAI Services (아크로메타, 마이크로소프트 애저 오픈AI 서비스 고객 유치 성공)",
       "Microsoft CEO Satya Nadella has a reality check for those investing millions into AI models to build bett (마이크로소프트 CEO 사티아 나델라, AI 모델 투자 수익성에 대한 현실적 경고)",
       "Marvell Introduces Active Electrical Cables for AI Data Centers (마벨, AI 데이터센터용 액티브 전기 케이블(AEC) 솔루션 출시)",
@@ -990,7 +989,8 @@
       "CRN’s 2026 AI Startup List: Fireworks AI in Microsoft Foundry Lacks EU Data Boundary and FedRAMP Support (MS 파운드리의 Fireworks AI, EU 데이터 경계 및 FedRAMP 미지원으로 규제 직면)",
       "A “Shortage of DSP Chips” Is Credo’s Opening Against Marvell’s Estimated 60% to 70% Share (DSP 칩 공급 부족 발생, 마벨의 60~70% 점유율 독점 구도에 크레도의 침투 기회 열려)",
       "Tech Giants’ 2027 Capital Spending Could Hit $1.2 Trillion (테크 거물들의 2027년 자본 지출, 1조 2,000억 달러 도달 가능성)",
-      "Can Azure Lift Microsoft Stock as Cloud Growth Faces Scrutiny? (클라우드 성장률 정밀 조사 속, 애저(Azure)가 마이크로소프트 주가를 견인할 수 있을까?)"
+      "Can Azure Lift Microsoft Stock as Cloud Growth Faces Scrutiny? (클라우드 성장률 정밀 조사 속, 애저(Azure)가 마이크로소프트 주가를 견인할 수 있을까?)",
+      "AI Stocks Forecast: Which Companies Will Turn AI Spending Into Profits? (AI 주식 전망: 어떤 기업이 AI 지출을 실제 수익으로 전환할 것인가?)"
     ]
   },
   "seen_sec_filings": [
