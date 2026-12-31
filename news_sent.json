@@ -1,9 +1,5 @@
 {
   "seen_articles": [
-    "awsvsazurevsgooglecloud28vs21vs14share",
-    "microsoftceowarnsaigivesindividualsnationstatecyberattackcap",
-    "crdodec2026122000callcrdo261224c00122000stockpricenewsquotea",
-    "crdodec2026101000callcrdo261224c00101000stockpricenewsquotea",
     "crdodec202687000putcrdo261224p00087000stockpricenewsquoteand",
     "whyismicrosoftstockupmsftrises29astechralliesdec18",
     "crdojan202795000callcrdo270122c00095000interactivestockchart",
@@ -299,14 +295,14 @@
     "shiftingfromtheaispendingspreetoaimonetizationaprominentwall",
     "fromanaispendingfrenzytoaimonetizationawellknownwallstreette",
     "dlinklaunches800gswitchandopticsforaidatacentres",
-    "danivesseesupto51upsideinmicrosoftfromhere"
+    "danivesseesupto51upsideinmicrosoftfromhere",
+    "whyiscredotechnologygroupcrdodown219sincelastearningsreport",
+    "predictionthistinyaiinfrastructurestockcouldbeabigwinnerin20",
+    "danivesseesmicrosoftstockreaching700asaidemandgrows",
+    "lumentumscomponentbusinessacceleratescanitbeataaoiandfn"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "awsvsazurevsgooglecloud28vs21vs14share",
-      "microsoftceowarnsaigivesindividualsnationstatecyberattackcap",
-      "crdodec2026122000callcrdo261224c00122000stockpricenewsquotea",
-      "crdodec2026101000callcrdo261224c00101000stockpricenewsquotea",
       "crdodec202687000putcrdo261224p00087000stockpricenewsquoteand",
       "whyismicrosoftstockupmsftrises29astechralliesdec18",
       "crdojan202795000callcrdo270122c00095000interactivestockchart",
@@ -602,11 +598,14 @@
       "shiftingfromtheaispendingspreetoaimonetizationaprominentwall",
       "fromanaispendingfrenzytoaimonetizationawellknownwallstreette",
       "dlinklaunches800gswitchandopticsforaidatacentres",
-      "danivesseesupto51upsideinmicrosoftfromhere"
+      "danivesseesupto51upsideinmicrosoftfromhere",
+      "whyiscredotechnologygroupcrdodown219sincelastearningsreport",
+      "predictionthistinyaiinfrastructurestockcouldbeabigwinnerin20",
+      "danivesseesmicrosoftstockreaching700asaidemandgrows",
+      "lumentumscomponentbusinessacceleratescanitbeataaoiandfn"
     ]
   },
   "sent_articles": [
-    "crdodec202693000callcrdo261218c00093000interactivestockchart",
     "analyststargetaienergyandconsumerstocksintuesdaycalls",
     "coherentemergesastopopticalconnectstockaspipersandlerinitiat",
     "asteralabsstockpipersandlerstartscoverageatoverweight",
@@ -905,10 +904,10 @@
     "ivesmicrosoftcouldbea600700stockin2027",
     "shiftingfromtheaispendingspreetoaimonetizationaprominentwall",
     "dlinklaunches800gswitchandopticsforaidatacentres",
-    "danivesseesupto51upsideinmicrosoftfromhere"
+    "danivesseesupto51upsideinmicrosoftfromhere",
+    "predictionthistinyaiinfrastructurestockcouldbeabigwinnerin20"
   ],
   "recent_sent_topics": [
-    "Better-Than-Expected Earnings Reaffirm Growth Prospects in Microsoft Corp. (MSFT) (마이크로소프트, 예상 상회하는 실적으로 성장 전망 재확인)",
     "3 US Growth Stocks Built To Handle Higher Rates And AI Infrastructure Demand (고금리와 AI 인프라 수요를 동시에 견딜 수 있는 미국 성장주 3선: Credo 포함)",
     "2026 Enterprise Tech Lessons: AI Budget Risks, Exposed Systems and Microsoft Cloud Outages (2026년 엔터프라이즈 기술 교훈: AI 예산 리스크와 마이크로소프트 클라우드 중단 사태)",
     "Microsoft Fell By 10% In 3 Months: Wells Fargo Expects 60% Growth From Here (웰스파고, 마이크로소프트 목표가 750달러 제시: AI Capex 우려 속 60% 상승 여력 전망)",
@@ -947,11 +946,11 @@
     "Ives: Microsoft Could Be a $600-$700 Stock in 2027 (웨드부시 아이브스: 마이크로소프트, 2027년 주가 600~700달러 도달 전망)",
     "Shifting from the AI spending spree to AI monetization! A prominent Wall Street tech bull bets on five major technology stocks for 2027, with Microsoft (MSFT.US) poised for potential gains exceeding 50%. (AI 지출 광풍에서 수익화 단계로 전환! 월가 강세론자, 2027년 마이크로소프트 50% 상승 전망)",
     "D-Link Launches 800G Switch and Optics for AI Data Centres (D-Link, AI 데이터센터용 800G 스위치 및 광학 솔루션 출시)",
-    "Dan Ives Sees Up to 51% Upside in Microsoft From Here (댄 아이브스, 마이크로소프트 주가 최대 51% 상승 여력 전망)"
+    "Dan Ives Sees Up to 51% Upside in Microsoft From Here (댄 아이브스, 마이크로소프트 주가 최대 51% 상승 여력 전망)",
+    "Prediction: This Tiny AI Infrastructure Stock Could Be a Big Winner in 2027 (2027년 큰 수익을 안겨줄 소형 AI 인프라 주식: Credo Technology 전망)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "Better-Than-Expected Earnings Reaffirm Growth Prospects in Microsoft Corp. (MSFT) (마이크로소프트, 예상 상회하는 실적으로 성장 전망 재확인)",
       "3 US Growth Stocks Built To Handle Higher Rates And AI Infrastructure Demand (고금리와 AI 인프라 수요를 동시에 견딜 수 있는 미국 성장주 3선: Credo 포함)",
       "2026 Enterprise Tech Lessons: AI Budget Risks, Exposed Systems and Microsoft Cloud Outages (2026년 엔터프라이즈 기술 교훈: AI 예산 리스크와 마이크로소프트 클라우드 중단 사태)",
       "Microsoft Fell By 10% In 3 Months: Wells Fargo Expects 60% Growth From Here (웰스파고, 마이크로소프트 목표가 750달러 제시: AI Capex 우려 속 60% 상승 여력 전망)",
@@ -990,7 +989,8 @@
       "Ives: Microsoft Could Be a $600-$700 Stock in 2027 (웨드부시 아이브스: 마이크로소프트, 2027년 주가 600~700달러 도달 전망)",
       "Shifting from the AI spending spree to AI monetization! A prominent Wall Street tech bull bets on five major technology stocks for 2027, with Microsoft (MSFT.US) poised for potential gains exceeding 50%. (AI 지출 광풍에서 수익화 단계로 전환! 월가 강세론자, 2027년 마이크로소프트 50% 상승 전망)",
       "D-Link Launches 800G Switch and Optics for AI Data Centres (D-Link, AI 데이터센터용 800G 스위치 및 광학 솔루션 출시)",
-      "Dan Ives Sees Up to 51% Upside in Microsoft From Here (댄 아이브스, 마이크로소프트 주가 최대 51% 상승 여력 전망)"
+      "Dan Ives Sees Up to 51% Upside in Microsoft From Here (댄 아이브스, 마이크로소프트 주가 최대 51% 상승 여력 전망)",
+      "Prediction: This Tiny AI Infrastructure Stock Could Be a Big Winner in 2027 (2027년 큰 수익을 안겨줄 소형 AI 인프라 주식: Credo Technology 전망)"
     ]
   },
   "seen_sec_filings": [
