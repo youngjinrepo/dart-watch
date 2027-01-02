@@ -1,7 +1,5 @@
 {
   "seen_articles": [
-    "microsoftstockinvestorsgetbluntwarningonaiboomscost",
-    "jeffbezoscallsaiabubblewhileamazonspends77billionaquartersho",
     "28of30chipstocksarenowbeatingnvidia",
     "deepdivecredossecretweaponthenextbilliondollargrowthenginena",
     "microsoftfoundryaddsgptadaprivatepreviewasgpt63astrareachesg",
@@ -299,12 +297,12 @@
     "why16topticalmodulesmayneedtogoglassfree",
     "msftstockpostsbestquartersince1998asazuregrowthrevivesaiopti",
     "infomaniaktriplessomecloudserverpricesasaidrivesupmemorycost",
-    "microsoftdamnedifitspendsdamnedifitdoesnt"
+    "microsoftdamnedifitspendsdamnedifitdoesnt",
+    "nvidiastockinvestorsjustgotgreatnewsfromwallstreethintanalys",
+    "danivessaysmicrosoftisthemostunderratedbigtechstockseesshare"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "microsoftstockinvestorsgetbluntwarningonaiboomscost",
-      "jeffbezoscallsaiabubblewhileamazonspends77billionaquartersho",
       "28of30chipstocksarenowbeatingnvidia",
       "deepdivecredossecretweaponthenextbilliondollargrowthenginena",
       "microsoftfoundryaddsgptadaprivatepreviewasgpt63astrareachesg",
@@ -602,11 +600,12 @@
       "why16topticalmodulesmayneedtogoglassfree",
       "msftstockpostsbestquartersince1998asazuregrowthrevivesaiopti",
       "infomaniaktriplessomecloudserverpricesasaidrivesupmemorycost",
-      "microsoftdamnedifitspendsdamnedifitdoesnt"
+      "microsoftdamnedifitspendsdamnedifitdoesnt",
+      "nvidiastockinvestorsjustgotgreatnewsfromwallstreethintanalys",
+      "danivessaysmicrosoftisthemostunderratedbigtechstockseesshare"
     ]
   },
   "sent_articles": [
-    "microsoftstockslipsaschiprallyleavesitbehindtechgiantnowontr",
     "pentagonweighs50billionaicomputingbudgetboostascloudgiantsde",
     "hearditatmicrosoftignitenowputittowork",
     "microsoftssatyanadellajustpokedaholeinwallstreetstrilliondol",
@@ -905,10 +904,10 @@
     "why16topticalmodulesmayneedtogoglassfree",
     "msftstockpostsbestquartersince1998asazuregrowthrevivesaiopti",
     "infomaniaktriplessomecloudserverpricesasaidrivesupmemorycost",
-    "microsoftdamnedifitspendsdamnedifitdoesnt"
+    "microsoftdamnedifitspendsdamnedifitdoesnt",
+    "nvidiastockinvestorsjustgotgreatnewsfromwallstreethintanalys"
   ],
   "recent_sent_topics": [
-    "What Investors Got Wrong About Credo Technology Group (CRDO) Before The Drop (주가 폭락 전 투자자들이 간과했던 Credo Technology(CRDO)의 리스크)",
     "Opinion: Much of AI’s Spending Is “Not Going to Lead to Profitability.” Can Microsoft and Meta Earn Theirs Back? (AI 지출의 상당 부분은 수익으로 연결되지 않을 것: 마이크로소프트와 메타의 과제)",
     "Morgan Stanley Says Oracle Would Crack First if AI Spending Stops. Our Model Still Sees 44% Upside (모건스탠리, AI 지출 중단 시 오라클이 가장 먼저 타격... 그럼에도 44% 상승 여력 전망)",
     "ALAB Rides on Strong Scorpio Demand: Can It Outpace MRVL and CRDO? (아스테라 랩스(ALAB), 스콜피오 수요 급증: 마벨 및 크레도 추월 가능할까?)",
@@ -947,11 +946,11 @@
     "Why 1.6T Optical Modules May Need to Go Glass-Free? (1.6T 광모듈의 '글래스 프리(Glass-Free)' 전환 가능성 제기: 차세대 연결 기술의 변화 주시)",
     "MSFT Stock Posts Best Quarter Since 1998 As Azure Growth Revives AI Optimism (마이크로소프트, Azure 성장세 회복으로 1998년 이후 최고의 분기 실적 기록)",
     "Infomaniak triples some cloud server prices as AI drives up memory costs (인포매니악, AI로 인한 메모리 비용 상승에 클라우드 서버 가격 3배 인상)",
-    "Microsoft: Damned If It Spends, Damned If It Doesn't (마이크로소프트: 지출해도 문제, 안 해도 문제인 AI 투자 딜레마)"
+    "Microsoft: Damned If It Spends, Damned If It Doesn't (마이크로소프트: 지출해도 문제, 안 해도 문제인 AI 투자 딜레마)",
+    "Nvidia Stock Investors Just Got Great News From Wall Street (Hint: Analysts Expect the Stock to Soar) (월가, 엔비디아 및 AI 인프라 지출 전망 상향: 하이퍼스케일러 투자 가속화)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "What Investors Got Wrong About Credo Technology Group (CRDO) Before The Drop (주가 폭락 전 투자자들이 간과했던 Credo Technology(CRDO)의 리스크)",
       "Opinion: Much of AI’s Spending Is “Not Going to Lead to Profitability.” Can Microsoft and Meta Earn Theirs Back? (AI 지출의 상당 부분은 수익으로 연결되지 않을 것: 마이크로소프트와 메타의 과제)",
       "Morgan Stanley Says Oracle Would Crack First if AI Spending Stops. Our Model Still Sees 44% Upside (모건스탠리, AI 지출 중단 시 오라클이 가장 먼저 타격... 그럼에도 44% 상승 여력 전망)",
       "ALAB Rides on Strong Scorpio Demand: Can It Outpace MRVL and CRDO? (아스테라 랩스(ALAB), 스콜피오 수요 급증: 마벨 및 크레도 추월 가능할까?)",
@@ -990,7 +989,8 @@
       "Why 1.6T Optical Modules May Need to Go Glass-Free? (1.6T 광모듈의 '글래스 프리(Glass-Free)' 전환 가능성 제기: 차세대 연결 기술의 변화 주시)",
       "MSFT Stock Posts Best Quarter Since 1998 As Azure Growth Revives AI Optimism (마이크로소프트, Azure 성장세 회복으로 1998년 이후 최고의 분기 실적 기록)",
       "Infomaniak triples some cloud server prices as AI drives up memory costs (인포매니악, AI로 인한 메모리 비용 상승에 클라우드 서버 가격 3배 인상)",
-      "Microsoft: Damned If It Spends, Damned If It Doesn't (마이크로소프트: 지출해도 문제, 안 해도 문제인 AI 투자 딜레마)"
+      "Microsoft: Damned If It Spends, Damned If It Doesn't (마이크로소프트: 지출해도 문제, 안 해도 문제인 AI 투자 딜레마)",
+      "Nvidia Stock Investors Just Got Great News From Wall Street (Hint: Analysts Expect the Stock to Soar) (월가, 엔비디아 및 AI 인프라 지출 전망 상향: 하이퍼스케일러 투자 가속화)"
     ]
   },
   "seen_sec_filings": [
