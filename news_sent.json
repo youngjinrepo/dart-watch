@@ -1,6 +1,5 @@
 {
   "seen_articles": [
-    "2026yearinreviewayearofgrowthexpansionandinnovation",
     "microsoftstockinvestorsgetbluntwarningonaiboomscost",
     "jeffbezoscallsaiabubblewhileamazonspends77billionaquartersho",
     "28of30chipstocksarenowbeatingnvidia",
@@ -299,11 +298,11 @@
     "microsoftstockforecastisspending190billiononaiinfrastructure",
     "why16topticalmodulesmayneedtogoglassfree",
     "msftstockpostsbestquartersince1998asazuregrowthrevivesaiopti",
-    "infomaniaktriplessomecloudserverpricesasaidrivesupmemorycost"
+    "infomaniaktriplessomecloudserverpricesasaidrivesupmemorycost",
+    "microsoftdamnedifitspendsdamnedifitdoesnt"
   ],
   "seen_articles_by_ticker": {
     "CRDO": [
-      "2026yearinreviewayearofgrowthexpansionandinnovation",
       "microsoftstockinvestorsgetbluntwarningonaiboomscost",
       "jeffbezoscallsaiabubblewhileamazonspends77billionaquartersho",
       "28of30chipstocksarenowbeatingnvidia",
@@ -602,11 +601,11 @@
       "microsoftstockforecastisspending190billiononaiinfrastructure",
       "why16topticalmodulesmayneedtogoglassfree",
       "msftstockpostsbestquartersince1998asazuregrowthrevivesaiopti",
-      "infomaniaktriplessomecloudserverpricesasaidrivesupmemorycost"
+      "infomaniaktriplessomecloudserverpricesasaidrivesupmemorycost",
+      "microsoftdamnedifitspendsdamnedifitdoesnt"
     ]
   },
   "sent_articles": [
-    "asteralabsstockpopswhatsgoingon",
     "microsoftstockslipsaschiprallyleavesitbehindtechgiantnowontr",
     "pentagonweighs50billionaicomputingbudgetboostascloudgiantsde",
     "hearditatmicrosoftignitenowputittowork",
@@ -905,10 +904,10 @@
     "microsoftstockforecastisspending190billiononaiinfrastructure",
     "why16topticalmodulesmayneedtogoglassfree",
     "msftstockpostsbestquartersince1998asazuregrowthrevivesaiopti",
-    "infomaniaktriplessomecloudserverpricesasaidrivesupmemorycost"
+    "infomaniaktriplessomecloudserverpricesasaidrivesupmemorycost",
+    "microsoftdamnedifitspendsdamnedifitdoesnt"
   ],
   "recent_sent_topics": [
-    "Credo Stock (CRDO) Costs 28 Years of Profit; Nvidia, 15 (Credo(CRDO) 주가, 이익 대비 28배 수준... 엔비디아(15배)보다 높은 밸류에이션 부담)",
     "What Investors Got Wrong About Credo Technology Group (CRDO) Before The Drop (주가 폭락 전 투자자들이 간과했던 Credo Technology(CRDO)의 리스크)",
     "Opinion: Much of AI’s Spending Is “Not Going to Lead to Profitability.” Can Microsoft and Meta Earn Theirs Back? (AI 지출의 상당 부분은 수익으로 연결되지 않을 것: 마이크로소프트와 메타의 과제)",
     "Morgan Stanley Says Oracle Would Crack First if AI Spending Stops. Our Model Still Sees 44% Upside (모건스탠리, AI 지출 중단 시 오라클이 가장 먼저 타격... 그럼에도 44% 상승 여력 전망)",
@@ -947,11 +946,11 @@
     "Microsoft Stock Forecast: Is Spending $190 Billion on AI Infrastructure in 2026 — Is MSFT a Buy at $452? (마이크로소프트, 2026년 AI 인프라에 1,900억 달러 지출 전망: CRDO의 AEC 수요 가시성 증대)",
     "Why 1.6T Optical Modules May Need to Go Glass-Free? (1.6T 광모듈의 '글래스 프리(Glass-Free)' 전환 가능성 제기: 차세대 연결 기술의 변화 주시)",
     "MSFT Stock Posts Best Quarter Since 1998 As Azure Growth Revives AI Optimism (마이크로소프트, Azure 성장세 회복으로 1998년 이후 최고의 분기 실적 기록)",
-    "Infomaniak triples some cloud server prices as AI drives up memory costs (인포매니악, AI로 인한 메모리 비용 상승에 클라우드 서버 가격 3배 인상)"
+    "Infomaniak triples some cloud server prices as AI drives up memory costs (인포매니악, AI로 인한 메모리 비용 상승에 클라우드 서버 가격 3배 인상)",
+    "Microsoft: Damned If It Spends, Damned If It Doesn't (마이크로소프트: 지출해도 문제, 안 해도 문제인 AI 투자 딜레마)"
   ],
   "recent_sent_topics_by_ticker": {
     "CRDO": [
-      "Credo Stock (CRDO) Costs 28 Years of Profit; Nvidia, 15 (Credo(CRDO) 주가, 이익 대비 28배 수준... 엔비디아(15배)보다 높은 밸류에이션 부담)",
       "What Investors Got Wrong About Credo Technology Group (CRDO) Before The Drop (주가 폭락 전 투자자들이 간과했던 Credo Technology(CRDO)의 리스크)",
       "Opinion: Much of AI’s Spending Is “Not Going to Lead to Profitability.” Can Microsoft and Meta Earn Theirs Back? (AI 지출의 상당 부분은 수익으로 연결되지 않을 것: 마이크로소프트와 메타의 과제)",
       "Morgan Stanley Says Oracle Would Crack First if AI Spending Stops. Our Model Still Sees 44% Upside (모건스탠리, AI 지출 중단 시 오라클이 가장 먼저 타격... 그럼에도 44% 상승 여력 전망)",
@@ -990,7 +989,8 @@
       "Microsoft Stock Forecast: Is Spending $190 Billion on AI Infrastructure in 2026 — Is MSFT a Buy at $452? (마이크로소프트, 2026년 AI 인프라에 1,900억 달러 지출 전망: CRDO의 AEC 수요 가시성 증대)",
       "Why 1.6T Optical Modules May Need to Go Glass-Free? (1.6T 광모듈의 '글래스 프리(Glass-Free)' 전환 가능성 제기: 차세대 연결 기술의 변화 주시)",
       "MSFT Stock Posts Best Quarter Since 1998 As Azure Growth Revives AI Optimism (마이크로소프트, Azure 성장세 회복으로 1998년 이후 최고의 분기 실적 기록)",
-      "Infomaniak triples some cloud server prices as AI drives up memory costs (인포매니악, AI로 인한 메모리 비용 상승에 클라우드 서버 가격 3배 인상)"
+      "Infomaniak triples some cloud server prices as AI drives up memory costs (인포매니악, AI로 인한 메모리 비용 상승에 클라우드 서버 가격 3배 인상)",
+      "Microsoft: Damned If It Spends, Damned If It Doesn't (마이크로소프트: 지출해도 문제, 안 해도 문제인 AI 투자 딜레마)"
     ]
   },
   "seen_sec_filings": [
